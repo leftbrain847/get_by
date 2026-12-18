@@ -4,7 +4,7 @@ The travel phrases you actually need: 100 core phrases in Spanish, French, Itali
 
 ## Run
 ```
-node scripts/build.mjs          # fetches clips from the audio branch, writes out/get_by.html; open it in a browser
+node scripts/build.mjs          # writes out/get_by.html (clips from audio_clips/ or reused from live/Get By.html)
 ```
 
 ## Test
@@ -18,7 +18,7 @@ node --test                     # data contract (every phrase in every language)
 - `data/lang/<code>.json`: `t` text, `r` romanization, `tf`/`rf` female-speaker form, `n` usage note
 - Adding a language = one entry in `languages.json` + one file in `data/lang/`
 
-Translations are model-written and not yet checked by native speakers. Audio is the device's own voice (speechSynthesis) until the Kokoro render workflow lands; `engine` in `languages.json` will switch it per language.
+Translations are model-written and not yet checked by native speakers. Audio is recorded: Kokoro for es, fr, it, pt, hi, ja, zh and Piper for vi. The living version keeps every clip; to change a phrase, edit its text, render it (`scripts/render_local.py` or `scripts/render_piper.py` into `audio_clips/`), rebuild and run `snapshot.mjs --live --public`.
 
 ## Deployed
 - Day snapshot: `2026-12-17 - Get By` (public)

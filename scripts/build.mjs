@@ -1,15 +1,17 @@
 #!/usr/bin/env node
 // Builds the self-contained app page: src/app.html with every data file inlined.
 //   node scripts/build.mjs [out.html]     (default out/get_by.html, gitignored)
-import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, lstatSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+// Audio: clips come from audio_clips/ (fresh renders) or are reused from live/Get By.html; nothing is fetched.
+import { readFileSync, writeFileSync, mkdirSync, existsSync, lstatSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const CONFIG = {
   src: 'src/app.html', dataDir: 'data', out: 'out/get_by.html', marker: '/*__DATA__*/',
-  audioBranch: 'audio', audioDir: 'audio_clips', // rendered clips live on the audio branch, fetched here (gitignored)
+  audioDir: 'audio_clips', // newly rendered clips (gitignored): scripts/render_local.py (Kokoro), scripts/render_piper.py (Piper)
+  live: 'live/Get By.html', // the living version is the archive of every clip already recorded
 };
 
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -21,45 +23,49 @@ export function loadData() {
   return { languages, phrases, lang };
 }
 
-// Pull the rendered clips from the audio branch into audioDir. No branch yet = no clips (the page falls back to device speech).
-export function fetchAudio(dir = join(ROOT, CONFIG.audioDir)) {
-  rmSync(dir, { recursive: true, force: true });
-  // Tell "no audio branch yet" apart from "fetch failed": only the first may build without clips.
-  const heads = execFileSync('git', ['-C', ROOT, 'ls-remote', '--heads', 'origin', CONFIG.audioBranch], { encoding: 'utf8' });
-  if (!heads.trim()) return false;
-  execFileSync('git', ['-C', ROOT, 'fetch', '-q', '--depth', '1', 'origin', CONFIG.audioBranch], { stdio: 'pipe' });
-  mkdirSync(dir, { recursive: true });
-  const tar = execFileSync('git', ['-C', ROOT, 'archive', 'FETCH_HEAD'], { maxBuffer: 1 << 30 });
-  execFileSync('tar', ['-x', '-C', dir], { input: tar });
-  return true;
+// Signature of what a clip says and in which voice: a clip is reused only while both are unchanged.
+export const clipSig = (voice, text) => createHash('sha1').update(`${voice}|${text}`).digest('hex').slice(0, 10);
+
+// The data block of the committed living version ({} if there is none yet).
+export function readLive(path = join(ROOT, CONFIG.live)) {
+  if (!existsSync(path)) return {};
+  const m = readFileSync(path, 'utf8').match(/<script id="data" type="application\/json">([\s\S]*?)<\/script>/);
+  return m ? JSON.parse(m[1]) : {};
 }
 
-// A clip must be a regular file: never follow a symlink from the audio branch into a local file.
+// A clip must be a regular file: never follow a symlink out of audio_clips/ into another local file.
 const isPlainFile = (f) => existsSync(f) && lstatSync(f).isFile();
 
-// Base64 clips keyed lang -> phrase id (+ "_f" for female forms). A clip is embedded only if the manifest says it was
-// rendered from the phrase's current text with the language's current voice, so an edited phrase never plays stale audio.
-export function loadAudio(data, dir = join(ROOT, CONFIG.audioDir)) {
+// Clips keyed lang -> phrase id (+ "_f" for female forms), plus their signatures. For each phrase a newly rendered clip
+// in audioDir wins if its manifest text and voice match the phrase; otherwise the clip already in the living version is
+// reused if its signature still matches. An edited phrase or a changed voice never plays stale audio: it has no clip
+// until it is rendered again.
+export function loadAudio(data, dir = join(ROOT, CONFIG.audioDir), live = readLive()) {
   const mf = join(dir, 'manifest.json');
-  if (!existsSync(mf)) return {};
-  const manifest = JSON.parse(readFileSync(mf, 'utf8'));
-  const out = {};
+  const manifest = existsSync(mf) ? JSON.parse(readFileSync(mf, 'utf8')) : {};
+  const audio = {}, sig = {};
   for (const l of data.languages.languages) {
+    const voice = l.kokoro_voice || l.piper_voice;
+    if (!voice) continue;
     for (const p of data.phrases.phrases) {
       const e = data.lang[l.code].phrases[p.id];
       for (const [suffix, text] of [['', e.t], ['_f', e.tf]]) {
         if (!text) continue;
-        const file = `${l.code}/${p.id}${suffix}.mp3`, m = manifest[file];
-        if (!m || m.text !== text || m.voice !== (l.kokoro_voice || l.piper_voice) || !isPlainFile(join(dir, file))) continue;
-        (out[l.code] ??= {})[p.id + suffix] = readFileSync(join(dir, file)).toString('base64');
+        const key = p.id + suffix, file = `${l.code}/${key}.mp3`, m = manifest[file], s = clipSig(voice, text);
+        let b64 = null;
+        if (m && m.text === text && m.voice === voice && isPlainFile(join(dir, file))) b64 = readFileSync(join(dir, file)).toString('base64');
+        else if (live.audioSig?.[l.code]?.[key] === s && live.audio?.[l.code]?.[key]) b64 = live.audio[l.code][key];
+        if (!b64) continue;
+        (audio[l.code] ??= {})[key] = b64;
+        (sig[l.code] ??= {})[key] = s;
       }
     }
   }
-  return out;
+  return { audio, sig };
 }
 
-export function build(data = loadData(), audio = loadAudio(data)) {
-  data = { ...data, audio };
+export function build(data = loadData(), clips = loadAudio(data)) {
+  data = { ...data, audio: clips.audio, audioSig: clips.sig };
   const tpl = readFileSync(join(ROOT, CONFIG.src), 'utf8');
   if (!tpl.includes(CONFIG.marker)) throw new Error(`data marker missing from ${CONFIG.src}`);
   // </script> inside JSON would end the tag early; escape every "<".
@@ -70,7 +76,9 @@ export function build(data = loadData(), audio = loadAudio(data)) {
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const out = resolve(process.argv.slice(2).find((a) => !a.startsWith('--')) || join(ROOT, CONFIG.out));
   mkdirSync(dirname(out), { recursive: true });
-  if (!process.argv.includes('--no-fetch')) console.log(fetchAudio() ? 'audio: fetched' : 'audio: no audio branch yet');
-  writeFileSync(out, build());
+  const html = build();
+  writeFileSync(out, html);
+  const d = JSON.parse(html.match(/<script id="data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+  console.log('clips:', Object.entries(d.audio).map(([k, v]) => `${k} ${Object.keys(v).length}`).join(', '));
   console.log(`wrote ${out}`);
 }
