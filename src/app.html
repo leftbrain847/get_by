@@ -15,11 +15,11 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-of
 h1{font-size:36px;line-height:1.05;letter-spacing:-.03em;margin:2px 0 16px}
 </style></head><body>
 <style>
-#home{padding-top:12px}.pin{display:block;width:100%;text-align:left;background:var(--card);border-radius:18px;padding:14px 18px;margin-bottom:12px}.pin small{color:var(--mute);font-size:13px}.pin div{font-size:21px;font-weight:600;margin-top:2px}
+#home{padding-top:12px}.langbig{display:flex;justify-content:space-between;align-items:center;width:100%;background:var(--card);border:1px solid #2e2e34;border-radius:18px;padding:12px 18px;margin:6px 0 18px;text-align:left}.langbig small{display:block;color:var(--mute);font-size:12px}.langbig b{font-size:22px}.langbig em{font-style:normal;color:#0b0b0c;background:var(--acc);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px}.pin{display:block;width:100%;text-align:left;background:var(--card);border-radius:18px;padding:14px 18px;margin-bottom:12px}.pin small{color:var(--mute);font-size:13px}.pin div{font-size:21px;font-weight:600;margin-top:2px}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-bottom:28px}.tile{border-radius:20px;min-height:118px;padding:14px;color:#111;display:flex;flex-direction:column;justify-content:flex-end;text-align:left}.tile b{font-size:19px;line-height:1.1}.tile small{opacity:.7;font-size:13px}
 </style>
 <section id="home"><div class="wrap">
-<button class="lb" data-open-langs><span class="ln"></span> ⌄</button>
+<button class="langbig" data-open-langs><span><small>Language</small><b class="ln"></b></span><em>Change</em></button>
 <h1>Where are you?</h1>
 <button class="pin" id="pin"><small>Most used · tap to hear</small><div id="pint"></div></button>
 <div class="tiles" id="tiles"></div>
@@ -51,12 +51,12 @@ h1{font-size:36px;line-height:1.05;letter-spacing:-.03em;margin:2px 0 16px}
 
 <style>
 #sheet{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.55);display:flex;align-items:flex-end}#sheet .p{width:100%;max-width:720px;margin:auto auto 0;background:#151518;border-radius:22px 22px 0 0;padding:10px 20px 28px}
-#sheet h2{font-size:15px;color:var(--mute);font-weight:600;margin:10px 0 4px}#langs button{display:flex;justify-content:space-between;width:100%;min-height:52px;border-bottom:1px solid var(--line);font-size:18px;align-items:center}#langs button small{color:var(--mute);font-size:14px}#langs button[aria-pressed=true]{color:var(--acc)}
+#sheet h2{font-size:15px;color:var(--mute);font-weight:600;margin:10px 0 4px}#sheet.first{align-items:stretch;background:var(--bg)}#sheet.first .p{border-radius:0;margin:0;max-width:none;padding:48px 20px}#sheet.first h2{font-size:34px;color:var(--ink);letter-spacing:-.03em;margin:0 0 14px}#langs button{display:flex;justify-content:space-between;width:100%;min-height:52px;border-bottom:1px solid var(--line);font-size:18px;align-items:center}#langs button small{color:var(--mute);font-size:14px}#langs button[aria-pressed=true]{color:var(--acc)}
 #big{position:fixed;inset:0;z-index:40;background:#000;color:#fff;display:none;flex-direction:column;justify-content:center;align-items:center;padding:24px;text-align:center}#big.on{display:flex}
 #big .t{font-size:clamp(40px,11vw,88px);line-height:1.1;font-weight:700;line-break:strict;word-break:keep-all;overflow-wrap:anywhere}#big .r{font-size:22px;margin-top:16px;font-style:italic;color:#bbb}#big .en{font-size:16px;margin-top:8px;color:#888}
 #big button{margin-top:28px;border:1px solid #444;border-radius:999px;min-height:44px;padding:0 22px;font-weight:600}
 </style>
-<div id="sheet" hidden><div class="p" role="dialog" aria-label="Choose a language"><h2>Language</h2><nav id="langs"></nav></div></div>
+<div id="sheet" hidden><div class="p" role="dialog" aria-label="Choose a language"><h2 id="sheeth">Language</h2><nav id="langs"></nav></div></div>
 <div id="big" role="dialog" aria-modal="true" aria-label="Phrase shown large"><div class="t" id="bt"></div><div class="r" id="br"></div><div class="en" id="be"></div><button id="bx">Close</button></div>
 
 <script id="data" type="application/json">/*__DATA__*/</script>
@@ -140,9 +140,9 @@ function renderCards(){
 }
 const all=()=>{renderLangs();renderHome();renderCats();renderVoice();renderCards()};
 const view=v=>{$('home').hidden=v!=='home';$('list').hidden=v!=='list';scrollTo(0,0)};
-$('langs').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;st.lang=b.dataset.l;store.set('lang',st.lang);$('sheet').hidden=true;all()});
+$('langs').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;st.lang=b.dataset.l;store.set('lang',st.lang);$('sheet').hidden=true;$('sheet').classList.remove('first');$('sheeth').textContent='Language';all()});
 document.querySelectorAll('[data-open-langs]').forEach(b=>b.addEventListener('click',()=>{$('sheet').hidden=false}));
-$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('sheet').hidden=true});
+$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet'&&!$('sheet').classList.contains('first'))$('sheet').hidden=true});
 $('tiles').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;st.cat=b.dataset.go;st.q='';$('q').value='';store.set('cat',st.cat);renderCats();renderCards();view('list')});
 $('pin').addEventListener('click',()=>play($('pin').dataset.p,false));
 $('back').addEventListener('click',()=>view('home'));
@@ -158,6 +158,8 @@ const close=()=>$('big').classList.remove('on');
 $('bx').addEventListener('click',close);$('big').addEventListener('click',e=>{if(e.target.id==='big')close()});
 addEventListener('keydown',e=>{if(e.key==='Escape'){close();$('sheet').hidden=true}});
 all();
+// First visit (no saved language): open on a full-screen language picker.
+if(store.get('lang',null)===null){$('sheet').classList.add('first');$('sheeth').textContent='Where are you going?';$('sheet').hidden=false}
 }
 </script>
 </body></html>
