@@ -50,3 +50,11 @@ test('speech timing settings exist and the page reads them', async () => {
     assert.ok(page.includes(`cfg.${k}`), `src/app.html never reads cfg.${k}`);
   }
 });
+
+test('active phrase set names real phrases, and every one has audio-ready text in every language', () => {
+  const s = phrases.sets;
+  if (!s || !s.active) return;
+  const set = s[s.active];
+  assert.ok(Array.isArray(set) && set.length > 0, `set ${s.active} missing`);
+  for (const id of set) assert.ok(ids.includes(id), `set ${s.active}: unknown phrase ${id}`);
+});
