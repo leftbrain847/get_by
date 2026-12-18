@@ -145,9 +145,11 @@ function renderCats(){$('cats').innerHTML=D.phrases.categories.map(c=>`<button r
 function renderVoice(){
   const l=L(),n=Object.keys(D.audio?.[l.code]||{}).length;
   if(n&&(l.engine||cfg.engine)!=='device'){$('voice').textContent=`Voice: Kokoro ${l.kokoro_voice}, recorded`;return}
-  if(!('speechSynthesis' in window)){$('voice').innerHTML='<b>No recordings yet and this browser has no speech voice.</b> Text still works.';return}
+  if(!n)$('voice').dataset.norec='1';else delete $('voice').dataset.norec;
+  const pre=n?'':`No recording for ${esc(l.name)} yet. `;
+  if(!('speechSynthesis' in window)){$('voice').innerHTML=`<b>${pre}This browser has no speech voice.</b> Text still works.`;return}
   const v=pickVoice(l);
-  $('voice').innerHTML=v?`Voice: ${esc(v.name)} (this device)`:(voices.length?`<b>No ${esc(l.name)} voice on this device.</b> Add one in your phone's speech settings.`:'Loading voices…');
+  $('voice').innerHTML=pre+(v?`Voice: ${esc(v.name)} (this device)`:(voices.length?`<b>No ${esc(l.name)} voice on this device.</b> Add one in your phone's speech settings.`:'Trying this device\'s voice…'));
 }
 function renderCards(){
   const q=st.q.trim().toLowerCase(),c=D.phrases.categories.find(x=>x.id===st.cat);
