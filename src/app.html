@@ -42,7 +42,7 @@ header p{max-width:calc(100% - 96px)}
 </style>
 <div class="bar"><div class="wrap">
 <div class="cats" id="cats" role="tablist" aria-label="Category"></div>
-<div class="row"><input id="q" type="search" placeholder="Find a phrase in English" aria-label="Find a phrase"><div class="sp" id="sp" role="group" aria-label="I speak as"><button id="spm" aria-pressed="true" title="Forms a male speaker says">Male</button><button id="spf" aria-pressed="false" title="Forms a female speaker says">Female</button></div></div>
+<div class="row"><input id="q" type="search" placeholder="Find a phrase in English" aria-label="Find a phrase"></div>
 </div></div>
 
 <style>
@@ -85,13 +85,13 @@ main{padding:14px 0 40px}
 <script id="data" type="application/json">/*__DATA__*/</script>
 <script>
 {
-const D=JSON.parse(document.getElementById('data').textContent);
+const D=JSON.parse(document.getElementById('data').textContent),cfg0=D.languages.defaults;
 // Show only the active phrase set (data/phrases.json sets.active); categories left empty are hidden.
 {const S=D.phrases.sets,a=S&&S.active&&S[S.active];if(a){D.phrases.phrases=D.phrases.phrases.filter(p=>a.includes(p.id));D.phrases.categories=D.phrases.categories.filter(c=>D.phrases.phrases.some(p=>p.cat===c.id))}}
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return localStorage.getItem('get_by.'+k)??d}catch{return d}},set(k,v){try{localStorage.setItem('get_by.'+k,v)}catch{}}};
-const st={lang:store.get('lang',D.languages.languages[0].code),cat:store.get('cat',D.phrases.categories[0].id),fem:store.get('fem','0')==='1',q:''};
+const st={lang:store.get('lang',D.languages.languages[0].code),cat:store.get('cat',D.phrases.categories[0].id),fem:cfg0.speaker==='female',q:''};
 if(!D.lang[st.lang])st.lang=D.languages.languages[0].code;
 if(!D.phrases.categories.some(c=>c.id===st.cat))st.cat=D.phrases.categories[0].id; // a saved tab may be hidden by the active set
 const L=()=>D.languages.languages.find(l=>l.code===st.lang);
@@ -155,12 +155,10 @@ function renderCards(){
   $('blurb').textContent=q?`${list.length} match${list.length===1?'':'es'}`:c.blurb;
   $('cards').innerHTML=list.length?list.map(p=>{const e=entry(p.id);return`<article class="card" lang="${esc(st.lang)}"><div class="en" lang="en">${esc(p.en)}${p.ctx?` · ${esc(p.ctx)}`:''}</div><div class="t">${esc(e.t)}</div>${e.r?`<div class="r" lang="${esc(st.lang)}-Latn">${esc(e.r)}</div>`:''}${e.n?`<div class="n" lang="en">${esc(e.n)}</div>`:''}<div class="acts"><button class="play" data-p="${esc(p.id)}">▶ Hear it</button><button class="slow" data-s="${esc(p.id)}" aria-label="Hear it slowly">Slow</button><button class="show" data-b="${esc(p.id)}" aria-label="Show it large">Show</button></div></article>`}).join(''):'<p class="empty">Nothing matches. Try one word, like "where" or "water".</p>';
 }
-const all=()=>{$('sp').hidden=!Object.values(D.lang[st.lang].phrases).some(e=>e.tf);renderLangs();renderCats();renderVoice();renderCards()};
+const all=()=>{renderLangs();renderCats();renderVoice();renderCards()};
 $('langs').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;st.lang=b.dataset.l;store.set('lang',st.lang);all()});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;st.cat=b.dataset.c;st.q='';$('q').value='';store.set('cat',st.cat);renderCats();renderCards();b.scrollIntoView({inline:'center',block:'nearest'})});
 $('q').addEventListener('input',e=>{st.q=e.target.value;renderCats();renderCards()});
-const setSp=f=>{st.fem=f;store.set('fem',f?'1':'0');$('spm').setAttribute('aria-pressed',!f);$('spf').setAttribute('aria-pressed',f);renderCards()};
-$('spm').addEventListener('click',()=>setSp(false));$('spf').addEventListener('click',()=>setSp(true));
 $('cards').addEventListener('click',e=>{
   const p=e.target.closest('[data-p]'),s=e.target.closest('[data-s]'),b=e.target.closest('[data-b]');
   if(p)play(p.dataset.p,false);
@@ -170,7 +168,7 @@ $('cards').addEventListener('click',e=>{
 const close=()=>$('big').classList.remove('on');
 $('bx').addEventListener('click',close);$('big').addEventListener('click',e=>{if(e.target.id==='big')close()});
 addEventListener('keydown',e=>{if(e.key==='Escape')close()});
-setSp(st.fem);all();
+all();
 }
 </script>
 </body></html>
