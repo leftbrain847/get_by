@@ -4,7 +4,7 @@ The travel phrases you actually need: 100 core phrases in Spanish, French, Itali
 
 ## Run
 ```
-node scripts/build.mjs          # writes out/get_by.html; open it in a browser
+node scripts/build.mjs          # fetches clips from the audio branch, writes out/get_by.html; open it in a browser
 ```
 
 ## Test

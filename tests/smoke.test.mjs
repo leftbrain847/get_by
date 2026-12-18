@@ -25,6 +25,9 @@ test('loads nothing from another host', () => {
 });
 
 test('committed living version matches the current build', () => {
+  // Rebuild with the clips the live file itself carries, so CI needs no network and no audio branch to check it.
   const live = readFileSync(new URL('../live/Get By.html', import.meta.url), 'utf8');
-  assert.equal(live, makePublic(html), 'live/Get By.html is stale: rebuild and run snapshot.mjs --live');
+  const m = live.match(/<script id="data" type="application\/json">([\s\S]*?)<\/script>/);
+  assert.ok(m, 'live file has no data block');
+  assert.equal(live, makePublic(build(data, JSON.parse(m[1]).audio)), 'live/Get By.html is stale: rebuild and run snapshot.mjs --live');
 });

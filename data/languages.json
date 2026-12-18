@@ -1,11 +1,12 @@
 {
-  "$comment": "One entry per language. engine picks the audio source per language (device = phone's own voice via speechSynthesis; kokoro = pre-rendered files, once the render workflow lands). kokoro_* fields are read by the render workflow; voices chosen from the best-graded entries in Kokoro's VOICES.md.",
+  "$comment": "One entry per language. engine picks the audio source (auto = Kokoro clip when one exists, else the device voice; device = always the phone's own voice). kokoro_* fields are read by scripts/render_audio.py; voices chosen from the best-graded entries in Kokoro's VOICES.md.",
   "defaults": {
-    "engine": "device",
+    "engine": "auto",
     "slow_rate": 0.6,
     "normal_rate": 0.95,
     "speech_timeout_ms": 1500,
-    "after_cancel_ms": 80
+    "after_cancel_ms": 80,
+    "slow_clip_rate": 0.7
   },
   "languages": [
     {
@@ -14,7 +15,7 @@
       "native": "Español",
       "bcp47": "es-ES",
       "needs_roman": false,
-      "engine": "device",
+      "engine": "auto",
       "kokoro_lang": "e",
       "kokoro_voice": "ef_dora"
     },
@@ -24,7 +25,7 @@
       "native": "Français",
       "bcp47": "fr-FR",
       "needs_roman": false,
-      "engine": "device",
+      "engine": "auto",
       "kokoro_lang": "f",
       "kokoro_voice": "ff_siwis"
     },
@@ -34,7 +35,7 @@
       "native": "Italiano",
       "bcp47": "it-IT",
       "needs_roman": false,
-      "engine": "device",
+      "engine": "auto",
       "kokoro_lang": "i",
       "kokoro_voice": "if_sara"
     },
@@ -44,7 +45,7 @@
       "native": "Português",
       "bcp47": "pt-BR",
       "needs_roman": false,
-      "engine": "device",
+      "engine": "auto",
       "kokoro_lang": "p",
       "kokoro_voice": "pf_dora"
     },
@@ -54,7 +55,7 @@
       "native": "हिन्दी",
       "bcp47": "hi-IN",
       "needs_roman": true,
-      "engine": "device",
+      "engine": "auto",
       "kokoro_lang": "h",
       "kokoro_voice": "hf_alpha"
     },
@@ -64,7 +65,7 @@
       "native": "日本語",
       "bcp47": "ja-JP",
       "needs_roman": true,
-      "engine": "device",
+      "engine": "auto",
       "kokoro_lang": "j",
       "kokoro_voice": "jf_alpha"
     },
@@ -74,7 +75,7 @@
       "native": "中文",
       "bcp47": "zh-CN",
       "needs_roman": true,
-      "engine": "device",
+      "engine": "auto",
       "kokoro_lang": "z",
       "kokoro_voice": "zf_xiaobei"
     }
