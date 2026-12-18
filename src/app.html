@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get By</title>
+<meta name="claude:search" content="Get By is a phone-first travel phrase app with 100 core phrases in Spanish, French, Italian, Portuguese, Hindi, Japanese and Mandarin. Tap a card to hear it, slow it down, or show it big to a local. Like a pocket phrasebook with audio.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf7f0,#14110d);--card:light-dark(#fff,#211c16);--ink:light-dark(#1d1710,#f3ece2);--mute:light-dark(#6e6253,#a99a87);--line:light-dark(#ebe2d5,#352d24);--sun:#f2a516;--sea:#0e6b74;--hot:#e0462b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,system-ui,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Hiragino Sans","PingFang SC",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:760px;margin:auto;padding:0 16px}
+</style></head><body>
+<style>
+header{background:var(--sea);color:#fff;padding:20px 0 14px;position:relative;overflow:hidden}
+header h1{margin:0;font-size:40px;line-height:1.05;letter-spacing:-.02em}
+header p{margin:4px 0 14px;opacity:.88}
+header svg{position:absolute;right:6px;top:8px;width:96px;pointer-events:none}
+header p{max-width:calc(100% - 96px)}
+.langs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x mandatory}
+.langs button{flex:none;scroll-snap-align:start;border:2px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600}
+.langs button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#1d1710}
+</style>
+<header><div class="wrap">
+<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="130" cy="60" r="46" fill="#f2a516"/><rect x="58" y="70" width="48" height="34" rx="10" fill="#fff"/><path d="M70 104l-4 14 16-14z" fill="#fff"/><circle cx="72" cy="87" r="4" fill="#0e6b74"/><circle cx="82" cy="87" r="4" fill="#0e6b74"/><circle cx="92" cy="87" r="4" fill="#0e6b74"/></svg>
+<h1>Get By</h1>
+<p>The phrases you actually need, in the language you're about to land in.</p>
+<nav class="langs" id="langs" aria-label="Language"></nav>
+</div></header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.cats{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory}
+.cats button{flex:none;scroll-snap-align:start;border:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px;font-size:15px}
+.cats button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:flex;gap:8px;margin-top:8px;align-items:center}
+.row input{flex:1;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+.sp[hidden]{display:none}.sp{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;flex:none}
+.sp button{border:0;background:var(--card);padding:0 10px;min-height:44px;font-size:14px}
+.sp button[aria-pressed=true]{background:var(--sea);color:#fff}
+</style>
+<div class="bar"><div class="wrap">
+<div class="cats" id="cats" role="tablist" aria-label="Category"></div>
+<div class="row"><input id="q" type="search" placeholder="Find a phrase in English" aria-label="Find a phrase"><div class="sp" id="sp" role="group" aria-label="I speak as"><button id="spm" aria-pressed="true" title="Forms a man says">I'm a man</button><button id="spf" aria-pressed="false" title="Forms a woman says">I'm a woman</button></div></div>
+</div></div>
+
+<style>
+main{padding:14px 0 40px}
+.blurb{color:var(--mute);margin:0 0 10px;font-size:15px}
+.voice{font-size:14px;color:var(--mute);margin:0 0 12px}
+.voice b{color:var(--hot)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:6px}
+.card .en{font-size:14px;color:var(--mute)}
+.card .t{font-size:24px;line-height:1.25;font-weight:650}
+.card .r{font-size:15px;color:var(--sea);font-style:italic}
+:root[data-theme=dark] .card .r{color:#5ec7cf}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .card .r{color:#5ec7cf}}
+.card .n{font-size:13px;color:var(--mute)}
+.acts{display:flex;gap:6px;margin-top:4px}
+.acts button{border:0;border-radius:10px;min-height:44px;padding:0 14px;font-weight:600}
+.play{background:var(--sun);color:#1d1710;flex:1}
+.slow,.show{background:transparent;border:1px solid var(--line)!important}
+.empty{color:var(--mute);padding:20px 0}
+.foot{color:var(--mute);font-size:13px;margin-top:24px}
+</style>
+<main><div class="wrap">
+<p class="blurb" id="blurb"></p>
+<p class="voice" id="voice"></p>
+<div class="cards" id="cards"></div>
+<p class="foot">Translations are machine-written and not yet checked by native speakers. Audio is your phone's own voice for now.</p>
+</div></main>
+
+<style>
+#big{position:fixed;inset:0;z-index:20;background:var(--sun);color:#1d1710;display:none;flex-direction:column;justify-content:center;align-items:center;padding:24px;text-align:center}
+#big.on{display:flex}
+#big .t{font-size:clamp(40px,11vw,88px);line-height:1.1;font-weight:700;line-break:strict;word-break:keep-all;overflow-wrap:anywhere}
+#big .r{font-size:22px;margin-top:16px;font-style:italic}
+#big .en{font-size:16px;margin-top:8px;opacity:.75}
+#big button{margin-top:28px;border:2px solid #1d1710;background:transparent;border-radius:12px;min-height:44px;padding:0 20px;font-weight:700}
+</style>
+<div id="big" role="dialog" aria-modal="true" aria-label="Phrase shown large"><div class="t" id="bt"></div><div class="r" id="br"></div><div class="en" id="be"></div><button id="bx">Close</button></div>
+
+<script id="data" type="application/json">/*__DATA__*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return localStorage.getItem('get_by.'+k)??d}catch{return d}},set(k,v){try{localStorage.setItem('get_by.'+k,v)}catch{}}};
+const st={lang:store.get('lang',D.languages.languages[0].code),cat:store.get('cat',D.phrases.categories[0].id),fem:store.get('fem','0')==='1',q:''};
+if(!D.lang[st.lang])st.lang=D.languages.languages[0].code;
+const L=()=>D.languages.languages.find(l=>l.code===st.lang);
+const cfg=D.languages.defaults;
+let voices=[];
+const loadVoices=()=>{try{voices=speechSynthesis.getVoices()}catch{voices=[]}};
+if('speechSynthesis' in window){loadVoices();speechSynthesis.addEventListener?.('voiceschanged',()=>{loadVoices();renderVoice()})}
+const pickVoice=l=>{const b=l.bcp47.toLowerCase(),p=b.split('-')[0];return voices.find(v=>v.lang.toLowerCase().replace('_','-')===b)||voices.find(v=>v.lang.toLowerCase().startsWith(p))};
+function speak(text,rate){
+  if(!('speechSynthesis' in window))return;
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text),l=L(),v=pickVoice(l);u.lang=l.bcp47;if(v)u.voice=v;u.rate=rate;speechSynthesis.speak(u)}catch{}
+}
+const entry=id=>{const e=D.lang[st.lang].phrases[id]||{};const f=st.fem&&e.tf;return{t:f?e.tf:e.t,r:f&&e.rf?e.rf:e.r,n:e.n}};
+function renderLangs(){$('langs').innerHTML=D.languages.languages.map(l=>`<button data-l="${esc(l.code)}" aria-pressed="${l.code===st.lang}">${esc(l.native)}${l.native!==l.name?` <small>${esc(l.name.split(' ')[0])}</small>`:''}</button>`).join('');document.documentElement.lang=st.lang}
+function renderCats(){$('cats').innerHTML=D.phrases.categories.map(c=>`<button role="tab" data-c="${esc(c.id)}" aria-pressed="${!st.q&&c.id===st.cat}">${esc(c.name)}</button>`).join('')}
+function renderVoice(){
+  const l=L();
+  if(!('speechSynthesis' in window)){$('voice').innerHTML='<b>This browser has no speech voice.</b> Text still works.';return}
+  const v=pickVoice(l);
+  $('voice').innerHTML=v?`Voice: ${esc(v.name)}`:(voices.length?`<b>No ${esc(l.name)} voice on this device.</b> Add one in your phone's speech settings.`:'Loading voices…');
+}
+function renderCards(){
+  const q=st.q.trim().toLowerCase(),c=D.phrases.categories.find(x=>x.id===st.cat);
+  const list=D.phrases.phrases.filter(p=>q?p.en.toLowerCase().includes(q):p.cat===st.cat);
+  $('blurb').textContent=q?`${list.length} match${list.length===1?'':'es'}`:c.blurb;
+  $('cards').innerHTML=list.length?list.map(p=>{const e=entry(p.id);return`<article class="card" lang="${esc(st.lang)}"><div class="en" lang="en">${esc(p.en)}${p.ctx?` · ${esc(p.ctx)}`:''}</div><div class="t">${esc(e.t)}</div>${e.r?`<div class="r" lang="${esc(st.lang)}-Latn">${esc(e.r)}</div>`:''}${e.n?`<div class="n" lang="en">${esc(e.n)}</div>`:''}<div class="acts"><button class="play" data-p="${esc(p.id)}">▶ Hear it</button><button class="slow" data-s="${esc(p.id)}" aria-label="Hear it slowly">Slow</button><button class="show" data-b="${esc(p.id)}" aria-label="Show it large">Show</button></div></article>`}).join(''):'<p class="empty">Nothing matches. Try one word, like "where" or "water".</p>';
+}
+const all=()=>{$('sp').hidden=!Object.values(D.lang[st.lang].phrases).some(e=>e.tf);renderLangs();renderCats();renderVoice();renderCards()};
+$('langs').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;st.lang=b.dataset.l;store.set('lang',st.lang);all()});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;st.cat=b.dataset.c;st.q='';$('q').value='';store.set('cat',st.cat);renderCats();renderCards();b.scrollIntoView({inline:'center',block:'nearest'})});
+$('q').addEventListener('input',e=>{st.q=e.target.value;renderCats();renderCards()});
+const setSp=f=>{st.fem=f;store.set('fem',f?'1':'0');$('spm').setAttribute('aria-pressed',!f);$('spf').setAttribute('aria-pressed',f);renderCards()};
+$('spm').addEventListener('click',()=>setSp(false));$('spf').addEventListener('click',()=>setSp(true));
+$('cards').addEventListener('click',e=>{
+  const p=e.target.closest('[data-p]'),s=e.target.closest('[data-s]'),b=e.target.closest('[data-b]');
+  if(p)speak(entry(p.dataset.p).t,cfg.normal_rate);
+  if(s)speak(entry(s.dataset.s).t,cfg.slow_rate);
+  if(b){const id=b.dataset.b,x=entry(id),ph=D.phrases.phrases.find(q=>q.id===id);$('bt').textContent=x.t;$('bt').lang=st.lang;$('br').textContent=x.r||'';$('be').textContent=ph.en;$('big').classList.add('on');$('bx').focus()}
+});
+const close=()=>$('big').classList.remove('on');
+$('bx').addEventListener('click',close);$('big').addEventListener('click',e=>{if(e.target.id==='big')close()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+setSp(st.fem);all();
+}
+</script>
+</body></html>
