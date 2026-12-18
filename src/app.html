@@ -98,18 +98,22 @@ const loadVoices=()=>{try{voices=speechSynthesis.getVoices()}catch{voices=[]}};
 if('speechSynthesis' in window){loadVoices();speechSynthesis.addEventListener?.('voiceschanged',()=>{loadVoices();renderVoice()})}
 const pickVoice=l=>{const b=l.bcp47.toLowerCase(),p=b.split('-')[0];return voices.find(v=>v.lang.toLowerCase().replace('_','-')===b)||voices.find(v=>v.lang.toLowerCase().startsWith(p))};
 function setVoiceMsg(html){$('voice').innerHTML=html}
+let seq=0,failShown=false;
+function fail(html){failShown=true;setVoiceMsg(html)}
 function speak(text,rate){
-  if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance!=='function'){setVoiceMsg('<b>No sound here: this viewer has no speech engine.</b> Open the page in Safari or Chrome.');return}
+  if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance!=='function'){fail('<b>No sound here: this viewer has no speech engine.</b> Open the page in Safari or Chrome.');return}
   try{
-    const ss=speechSynthesis,u=new SpeechSynthesisUtterance(text),l=L(),v=pickVoice(l);
+    const ss=speechSynthesis,u=new SpeechSynthesisUtterance(text),l=L(),v=pickVoice(l),my=++seq;
     u.lang=l.bcp47;if(v)u.voice=v;u.rate=rate;
-    let started=false;u.onstart=()=>{started=true};
-    u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled')setVoiceMsg(`<b>No sound: speech failed (${esc(e.error||'error')}).</b> Open the page in Safari or Chrome, and check the ring/silent switch.`)};
-    // iOS drops an utterance queued right after cancel(), so only cancel when something is actually playing.
-    if(ss.speaking||ss.pending)ss.cancel();
-    ss.resume();ss.speak(u);
-    setTimeout(()=>{if(!started&&!ss.speaking)setVoiceMsg('<b>No sound: this viewer blocked speech.</b> Open the page in Safari or Chrome, and check the ring/silent switch.')},cfg.speech_timeout_ms);
-  }catch(e){setVoiceMsg('<b>No sound: speech failed.</b> Open the page in Safari or Chrome.')}
+    let settled=false;
+    const ok=()=>{settled=true;if(failShown&&my===seq){failShown=false;renderVoice()}};
+    u.onstart=ok;u.onend=ok;
+    u.onerror=e=>{settled=true;if(my===seq&&e.error!=='interrupted'&&e.error!=='canceled')fail(`<b>No sound: speech failed (${esc(e.error||'error')}).</b> Open the page in Safari or Chrome, and check the ring/silent switch.`)};
+    const go=()=>{ss.resume();ss.speak(u)};
+    // iOS drops an utterance queued right after cancel(), so after a cancel wait a beat before speaking.
+    if(ss.speaking||ss.pending){ss.cancel();setTimeout(go,cfg.after_cancel_ms)}else go();
+    setTimeout(()=>{if(my===seq&&!settled&&!ss.speaking)fail('<b>No sound: this viewer blocked speech.</b> Open the page in Safari or Chrome, and check the ring/silent switch.')},cfg.speech_timeout_ms);
+  }catch(e){fail('<b>No sound: speech failed.</b> Open the page in Safari or Chrome.')}
 }
 const entry=id=>{const e=D.lang[st.lang].phrases[id]||{};const f=st.fem&&e.tf;return{t:f?e.tf:e.t,r:f&&e.rf?e.rf:e.r,n:e.n}};
 function renderLangs(){$('langs').innerHTML=D.languages.languages.map(l=>`<button data-l="${esc(l.code)}" aria-pressed="${l.code===st.lang}">${esc(l.native)}${l.native!==l.name?` <small>${esc(l.name.split(' ')[0])}</small>`:''}</button>`).join('');document.documentElement.lang=st.lang}

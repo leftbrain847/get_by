@@ -41,3 +41,12 @@ test('every language has an engine and a BCP 47 tag', () => {
     assert.match(l.bcp47, /^[a-z]{2}-[A-Z]{2}$/);
   }
 });
+
+test('speech timing settings exist and the page reads them', async () => {
+  const { readFileSync } = await import('node:fs');
+  const page = readFileSync(new URL('../src/app.html', import.meta.url), 'utf8');
+  for (const k of ['speech_timeout_ms', 'after_cancel_ms', 'normal_rate', 'slow_rate']) {
+    assert.ok(languages.defaults[k] > 0, `defaults.${k} must be a positive number`);
+    assert.ok(page.includes(`cfg.${k}`), `src/app.html never reads cfg.${k}`);
+  }
+});

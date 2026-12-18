@@ -4,7 +4,8 @@
     "engine": "device",
     "slow_rate": 0.6,
     "normal_rate": 0.95,
-    "speech_timeout_ms": 1500
+    "speech_timeout_ms": 1500,
+    "after_cancel_ms": 80
   },
   "languages": [
     {
