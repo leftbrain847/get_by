@@ -50,7 +50,7 @@ export function loadAudio(data, dir = join(ROOT, CONFIG.audioDir)) {
       for (const [suffix, text] of [['', e.t], ['_f', e.tf]]) {
         if (!text) continue;
         const file = `${l.code}/${p.id}${suffix}.mp3`, m = manifest[file];
-        if (!m || m.text !== text || m.voice !== l.kokoro_voice || !isPlainFile(join(dir, file))) continue;
+        if (!m || m.text !== text || m.voice !== (l.kokoro_voice || l.piper_voice) || !isPlainFile(join(dir, file))) continue;
         (out[l.code] ??= {})[p.id + suffix] = readFileSync(join(dir, file)).toString('base64');
       }
     }

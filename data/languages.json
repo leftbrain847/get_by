@@ -1,5 +1,5 @@
 {
-  "$comment": "One entry per language. engine picks the audio source (auto = Kokoro clip when one exists, else the device voice; device = always the phone's own voice). kokoro_* fields are read by scripts/render_audio.py; voices chosen from the best-graded entries in Kokoro's VOICES.md. onnx_lang is the language code kokoro-onnx uses (scripts/render_local.py). defaults.speaker picks the speaker-gendered wording (female: every Kokoro voice in use is female). A language with no kokoro_voice (Vietnamese: Kokoro has none, and the GitHub-hosted Piper voices have no tones) uses the device voice until a recording engine is added.",
+  "$comment": "One entry per language. engine picks the audio source (auto = Kokoro clip when one exists, else the device voice; device = always the phone's own voice). kokoro_* fields are read by scripts/render_audio.py; voices chosen from the best-graded entries in Kokoro's VOICES.md. onnx_lang is the language code kokoro-onnx uses (scripts/render_local.py). defaults.speaker picks the speaker-gendered wording (female: every Kokoro voice in use is female). Vietnamese has no Kokoro voice; it is recorded with Piper vi_VN-vais1000-medium (piper_voice), the one Piper Vietnamese voice whose phoneme map carries tones.",
   "defaults": {
     "engine": "auto",
     "slow_rate": 0.6,
@@ -93,7 +93,8 @@
       "native": "Tiếng Việt",
       "bcp47": "vi-VN",
       "needs_roman": false,
-      "engine": "device"
+      "engine": "auto",
+      "piper_voice": "vi_VN-vais1000-medium"
     }
   ]
 }

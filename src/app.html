@@ -144,7 +144,7 @@ function renderLangs(){$('langs').innerHTML=D.languages.languages.map(l=>`<butto
 function renderCats(){$('cats').innerHTML=D.phrases.categories.map(c=>`<button role="tab" data-c="${esc(c.id)}" aria-pressed="${!st.q&&c.id===st.cat}">${esc(c.name)}</button>`).join('')}
 function renderVoice(){
   const l=L(),n=Object.keys(D.audio?.[l.code]||{}).length;
-  if(n&&(l.engine||cfg.engine)!=='device'){$('voice').textContent=`Voice: Kokoro ${l.kokoro_voice}, recorded`;return}
+  if(n&&(l.engine||cfg.engine)!=='device'){$('voice').textContent=`Voice: ${l.kokoro_voice?'Kokoro '+l.kokoro_voice:'Piper '+l.piper_voice}, recorded`;return}
   if(!n)$('voice').dataset.norec='1';else delete $('voice').dataset.norec;
   const pre=n?'':`No recording for ${esc(l.name)} yet. `;
   if(!('speechSynthesis' in window)){$('voice').innerHTML=`<b>${pre}This browser has no speech voice.</b> Text still works.`;return}

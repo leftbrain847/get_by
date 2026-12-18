@@ -11,7 +11,7 @@ def test_plan_covers_every_phrase_and_female_form():
     langs, phrases, files = ra.load()
     clips = ra.plan(langs, phrases, files)
     kokoro = [l for l in langs["languages"] if l.get("kokoro_voice")]
-    assert all(l.get("kokoro_voice") or l.get("engine") == "device" for l in langs["languages"])
+    assert all(l.get("kokoro_voice") or l.get("piper_voice") or l.get("engine") == "device" for l in langs["languages"])
     assert len(kokoro) == 7
     female = sum(1 for l in kokoro for e in files[l["code"]]["phrases"].values() if e.get("tf"))
     assert len(clips) == len(kokoro) * len(phrases["phrases"]) + female
