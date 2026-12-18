@@ -1,102 +1,418 @@
-{"lang":"ja","phrases":{
-"hello":{"t":"こんにちは","r":"konnichiwa"},
-"goodbye":{"t":"さようなら","r":"sayōnara","n":"Casual partings often use では、また (dewa, mata)"},
-"please":{"t":"お願いします","r":"onegaishimasu","n":"When requesting something; add after the item"},
-"thank_you":{"t":"ありがとうございます","r":"arigatō gozaimasu"},
-"thank_you_very_much":{"t":"どうもありがとうございます","r":"dōmo arigatō gozaimasu"},
-"youre_welcome":{"t":"どういたしまして","r":"dō itashimashite"},
-"yes":{"t":"はい","r":"hai"},
-"no":{"t":"いいえ","r":"iie","n":"Often softened; いいです (ii desu) politely declines offers"},
-"excuse_me":{"t":"すみません","r":"sumimasen","n":"Also means sorry and calls a waiter"},
-"sorry":{"t":"ごめんなさい","r":"gomen nasai"},
-"good_morning":{"t":"おはようございます","r":"ohayō gozaimasu"},
-"good_evening":{"t":"こんばんは","r":"konbanwa"},
-"dont_understand":{"t":"わかりません","r":"wakarimasen"},
-"understand":{"t":"わかりました","r":"wakarimashita"},
-"speak_english":{"t":"英語を話せますか？","r":"eigo o hanasemasu ka?"},
-"speak_little":{"t":"日本語は少しだけ話せます","r":"nihongo wa sukoshi dake hanasemasu"},
-"repeat":{"t":"もう一度言ってください","r":"mō ichido itte kudasai"},
-"slower":{"t":"もっとゆっくりお願いします","r":"motto yukkuri onegaishimasu"},
-"what_mean":{"t":"これはどういう意味ですか？","r":"kore wa dō iu imi desu ka?"},
-"how_say":{"t":"これは何と言いますか？","r":"kore wa nan to iimasu ka?"},
-"write_down":{"t":"書いてもらえますか？","r":"kaite moraemasu ka?"},
-"dont_know":{"t":"わかりません","r":"wakarimasen","n":"Same as 'I don't understand'; 知りません (shirimasen) is blunter"},
-"one_moment":{"t":"ちょっと待ってください","r":"chotto matte kudasai"},
-"show_me":{"t":"見せてもらえますか？","r":"misete moraemasu ka?"},
-"where_bathroom":{"t":"トイレはどこですか？","r":"toire wa doko desu ka?"},
-"where_station":{"t":"駅はどこですか？","r":"eki wa doko desu ka?"},
-"where_bus":{"t":"バス停はどこですか？","r":"basutei wa doko desu ka?"},
-"how_get_here":{"t":"ここへはどうやって行きますか？","r":"koko e wa dō yatte ikimasu ka?"},
-"take_me_here":{"t":"ここまでお願いします","r":"koko made onegaishimasu"},
-"stop_here":{"t":"ここで止めてください","r":"koko de tomete kudasai"},
-"is_it_far":{"t":"遠いですか？","r":"tōi desu ka?"},
-"left":{"t":"左","r":"hidari"},
-"right":{"t":"右","r":"migi"},
-"straight":{"t":"まっすぐ","r":"massugu"},
-"one_ticket":{"t":"切符を一枚お願いします","r":"kippu o ichimai onegaishimasu"},
-"right_train":{"t":"この電車で合っていますか？","r":"kono densha de atte imasu ka?"},
-"what_time_leave":{"t":"何時に出発しますか？","r":"nanji ni shuppatsu shimasu ka?"},
-"im_lost":{"t":"道に迷いました","r":"michi ni mayoimashita"},
-"table_two":{"t":"二人です","r":"futari desu","n":"How you answer 'how many?' at the door"},
-"menu":{"t":"メニューをお願いします","r":"menyū o onegaishimasu"},
-"recommend":{"t":"おすすめは何ですか？","r":"osusume wa nan desu ka?"},
-"ill_have_this":{"t":"これをお願いします","r":"kore o onegaishimasu"},
-"water":{"t":"お水をお願いします","r":"omizu o onegaishimasu"},
-"coffee":{"t":"コーヒーを一つお願いします","r":"kōhī o hitotsu onegaishimasu"},
-"beer":{"t":"ビールを一つお願いします","r":"bīru o hitotsu onegaishimasu"},
-"no_ice":{"t":"氷なしでお願いします","r":"kōri nashi de onegaishimasu"},
-"not_spicy":{"t":"辛くしないでください","r":"karaku shinaide kudasai"},
-"vegetarian":{"t":"私はベジタリアンです","r":"watashi wa bejitarian desu","n":"Fish broth (dashi) is common; ask about it"},
-"allergic_nuts":{"t":"ナッツアレルギーがあります","r":"nattsu arerugī ga arimasu"},
-"delicious":{"t":"おいしいです","r":"oishii desu"},
-"check":{"t":"お会計をお願いします","r":"okaikei o onegaishimasu"},
-"to_go":{"t":"持ち帰りでお願いします","r":"mochikaeri de onegaishimasu"},
-"how_much":{"t":"いくらですか？","r":"ikura desu ka?"},
-"too_expensive":{"t":"高すぎます","r":"takasugimasu"},
-"discount":{"t":"安くしてもらえますか？","r":"yasuku shite moraemasu ka?","n":"Bargaining is uncommon in most Japanese shops"},
-"just_looking":{"t":"見ているだけです","r":"mite iru dake desu"},
-"ill_take_it":{"t":"これにします","r":"kore ni shimasu"},
-"pay_card":{"t":"カードで払えますか？","r":"kādo de haraemasu ka?"},
-"cash_only":{"t":"現金だけですか？","r":"genkin dake desu ka?"},
-"receipt":{"t":"レシートをもらえますか？","r":"reshīto o moraemasu ka?"},
-"where_atm":{"t":"ATMはどこですか？","r":"ē-tī-emu wa doko desu ka?"},
-"have_change":{"t":"お釣りはありますか？","r":"otsuri wa arimasu ka?"},
-"bag":{"t":"袋をお願いします","r":"fukuro o onegaishimasu"},
-"open_now":{"t":"今、開いていますか？","r":"ima, aite imasu ka?"},
-"have_reservation":{"t":"予約しています","r":"yoyaku shite imasu"},
-"have_room":{"t":"部屋は空いていますか？","r":"heya wa aite imasu ka?"},
-"two_nights":{"t":"二泊です","r":"nihaku desu"},
-"checkout_time":{"t":"チェックアウトは何時ですか？","r":"chekku auto wa nanji desu ka?"},
-"wifi_password":{"t":"Wi-Fiのパスワードは何ですか？","r":"wai-fai no pasuwādo wa nan desu ka?"},
-"breakfast_included":{"t":"朝食は付いていますか？","r":"chōshoku wa tsuite imasu ka?"},
-"leave_bag":{"t":"荷物を預けてもいいですか？","r":"nimotsu o azukete mo ii desu ka?"},
-"ac_broken":{"t":"エアコンが動きません","r":"eakon ga ugokimasen"},
-"call_taxi":{"t":"タクシーを呼んでもらえますか？","r":"takushī o yonde moraemasu ka?"},
-"key":{"t":"鍵をお願いします","r":"kagi o onegaishimasu"},
-"how_are_you":{"t":"お元気ですか？","r":"ogenki desu ka?","n":"Used less than in English; fine to skip with strangers"},
-"im_fine":{"t":"元気です、ありがとうございます","r":"genki desu, arigatō gozaimasu"},
-"whats_your_name":{"t":"お名前は何ですか？","r":"onamae wa nan desu ka?"},
-"nice_meet":{"t":"はじめまして","r":"hajimemashite"},
-"where_from":{"t":"どこから来ましたか？","r":"doko kara kimashita ka?"},
-"from_us":{"t":"アメリカから来ました","r":"amerika kara kimashita"},
-"first_time":{"t":"ここは初めてです","r":"koko wa hajimete desu"},
-"beautiful":{"t":"ここはきれいですね","r":"koko wa kirei desu ne"},
-"can_photo":{"t":"写真を撮ってもいいですか？","r":"shashin o totte mo ii desu ka?"},
-"cheers":{"t":"乾杯！","r":"kanpai!"},
-"see_you":{"t":"また後で","r":"mata ato de"},
-"nice_day":{"t":"良い一日を","r":"yoi ichinichi o"},
-"help":{"t":"助けて！","r":"tasukete!"},
-"can_you_help":{"t":"助けてもらえますか？","r":"tasukete moraemasu ka?"},
-"emergency":{"t":"緊急です","r":"kinkyū desu"},
-"call_police":{"t":"警察を呼んでください！","r":"keisatsu o yonde kudasai!","n":"Police number in Japan is 110"},
-"call_ambulance":{"t":"救急車を呼んでください！","r":"kyūkyūsha o yonde kudasai!","n":"Ambulance and fire number in Japan is 119"},
-"need_doctor":{"t":"医者が必要です","r":"isha ga hitsuyō desu"},
-"where_hospital":{"t":"病院はどこですか？","r":"byōin wa doko desu ka?"},
-"where_pharmacy":{"t":"薬局はどこですか？","r":"yakkyoku wa doko desu ka?"},
-"feel_sick":{"t":"気分が悪いです","r":"kibun ga warui desu"},
-"lost_passport":{"t":"パスポートをなくしました","r":"pasupōto o nakushimashita"},
-"stolen_wallet":{"t":"財布を盗まれました","r":"saifu o nusumaremashita"},
-"fire":{"t":"火事だ！","r":"kaji da!"},
-"leave_alone":{"t":"やめてください！","r":"yamete kudasai!"},
-"where_embassy":{"t":"大使館はどこですか？","r":"taishikan wa doko desu ka?"}
-}}
+{
+  "lang": "ja",
+  "phrases": {
+    "hello": {
+      "t": "こんにちは",
+      "r": "konnichiwa"
+    },
+    "goodbye": {
+      "t": "さようなら",
+      "r": "sayōnara",
+      "n": "Casual partings often use では、また (dewa, mata)"
+    },
+    "please": {
+      "t": "お願いします",
+      "r": "onegaishimasu",
+      "n": "When requesting something; add after the item"
+    },
+    "thank_you": {
+      "t": "ありがとうございます",
+      "r": "arigatō gozaimasu"
+    },
+    "thank_you_very_much": {
+      "t": "どうもありがとうございます",
+      "r": "dōmo arigatō gozaimasu"
+    },
+    "youre_welcome": {
+      "t": "どういたしまして",
+      "r": "dō itashimashite"
+    },
+    "yes": {
+      "t": "はい",
+      "r": "hai"
+    },
+    "no": {
+      "t": "いいえ",
+      "r": "iie",
+      "n": "Often softened; いいです (ii desu) politely declines offers"
+    },
+    "excuse_me": {
+      "t": "すみません",
+      "r": "sumimasen",
+      "n": "Also means sorry and calls a waiter"
+    },
+    "sorry": {
+      "t": "申し訳ありません",
+      "r": "mōshiwake arimasen",
+      "n": "Formal; すみません (sumimasen) also works"
+    },
+    "good_morning": {
+      "t": "おはようございます",
+      "r": "ohayō gozaimasu"
+    },
+    "good_evening": {
+      "t": "こんばんは",
+      "r": "konbanwa"
+    },
+    "dont_understand": {
+      "t": "わかりません",
+      "r": "wakarimasen"
+    },
+    "understand": {
+      "t": "わかりました",
+      "r": "wakarimashita"
+    },
+    "speak_english": {
+      "t": "英語を話せますか？",
+      "r": "eigo o hanasemasu ka?"
+    },
+    "speak_little": {
+      "t": "日本語は少しだけ話せます",
+      "r": "nihongo wa sukoshi dake hanasemasu"
+    },
+    "repeat": {
+      "t": "もう一度言ってください",
+      "r": "mō ichido itte kudasai"
+    },
+    "slower": {
+      "t": "もっとゆっくりお願いします",
+      "r": "motto yukkuri onegaishimasu"
+    },
+    "what_mean": {
+      "t": "これはどういう意味ですか？",
+      "r": "kore wa dō iu imi desu ka?"
+    },
+    "how_say": {
+      "t": "これは何と言いますか？",
+      "r": "kore wa nan to iimasu ka?"
+    },
+    "write_down": {
+      "t": "書いてもらえますか？",
+      "r": "kaite moraemasu ka?"
+    },
+    "dont_know": {
+      "t": "わかりません",
+      "r": "wakarimasen",
+      "n": "Same as 'I don't understand'; 知りません (shirimasen) is blunter"
+    },
+    "one_moment": {
+      "t": "ちょっと待ってください",
+      "r": "chotto matte kudasai"
+    },
+    "show_me": {
+      "t": "見せてもらえますか？",
+      "r": "misete moraemasu ka?"
+    },
+    "where_bathroom": {
+      "t": "トイレはどこですか？",
+      "r": "toire wa doko desu ka?"
+    },
+    "where_station": {
+      "t": "駅はどこですか？",
+      "r": "eki wa doko desu ka?"
+    },
+    "where_bus": {
+      "t": "バス停はどこですか？",
+      "r": "basutei wa doko desu ka?"
+    },
+    "how_get_here": {
+      "t": "ここへはどうやって行きますか？",
+      "r": "koko e wa dō yatte ikimasu ka?"
+    },
+    "take_me_here": {
+      "t": "ここまでお願いします",
+      "r": "koko made onegaishimasu"
+    },
+    "stop_here": {
+      "t": "ここで止めてください",
+      "r": "koko de tomete kudasai"
+    },
+    "is_it_far": {
+      "t": "遠いですか？",
+      "r": "tōi desu ka?"
+    },
+    "left": {
+      "t": "左",
+      "r": "hidari"
+    },
+    "right": {
+      "t": "右",
+      "r": "migi"
+    },
+    "straight": {
+      "t": "まっすぐ",
+      "r": "massugu"
+    },
+    "one_ticket": {
+      "t": "切符を一枚お願いします",
+      "r": "kippu o ichimai onegaishimasu"
+    },
+    "right_train": {
+      "t": "この電車で合っていますか？",
+      "r": "kono densha de atte imasu ka?"
+    },
+    "what_time_leave": {
+      "t": "何時に出発しますか？",
+      "r": "nanji ni shuppatsu shimasu ka?"
+    },
+    "im_lost": {
+      "t": "道に迷いました",
+      "r": "michi ni mayoimashita"
+    },
+    "table_two": {
+      "t": "二人です",
+      "r": "futari desu",
+      "n": "How you answer 'how many?' at the door"
+    },
+    "menu": {
+      "t": "メニューをお願いします",
+      "r": "menyū o onegaishimasu"
+    },
+    "recommend": {
+      "t": "おすすめは何ですか？",
+      "r": "osusume wa nan desu ka?"
+    },
+    "ill_have_this": {
+      "t": "これをお願いします",
+      "r": "kore o onegaishimasu"
+    },
+    "water": {
+      "t": "お水をお願いします",
+      "r": "omizu o onegaishimasu"
+    },
+    "coffee": {
+      "t": "コーヒーを一つお願いします",
+      "r": "kōhī o hitotsu onegaishimasu"
+    },
+    "beer": {
+      "t": "ビールを一つお願いします",
+      "r": "bīru o hitotsu onegaishimasu"
+    },
+    "no_ice": {
+      "t": "氷なしでお願いします",
+      "r": "kōri nashi de onegaishimasu"
+    },
+    "not_spicy": {
+      "t": "辛くしないでください",
+      "r": "karaku shinaide kudasai"
+    },
+    "vegetarian": {
+      "t": "私はベジタリアンです",
+      "r": "watashi wa bejitarian desu",
+      "n": "Fish broth (dashi) is common; ask about it"
+    },
+    "allergic_nuts": {
+      "t": "ナッツとピーナッツのアレルギーがあります",
+      "r": "nattsu to pīnattsu no arerugī ga arimasu"
+    },
+    "delicious": {
+      "t": "おいしいです",
+      "r": "oishii desu"
+    },
+    "check": {
+      "t": "お会計をお願いします",
+      "r": "okaikei o onegaishimasu"
+    },
+    "to_go": {
+      "t": "持ち帰りでお願いします",
+      "r": "mochikaeri de onegaishimasu"
+    },
+    "how_much": {
+      "t": "いくらですか？",
+      "r": "ikura desu ka?"
+    },
+    "too_expensive": {
+      "t": "高すぎます",
+      "r": "takasugimasu"
+    },
+    "discount": {
+      "t": "安くしてもらえますか？",
+      "r": "yasuku shite moraemasu ka?",
+      "n": "Bargaining is uncommon in most Japanese shops"
+    },
+    "just_looking": {
+      "t": "見ているだけです",
+      "r": "mite iru dake desu"
+    },
+    "ill_take_it": {
+      "t": "これにします",
+      "r": "kore ni shimasu"
+    },
+    "pay_card": {
+      "t": "カードで払えますか？",
+      "r": "kādo de haraemasu ka?"
+    },
+    "cash_only": {
+      "t": "現金だけですか？",
+      "r": "genkin dake desu ka?"
+    },
+    "receipt": {
+      "t": "レシートをもらえますか？",
+      "r": "reshīto o moraemasu ka?"
+    },
+    "where_atm": {
+      "t": "ATMはどこですか？",
+      "r": "ē-tī-emu wa doko desu ka?"
+    },
+    "have_change": {
+      "t": "お釣りはありますか？",
+      "r": "otsuri wa arimasu ka?"
+    },
+    "bag": {
+      "t": "袋をお願いします",
+      "r": "fukuro o onegaishimasu"
+    },
+    "open_now": {
+      "t": "今、開いていますか？",
+      "r": "ima, aite imasu ka?"
+    },
+    "have_reservation": {
+      "t": "予約しています",
+      "r": "yoyaku shite imasu"
+    },
+    "have_room": {
+      "t": "部屋は空いていますか？",
+      "r": "heya wa aite imasu ka?"
+    },
+    "two_nights": {
+      "t": "二泊です",
+      "r": "nihaku desu"
+    },
+    "checkout_time": {
+      "t": "チェックアウトは何時ですか？",
+      "r": "chekku auto wa nanji desu ka?"
+    },
+    "wifi_password": {
+      "t": "Wi-Fiのパスワードは何ですか？",
+      "r": "wai-fai no pasuwādo wa nan desu ka?"
+    },
+    "breakfast_included": {
+      "t": "朝食は付いていますか？",
+      "r": "chōshoku wa tsuite imasu ka?"
+    },
+    "leave_bag": {
+      "t": "荷物を預けてもいいですか？",
+      "r": "nimotsu o azukete mo ii desu ka?"
+    },
+    "ac_broken": {
+      "t": "エアコンが動きません",
+      "r": "eakon ga ugokimasen"
+    },
+    "call_taxi": {
+      "t": "タクシーを呼んでもらえますか？",
+      "r": "takushī o yonde moraemasu ka?"
+    },
+    "key": {
+      "t": "鍵をお願いします",
+      "r": "kagi o onegaishimasu"
+    },
+    "how_are_you": {
+      "t": "お元気ですか？",
+      "r": "ogenki desu ka?",
+      "n": "Used less than in English; fine to skip with strangers"
+    },
+    "im_fine": {
+      "t": "元気です、ありがとうございます",
+      "r": "genki desu, arigatō gozaimasu"
+    },
+    "whats_your_name": {
+      "t": "お名前は何ですか？",
+      "r": "onamae wa nan desu ka?"
+    },
+    "nice_meet": {
+      "t": "はじめまして",
+      "r": "hajimemashite"
+    },
+    "where_from": {
+      "t": "どこから来ましたか？",
+      "r": "doko kara kimashita ka?"
+    },
+    "from_us": {
+      "t": "アメリカから来ました",
+      "r": "amerika kara kimashita"
+    },
+    "first_time": {
+      "t": "ここは初めてです",
+      "r": "koko wa hajimete desu"
+    },
+    "beautiful": {
+      "t": "ここはきれいですね",
+      "r": "koko wa kirei desu ne"
+    },
+    "can_photo": {
+      "t": "写真を撮ってもいいですか？",
+      "r": "shashin o totte mo ii desu ka?"
+    },
+    "cheers": {
+      "t": "乾杯！",
+      "r": "kanpai!"
+    },
+    "see_you": {
+      "t": "また後で",
+      "r": "mata ato de"
+    },
+    "nice_day": {
+      "t": "良い一日を",
+      "r": "yoi ichinichi o"
+    },
+    "help": {
+      "t": "助けて！",
+      "r": "tasukete!"
+    },
+    "can_you_help": {
+      "t": "助けてもらえますか？",
+      "r": "tasukete moraemasu ka?"
+    },
+    "emergency": {
+      "t": "緊急です",
+      "r": "kinkyū desu"
+    },
+    "call_police": {
+      "t": "警察を呼んでください！",
+      "r": "keisatsu o yonde kudasai!",
+      "n": "Police number in Japan is 110"
+    },
+    "call_ambulance": {
+      "t": "救急車を呼んでください！",
+      "r": "kyūkyūsha o yonde kudasai!",
+      "n": "Ambulance and fire number in Japan is 119"
+    },
+    "need_doctor": {
+      "t": "医者が必要です",
+      "r": "isha ga hitsuyō desu"
+    },
+    "where_hospital": {
+      "t": "病院はどこですか？",
+      "r": "byōin wa doko desu ka?"
+    },
+    "where_pharmacy": {
+      "t": "薬局はどこですか？",
+      "r": "yakkyoku wa doko desu ka?"
+    },
+    "feel_sick": {
+      "t": "気分が悪いです",
+      "r": "kibun ga warui desu"
+    },
+    "lost_passport": {
+      "t": "パスポートをなくしました",
+      "r": "pasupōto o nakushimashita"
+    },
+    "stolen_wallet": {
+      "t": "財布を盗まれました",
+      "r": "saifu o nusumaremashita"
+    },
+    "fire": {
+      "t": "火事だ！",
+      "r": "kaji da!"
+    },
+    "leave_alone": {
+      "t": "やめてください！",
+      "r": "yamete kudasai!",
+      "n": "Literally \"please stop\"; say it loudly"
+    },
+    "where_embassy": {
+      "t": "大使館はどこですか？",
+      "r": "taishikan wa doko desu ka?"
+    }
+  }
+}

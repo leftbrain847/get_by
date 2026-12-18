@@ -85,7 +85,7 @@
       "t": "Où est l'arrêt de bus ?"
     },
     "how_get_here": {
-      "t": "Comment je vais ici ?"
+      "t": "Comment aller ici ?"
     },
     "take_me_here": {
       "t": "Emmenez-moi à cette adresse, s'il vous plaît"
@@ -152,7 +152,7 @@
       "tf": "Je suis végétarienne"
     },
     "allergic_nuts": {
-      "t": "Je suis allergique aux noix"
+      "t": "Je suis allergique aux fruits à coque et aux arachides"
     },
     "delicious": {
       "t": "C'est délicieux"
@@ -288,7 +288,7 @@
       "t": "Où est l'hôpital ?"
     },
     "where_pharmacy": {
-      "t": "Où est une pharmacie ?"
+      "t": "Où est la pharmacie la plus proche ?"
     },
     "feel_sick": {
       "t": "Je ne me sens pas bien"

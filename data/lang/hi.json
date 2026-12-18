@@ -14,7 +14,7 @@
     "please": {
       "t": "कृपया",
       "r": "kripya",
-      "n": "Often softened with ji instead: haan ji, dijiye"
+      "n": "Adding ji after a word makes it more polite"
     },
     "thank_you": {
       "t": "धन्यवाद",
@@ -210,8 +210,8 @@
       "n": "Veg is widely understood"
     },
     "allergic_nuts": {
-      "t": "मुझे नट्स से एलर्जी है",
-      "r": "mujhe nuts se allergy hai"
+      "t": "मुझे मूंगफली और मेवों से एलर्जी है",
+      "r": "mujhe moongphali aur mevon se allergy hai"
     },
     "delicious": {
       "t": "बहुत स्वादिष्ट है",
@@ -376,7 +376,8 @@
     },
     "help": {
       "t": "बचाओ!",
-      "r": "bachaao!"
+      "r": "bachaao!",
+      "n": "Emergency number in India: 112"
     },
     "can_you_help": {
       "t": "क्या आप मेरी मदद कर सकते हैं?",

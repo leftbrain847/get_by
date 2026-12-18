@@ -1,102 +1,418 @@
-{"lang":"zh","phrases":{
-"hello":{"t":"你好","r":"nǐ hǎo"},
-"goodbye":{"t":"再见","r":"zàijiàn"},
-"please":{"t":"请","r":"qǐng","n":"Goes before the verb: 请给我… (please give me…)"},
-"thank_you":{"t":"谢谢","r":"xièxie"},
-"thank_you_very_much":{"t":"非常感谢","r":"fēicháng gǎnxiè"},
-"youre_welcome":{"t":"不客气","r":"bú kèqi"},
-"yes":{"t":"是","r":"shì","n":"Often you answer by repeating the verb instead"},
-"no":{"t":"不是","r":"bú shì","n":"不要 (bú yào) means 'I don't want it'"},
-"excuse_me":{"t":"不好意思","r":"bù hǎoyìsi","n":"To get attention; 劳驾 (láojià) to get past"},
-"sorry":{"t":"对不起","r":"duìbuqǐ"},
-"good_morning":{"t":"早上好","r":"zǎoshang hǎo"},
-"good_evening":{"t":"晚上好","r":"wǎnshang hǎo"},
-"dont_understand":{"t":"我听不懂","r":"wǒ tīng bu dǒng","n":"Literally 'I hear but don't understand'"},
-"understand":{"t":"我明白了","r":"wǒ míngbai le"},
-"speak_english":{"t":"你会说英语吗？","r":"nǐ huì shuō Yīngyǔ ma?"},
-"speak_little":{"t":"我只会说一点中文","r":"wǒ zhǐ huì shuō yìdiǎn Zhōngwén"},
-"repeat":{"t":"请再说一遍","r":"qǐng zài shuō yí biàn"},
-"slower":{"t":"请说慢一点","r":"qǐng shuō màn yìdiǎn"},
-"what_mean":{"t":"这是什么意思？","r":"zhè shì shénme yìsi?"},
-"how_say":{"t":"这个怎么说？","r":"zhège zěnme shuō?"},
-"write_down":{"t":"你能写下来吗？","r":"nǐ néng xiě xiàlai ma?"},
-"dont_know":{"t":"我不知道","r":"wǒ bù zhīdào"},
-"one_moment":{"t":"请等一下","r":"qǐng děng yíxià"},
-"show_me":{"t":"你能给我看看吗？","r":"nǐ néng gěi wǒ kànkan ma?"},
-"where_bathroom":{"t":"洗手间在哪里？","r":"xǐshǒujiān zài nǎlǐ?"},
-"where_station":{"t":"火车站在哪里？","r":"huǒchēzhàn zài nǎlǐ?"},
-"where_bus":{"t":"公交车站在哪里？","r":"gōngjiāo chēzhàn zài nǎlǐ?"},
-"how_get_here":{"t":"这个地方怎么去？","r":"zhège dìfang zěnme qù?"},
-"take_me_here":{"t":"请带我去这里","r":"qǐng dài wǒ qù zhèlǐ"},
-"stop_here":{"t":"请在这里停","r":"qǐng zài zhèlǐ tíng"},
-"is_it_far":{"t":"远吗？","r":"yuǎn ma?"},
-"left":{"t":"左边","r":"zuǒbian"},
-"right":{"t":"右边","r":"yòubian"},
-"straight":{"t":"一直走","r":"yìzhí zǒu"},
-"one_ticket":{"t":"请给我一张票","r":"qǐng gěi wǒ yì zhāng piào"},
-"right_train":{"t":"这是去那里的火车吗？","r":"zhè shì qù nàlǐ de huǒchē ma?","n":"Literally 'Is this the train going there?'"},
-"what_time_leave":{"t":"几点出发？","r":"jǐ diǎn chūfā?"},
-"im_lost":{"t":"我迷路了","r":"wǒ mílù le"},
-"table_two":{"t":"两位","r":"liǎng wèi","n":"How you answer 'how many?' at the door"},
-"menu":{"t":"请给我菜单","r":"qǐng gěi wǒ càidān"},
-"recommend":{"t":"你推荐什么？","r":"nǐ tuījiàn shénme?"},
-"ill_have_this":{"t":"我要这个","r":"wǒ yào zhège"},
-"water":{"t":"请给我一杯水","r":"qǐng gěi wǒ yì bēi shuǐ","n":"Ask for 冰水 (bīng shuǐ) if you want it cold"},
-"coffee":{"t":"请给我一杯咖啡","r":"qǐng gěi wǒ yì bēi kāfēi"},
-"beer":{"t":"请给我一瓶啤酒","r":"qǐng gěi wǒ yì píng píjiǔ"},
-"no_ice":{"t":"请不要加冰","r":"qǐng bú yào jiā bīng"},
-"not_spicy":{"t":"请不要辣","r":"qǐng bú yào là"},
-"vegetarian":{"t":"我吃素","r":"wǒ chī sù"},
-"allergic_nuts":{"t":"我对坚果过敏","r":"wǒ duì jiānguǒ guòmǐn"},
-"delicious":{"t":"很好吃","r":"hěn hǎochī"},
-"check":{"t":"买单","r":"mǎidān"},
-"to_go":{"t":"打包","r":"dǎbāo","n":"Also used to box up leftovers"},
-"how_much":{"t":"多少钱？","r":"duōshao qián?"},
-"too_expensive":{"t":"太贵了","r":"tài guì le"},
-"discount":{"t":"能便宜一点吗？","r":"néng piányi yìdiǎn ma?"},
-"just_looking":{"t":"我只是看看","r":"wǒ zhǐshì kànkan"},
-"ill_take_it":{"t":"我要了","r":"wǒ yào le"},
-"pay_card":{"t":"可以刷卡吗？","r":"kěyǐ shuākǎ ma?","n":"Many places prefer mobile pay (Alipay, WeChat)"},
-"cash_only":{"t":"只收现金吗？","r":"zhǐ shōu xiànjīn ma?"},
-"receipt":{"t":"可以给我发票吗？","r":"kěyǐ gěi wǒ fāpiào ma?"},
-"where_atm":{"t":"取款机在哪里？","r":"qǔkuǎnjī zài nǎlǐ?"},
-"have_change":{"t":"你有零钱吗？","r":"nǐ yǒu língqián ma?"},
-"bag":{"t":"请给我一个袋子","r":"qǐng gěi wǒ yí gè dàizi"},
-"open_now":{"t":"现在营业吗？","r":"xiànzài yíngyè ma?"},
-"have_reservation":{"t":"我有预订","r":"wǒ yǒu yùdìng"},
-"have_room":{"t":"有空房间吗？","r":"yǒu kòng fángjiān ma?"},
-"two_nights":{"t":"住两个晚上","r":"zhù liǎng gè wǎnshang"},
-"checkout_time":{"t":"几点退房？","r":"jǐ diǎn tuìfáng?"},
-"wifi_password":{"t":"Wi-Fi密码是多少？","r":"Wi-Fi mìmǎ shì duōshao?"},
-"breakfast_included":{"t":"包含早餐吗？","r":"bāohán zǎocān ma?"},
-"leave_bag":{"t":"我可以把行李放在这里吗？","r":"wǒ kěyǐ bǎ xíngli fàng zài zhèlǐ ma?"},
-"ac_broken":{"t":"空调坏了","r":"kōngtiáo huài le"},
-"call_taxi":{"t":"可以帮我叫一辆出租车吗？","r":"kěyǐ bāng wǒ jiào yí liàng chūzūchē ma?"},
-"key":{"t":"请给我钥匙","r":"qǐng gěi wǒ yàoshi"},
-"how_are_you":{"t":"你好吗？","r":"nǐ hǎo ma?"},
-"im_fine":{"t":"我很好，谢谢","r":"wǒ hěn hǎo, xièxie"},
-"whats_your_name":{"t":"你叫什么名字？","r":"nǐ jiào shénme míngzi?"},
-"nice_meet":{"t":"很高兴认识你","r":"hěn gāoxìng rènshi nǐ"},
-"where_from":{"t":"你是哪里人？","r":"nǐ shì nǎlǐ rén?"},
-"from_us":{"t":"我是美国人","r":"wǒ shì Měiguó rén"},
-"first_time":{"t":"我第一次来这里","r":"wǒ dì yī cì lái zhèlǐ"},
-"beautiful":{"t":"这里很漂亮","r":"zhèlǐ hěn piàoliang"},
-"can_photo":{"t":"可以拍照吗？","r":"kěyǐ pāizhào ma?"},
-"cheers":{"t":"干杯！","r":"gānbēi!"},
-"see_you":{"t":"回头见","r":"huítóu jiàn"},
-"nice_day":{"t":"祝你今天愉快","r":"zhù nǐ jīntiān yúkuài"},
-"help":{"t":"救命！","r":"jiùmìng!"},
-"can_you_help":{"t":"你能帮我吗？","r":"nǐ néng bāng wǒ ma?"},
-"emergency":{"t":"这是紧急情况","r":"zhè shì jǐnjí qíngkuàng"},
-"call_police":{"t":"快报警！","r":"kuài bàojǐng!","n":"Police number in China is 110"},
-"call_ambulance":{"t":"快叫救护车！","r":"kuài jiào jiùhùchē!","n":"Ambulance number in China is 120"},
-"need_doctor":{"t":"我需要看医生","r":"wǒ xūyào kàn yīshēng"},
-"where_hospital":{"t":"医院在哪里？","r":"yīyuàn zài nǎlǐ?"},
-"where_pharmacy":{"t":"药店在哪里？","r":"yàodiàn zài nǎlǐ?"},
-"feel_sick":{"t":"我不舒服","r":"wǒ bù shūfu"},
-"lost_passport":{"t":"我的护照丢了","r":"wǒ de hùzhào diū le"},
-"stolen_wallet":{"t":"我的钱包被偷了","r":"wǒ de qiánbāo bèi tōu le"},
-"fire":{"t":"着火了！","r":"zháohuǒ le!","n":"Fire number in China is 119"},
-"leave_alone":{"t":"别烦我！","r":"bié fán wǒ!"},
-"where_embassy":{"t":"大使馆在哪里？","r":"dàshǐguǎn zài nǎlǐ?"}
-}}
+{
+  "lang": "zh",
+  "phrases": {
+    "hello": {
+      "t": "你好",
+      "r": "nǐ hǎo"
+    },
+    "goodbye": {
+      "t": "再见",
+      "r": "zàijiàn"
+    },
+    "please": {
+      "t": "请",
+      "r": "qǐng",
+      "n": "Goes before the verb: 请给我… (please give me…)"
+    },
+    "thank_you": {
+      "t": "谢谢",
+      "r": "xièxie"
+    },
+    "thank_you_very_much": {
+      "t": "非常感谢",
+      "r": "fēicháng gǎnxiè"
+    },
+    "youre_welcome": {
+      "t": "不客气",
+      "r": "bú kèqi"
+    },
+    "yes": {
+      "t": "是",
+      "r": "shì",
+      "n": "Often you answer by repeating the verb instead"
+    },
+    "no": {
+      "t": "不是",
+      "r": "bú shì",
+      "n": "不要 (bú yào) means 'I don't want it'"
+    },
+    "excuse_me": {
+      "t": "不好意思",
+      "r": "bù hǎoyìsi",
+      "n": "To get attention; 劳驾 (láojià) to get past"
+    },
+    "sorry": {
+      "t": "对不起",
+      "r": "duìbuqǐ"
+    },
+    "good_morning": {
+      "t": "早上好",
+      "r": "zǎoshang hǎo"
+    },
+    "good_evening": {
+      "t": "晚上好",
+      "r": "wǎnshang hǎo"
+    },
+    "dont_understand": {
+      "t": "我听不懂",
+      "r": "wǒ tīng bu dǒng",
+      "n": "Literally 'I hear but don't understand'"
+    },
+    "understand": {
+      "t": "我明白了",
+      "r": "wǒ míngbai le"
+    },
+    "speak_english": {
+      "t": "你会说英语吗？",
+      "r": "nǐ huì shuō Yīngyǔ ma?"
+    },
+    "speak_little": {
+      "t": "我只会说一点中文",
+      "r": "wǒ zhǐ huì shuō yìdiǎn Zhōngwén"
+    },
+    "repeat": {
+      "t": "请再说一遍",
+      "r": "qǐng zài shuō yí biàn"
+    },
+    "slower": {
+      "t": "请说慢一点",
+      "r": "qǐng shuō màn yìdiǎn"
+    },
+    "what_mean": {
+      "t": "这是什么意思？",
+      "r": "zhè shì shénme yìsi?"
+    },
+    "how_say": {
+      "t": "这个怎么说？",
+      "r": "zhège zěnme shuō?"
+    },
+    "write_down": {
+      "t": "你能写下来吗？",
+      "r": "nǐ néng xiě xiàlai ma?"
+    },
+    "dont_know": {
+      "t": "我不知道",
+      "r": "wǒ bù zhīdào"
+    },
+    "one_moment": {
+      "t": "请等一下",
+      "r": "qǐng děng yíxià"
+    },
+    "show_me": {
+      "t": "你能给我看看吗？",
+      "r": "nǐ néng gěi wǒ kànkan ma?"
+    },
+    "where_bathroom": {
+      "t": "洗手间在哪里？",
+      "r": "xǐshǒujiān zài nǎlǐ?"
+    },
+    "where_station": {
+      "t": "火车站在哪里？",
+      "r": "huǒchēzhàn zài nǎlǐ?"
+    },
+    "where_bus": {
+      "t": "公交车站在哪里？",
+      "r": "gōngjiāo chēzhàn zài nǎlǐ?"
+    },
+    "how_get_here": {
+      "t": "这个地方怎么去？",
+      "r": "zhège dìfang zěnme qù?"
+    },
+    "take_me_here": {
+      "t": "请带我去这里",
+      "r": "qǐng dài wǒ qù zhèlǐ"
+    },
+    "stop_here": {
+      "t": "请在这里停",
+      "r": "qǐng zài zhèlǐ tíng"
+    },
+    "is_it_far": {
+      "t": "远吗？",
+      "r": "yuǎn ma?"
+    },
+    "left": {
+      "t": "左边",
+      "r": "zuǒbian"
+    },
+    "right": {
+      "t": "右边",
+      "r": "yòubian"
+    },
+    "straight": {
+      "t": "一直走",
+      "r": "yìzhí zǒu"
+    },
+    "one_ticket": {
+      "t": "请给我一张票",
+      "r": "qǐng gěi wǒ yì zhāng piào"
+    },
+    "right_train": {
+      "t": "这是去那里的火车吗？",
+      "r": "zhè shì qù nàlǐ de huǒchē ma?",
+      "n": "Literally 'Is this the train going there?'"
+    },
+    "what_time_leave": {
+      "t": "几点出发？",
+      "r": "jǐ diǎn chūfā?"
+    },
+    "im_lost": {
+      "t": "我迷路了",
+      "r": "wǒ mílù le"
+    },
+    "table_two": {
+      "t": "两位",
+      "r": "liǎng wèi",
+      "n": "How you answer 'how many?' at the door"
+    },
+    "menu": {
+      "t": "请给我菜单",
+      "r": "qǐng gěi wǒ càidān"
+    },
+    "recommend": {
+      "t": "你推荐什么？",
+      "r": "nǐ tuījiàn shénme?"
+    },
+    "ill_have_this": {
+      "t": "我要这个",
+      "r": "wǒ yào zhège"
+    },
+    "water": {
+      "t": "请给我一杯水",
+      "r": "qǐng gěi wǒ yì bēi shuǐ",
+      "n": "Ask for 冰水 (bīng shuǐ) if you want it cold"
+    },
+    "coffee": {
+      "t": "请给我一杯咖啡",
+      "r": "qǐng gěi wǒ yì bēi kāfēi"
+    },
+    "beer": {
+      "t": "请给我一瓶啤酒",
+      "r": "qǐng gěi wǒ yì píng píjiǔ"
+    },
+    "no_ice": {
+      "t": "请不要加冰",
+      "r": "qǐng bú yào jiā bīng"
+    },
+    "not_spicy": {
+      "t": "请不要辣",
+      "r": "qǐng bú yào là"
+    },
+    "vegetarian": {
+      "t": "我吃素",
+      "r": "wǒ chī sù"
+    },
+    "allergic_nuts": {
+      "t": "我对坚果和花生过敏",
+      "r": "wǒ duì jiānguǒ hé huāshēng guòmǐn"
+    },
+    "delicious": {
+      "t": "很好吃",
+      "r": "hěn hǎochī"
+    },
+    "check": {
+      "t": "买单",
+      "r": "mǎidān"
+    },
+    "to_go": {
+      "t": "打包",
+      "r": "dǎbāo",
+      "n": "Also used to box up leftovers"
+    },
+    "how_much": {
+      "t": "多少钱？",
+      "r": "duōshao qián?"
+    },
+    "too_expensive": {
+      "t": "太贵了",
+      "r": "tài guì le"
+    },
+    "discount": {
+      "t": "能便宜一点吗？",
+      "r": "néng piányi yìdiǎn ma?"
+    },
+    "just_looking": {
+      "t": "我只是看看",
+      "r": "wǒ zhǐshì kànkan"
+    },
+    "ill_take_it": {
+      "t": "我要了",
+      "r": "wǒ yào le"
+    },
+    "pay_card": {
+      "t": "可以刷卡吗？",
+      "r": "kěyǐ shuākǎ ma?",
+      "n": "Many places prefer mobile pay (Alipay, WeChat)"
+    },
+    "cash_only": {
+      "t": "只收现金吗？",
+      "r": "zhǐ shōu xiànjīn ma?"
+    },
+    "receipt": {
+      "t": "可以给我小票吗？",
+      "r": "kěyǐ gěi wǒ xiǎopiào ma?"
+    },
+    "where_atm": {
+      "t": "取款机在哪里？",
+      "r": "qǔkuǎnjī zài nǎlǐ?"
+    },
+    "have_change": {
+      "t": "你有零钱吗？",
+      "r": "nǐ yǒu língqián ma?"
+    },
+    "bag": {
+      "t": "请给我一个袋子",
+      "r": "qǐng gěi wǒ yí gè dàizi"
+    },
+    "open_now": {
+      "t": "现在营业吗？",
+      "r": "xiànzài yíngyè ma?"
+    },
+    "have_reservation": {
+      "t": "我有预订",
+      "r": "wǒ yǒu yùdìng"
+    },
+    "have_room": {
+      "t": "有空房间吗？",
+      "r": "yǒu kòng fángjiān ma?"
+    },
+    "two_nights": {
+      "t": "住两个晚上",
+      "r": "zhù liǎng gè wǎnshang"
+    },
+    "checkout_time": {
+      "t": "几点退房？",
+      "r": "jǐ diǎn tuìfáng?"
+    },
+    "wifi_password": {
+      "t": "Wi-Fi密码是多少？",
+      "r": "Wi-Fi mìmǎ shì duōshao?"
+    },
+    "breakfast_included": {
+      "t": "包含早餐吗？",
+      "r": "bāohán zǎocān ma?"
+    },
+    "leave_bag": {
+      "t": "我可以把行李放在这里吗？",
+      "r": "wǒ kěyǐ bǎ xíngli fàng zài zhèlǐ ma?"
+    },
+    "ac_broken": {
+      "t": "空调坏了",
+      "r": "kōngtiáo huài le"
+    },
+    "call_taxi": {
+      "t": "可以帮我叫一辆出租车吗？",
+      "r": "kěyǐ bāng wǒ jiào yí liàng chūzūchē ma?"
+    },
+    "key": {
+      "t": "请给我钥匙",
+      "r": "qǐng gěi wǒ yàoshi"
+    },
+    "how_are_you": {
+      "t": "你好吗？",
+      "r": "nǐ hǎo ma?"
+    },
+    "im_fine": {
+      "t": "我很好，谢谢",
+      "r": "wǒ hěn hǎo, xièxie"
+    },
+    "whats_your_name": {
+      "t": "你叫什么名字？",
+      "r": "nǐ jiào shénme míngzi?"
+    },
+    "nice_meet": {
+      "t": "很高兴认识你",
+      "r": "hěn gāoxìng rènshi nǐ"
+    },
+    "where_from": {
+      "t": "你是哪里人？",
+      "r": "nǐ shì nǎlǐ rén?"
+    },
+    "from_us": {
+      "t": "我是美国人",
+      "r": "wǒ shì Měiguó rén"
+    },
+    "first_time": {
+      "t": "我第一次来这里",
+      "r": "wǒ dì yī cì lái zhèlǐ"
+    },
+    "beautiful": {
+      "t": "这里很漂亮",
+      "r": "zhèlǐ hěn piàoliang"
+    },
+    "can_photo": {
+      "t": "可以拍照吗？",
+      "r": "kěyǐ pāizhào ma?"
+    },
+    "cheers": {
+      "t": "干杯！",
+      "r": "gānbēi!"
+    },
+    "see_you": {
+      "t": "回头见",
+      "r": "huítóu jiàn"
+    },
+    "nice_day": {
+      "t": "祝你今天愉快",
+      "r": "zhù nǐ jīntiān yúkuài"
+    },
+    "help": {
+      "t": "救命！",
+      "r": "jiùmìng!"
+    },
+    "can_you_help": {
+      "t": "你能帮我吗？",
+      "r": "nǐ néng bāng wǒ ma?"
+    },
+    "emergency": {
+      "t": "这是紧急情况",
+      "r": "zhè shì jǐnjí qíngkuàng"
+    },
+    "call_police": {
+      "t": "快报警！",
+      "r": "kuài bàojǐng!",
+      "n": "Police number in China is 110"
+    },
+    "call_ambulance": {
+      "t": "快叫救护车！",
+      "r": "kuài jiào jiùhùchē!",
+      "n": "Ambulance number in China is 120"
+    },
+    "need_doctor": {
+      "t": "我需要看医生",
+      "r": "wǒ xūyào kàn yīshēng"
+    },
+    "where_hospital": {
+      "t": "医院在哪里？",
+      "r": "yīyuàn zài nǎlǐ?"
+    },
+    "where_pharmacy": {
+      "t": "药店在哪里？",
+      "r": "yàodiàn zài nǎlǐ?"
+    },
+    "feel_sick": {
+      "t": "我不舒服",
+      "r": "wǒ bù shūfu"
+    },
+    "lost_passport": {
+      "t": "我的护照丢了",
+      "r": "wǒ de hùzhào diū le"
+    },
+    "stolen_wallet": {
+      "t": "我的钱包被偷了",
+      "r": "wǒ de qiánbāo bèi tōu le"
+    },
+    "fire": {
+      "t": "着火了！",
+      "r": "zháohuǒ le!",
+      "n": "Fire number in China is 119"
+    },
+    "leave_alone": {
+      "t": "别烦我！",
+      "r": "bié fán wǒ!"
+    },
+    "where_embassy": {
+      "t": "大使馆在哪里？",
+      "r": "dàshǐguǎn zài nǎlǐ?"
+    }
+  }
+}

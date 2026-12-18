@@ -154,9 +154,9 @@
       "tf": "Soy vegetariana"
     },
     "allergic_nuts": {
-      "t": "Soy alérgico a los frutos secos",
-      "tf": "Soy alérgica a los frutos secos",
-      "n": "Nueces is common in Latin America"
+      "t": "Soy alérgico a los frutos secos y a los cacahuetes",
+      "tf": "Soy alérgica a los frutos secos y a los cacahuetes",
+      "n": "Maní is peanut in Latin America"
     },
     "delicious": {
       "t": "Está delicioso"
@@ -258,7 +258,7 @@
       "t": "Es muy bonito aquí"
     },
     "can_photo": {
-      "t": "¿Puedo tomar una foto?"
+      "t": "¿Puedo hacer una foto?"
     },
     "cheers": {
       "t": "¡Salud!"
@@ -270,7 +270,7 @@
       "t": "Que tenga un buen día"
     },
     "help": {
-      "t": "¡Ayuda!"
+      "t": "¡Socorro!"
     },
     "can_you_help": {
       "t": "¿Me puede ayudar?"
@@ -300,10 +300,10 @@
       "t": "Perdí mi pasaporte"
     },
     "stolen_wallet": {
-      "t": "Me robaron la cartera"
+      "t": "Me han robado la cartera"
     },
     "fire": {
-      "t": "¡Fuego!"
+      "t": "¡Incendio!"
     },
     "leave_alone": {
       "t": "¡Déjeme en paz!"

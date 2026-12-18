@@ -153,8 +153,8 @@
       "tf": "Sono vegetariana"
     },
     "allergic_nuts": {
-      "t": "Sono allergico alla frutta secca",
-      "tf": "Sono allergica alla frutta secca"
+      "t": "Sono allergico alla frutta a guscio e alle arachidi",
+      "tf": "Sono allergica alla frutta a guscio e alle arachidi"
     },
     "delicious": {
       "t": "È buonissimo"
@@ -247,7 +247,7 @@
       "t": "Di dov'è?"
     },
     "from_us": {
-      "t": "Sono degli Stati Uniti"
+      "t": "Vengo dagli Stati Uniti"
     },
     "first_time": {
       "t": "È la mia prima volta qui"
@@ -289,7 +289,7 @@
       "t": "Dov'è l'ospedale?"
     },
     "where_pharmacy": {
-      "t": "Dov'è una farmacia?"
+      "t": "Dov'è la farmacia più vicina?"
     },
     "feel_sick": {
       "t": "Non mi sento bene"

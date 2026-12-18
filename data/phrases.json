@@ -61,7 +61,7 @@
     {"id": "no_ice", "cat": "food", "en": "No ice, please"},
     {"id": "not_spicy", "cat": "food", "en": "Not spicy, please"},
     {"id": "vegetarian", "cat": "food", "en": "I'm vegetarian"},
-    {"id": "allergic_nuts", "cat": "food", "en": "I'm allergic to nuts"},
+    {"id": "allergic_nuts", "cat": "food", "en": "I'm allergic to nuts and peanuts"},
     {"id": "delicious", "cat": "food", "en": "It's delicious"},
     {"id": "check", "cat": "food", "en": "The check, please"},
     {"id": "to_go", "cat": "food", "en": "To go, please"},

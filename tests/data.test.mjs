@@ -10,7 +10,10 @@ const cats = new Set(phrases.categories.map((c) => c.id));
 test('100 unique phrases, each in a known category', () => {
   assert.equal(ids.length, 100);
   assert.equal(new Set(ids).size, ids.length);
-  for (const p of phrases.phrases) assert.ok(cats.has(p.cat), `${p.id}: unknown category ${p.cat}`);
+  for (const p of phrases.phrases) {
+    assert.ok(cats.has(p.cat), `${p.id}: unknown category ${p.cat}`);
+    assert.ok(!/[<>]/.test(p.en + (p.ctx || '')), `${p.id}: markup in English`);
+  }
   for (const c of cats) assert.ok(phrases.phrases.some((p) => p.cat === c), `empty category ${c}`);
 });
 
@@ -27,7 +30,7 @@ for (const l of languages.languages) {
         assert.ok(typeof e.r === 'string' && e.r.trim(), `${l.code}.${id}: missing romanization`);
         if (e.tf) assert.ok(e.rf, `${l.code}.${id}: female form has no romanization`);
       }
-      assert.ok(!/[<>]/.test(e.t + (e.r || '') + (e.n || '')), `${l.code}.${id}: markup in text`);
+      assert.ok(!/[<>]/.test([e.t, e.r, e.tf, e.rf, e.n].join('')), `${l.code}.${id}: markup in text`);
     }
   });
 }

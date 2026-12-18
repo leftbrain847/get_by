@@ -153,9 +153,8 @@
       "tf": "Sou vegetariana"
     },
     "allergic_nuts": {
-      "t": "Sou alérgico a nozes",
-      "tf": "Sou alérgica a nozes",
-      "n": "Add amendoim for peanuts"
+      "t": "Sou alérgico a castanhas e amendoim",
+      "tf": "Sou alérgica a castanhas e amendoim"
     },
     "delicious": {
       "t": "Está delicioso"
