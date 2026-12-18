@@ -4,7 +4,7 @@
     python scripts/render_audio.py OUT_DIR
 
 Writes OUT_DIR/<lang>/<id>.mp3 (and <id>_f.mp3 for female-speaker forms) plus OUT_DIR/manifest.json, which maps
-each clip to a hash of its text + voice so the app (and later runs) can tell a stale clip from a current one.
+each clip to its hash, voice and text, so the build only embeds a clip whose text still matches the phrase.
 Settings come from data/languages.json (kokoro_lang, kokoro_voice per language) and AUDIO below.
 """
 import hashlib
@@ -61,9 +61,9 @@ def render(clips, out):
         dest.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(AUDIO["sample_rate"]), "-ac", "1", "-i", "-",
                         "-codec:a", "libmp3lame", "-b:a", AUDIO["bitrate"], str(dest)], input=pcm, check=True)
-        manifest[c["file"]] = c["hash"]
+        manifest[c["file"]] = {"hash": c["hash"], "voice": c["voice"], "text": c["text"]}
         print(f"ok {c['file']}", flush=True)
-    (out / "manifest.json").write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    (out / "manifest.json").write_text(json.dumps(manifest, indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
     return manifest
 
 
