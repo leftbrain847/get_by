@@ -1,12 +1,13 @@
 {
-  "$comment": "One entry per language. engine picks the audio source (auto = Kokoro clip when one exists, else the device voice; device = always the phone's own voice). kokoro_* fields are read by scripts/render_audio.py; voices chosen from the best-graded entries in Kokoro's VOICES.md. onnx_lang is the language code kokoro-onnx uses (scripts/render_local.py).",
+  "$comment": "One entry per language. engine picks the audio source (auto = Kokoro clip when one exists, else the device voice; device = always the phone's own voice). kokoro_* fields are read by scripts/render_audio.py; voices chosen from the best-graded entries in Kokoro's VOICES.md. onnx_lang is the language code kokoro-onnx uses (scripts/render_local.py). defaults.speaker picks the speaker-gendered wording (female: every Kokoro voice in use is female).",
   "defaults": {
     "engine": "auto",
     "slow_rate": 0.6,
     "normal_rate": 0.95,
     "speech_timeout_ms": 1500,
     "after_cancel_ms": 80,
-    "slow_clip_rate": 0.7
+    "slow_clip_rate": 0.7,
+    "speaker": "female"
   },
   "languages": [
     {
