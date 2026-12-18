@@ -48,23 +48,40 @@ def plan(langs, phrases, files):
 
 
 def render(clips, out):
+    """Render each clip. A clip (or a whole language whose pipeline won't load) that fails is skipped and listed in
+    failed.json, so one bad language can't sink the rest; the run summary says exactly what is missing."""
     import numpy as np  # only on the runner
     from kokoro import KPipeline
 
-    pipes = {}
-    manifest = {}
+    pipes, manifest, failed = {}, {}, []
     for c in clips:
-        pipe = pipes.get(c["kokoro_lang"]) or pipes.setdefault(c["kokoro_lang"], KPipeline(lang_code=c["kokoro_lang"]))
-        audio = np.concatenate([a.numpy() if hasattr(a, "numpy") else a for _, _, a in pipe(c["text"], voice=c["voice"], speed=AUDIO["speed"])])
-        pcm = (np.clip(audio, -1, 1) * 32767).astype("<i2").tobytes()
-        dest = out / c["file"]
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(AUDIO["sample_rate"]), "-ac", "1", "-i", "-",
-                        "-codec:a", "libmp3lame", "-b:a", AUDIO["bitrate"], str(dest)], input=pcm, check=True)
-        manifest[c["file"]] = {"hash": c["hash"], "voice": c["voice"], "text": c["text"]}
-        print(f"ok {c['file']}", flush=True)
+        try:
+            if c["kokoro_lang"] not in pipes:
+                pipes[c["kokoro_lang"]] = KPipeline(lang_code=c["kokoro_lang"])
+            pipe = pipes[c["kokoro_lang"]]
+            if pipe is None:
+                raise RuntimeError(f"pipeline for lang_code {c['kokoro_lang']} failed to load (see its first clip)")
+            parts = [a.numpy() if hasattr(a, "numpy") else a for _, _, a in pipe(c["text"], voice=c["voice"], speed=AUDIO["speed"])]
+            if not parts:
+                raise ValueError("no audio produced (empty phonemes)")
+            audio = np.concatenate(parts)
+            pcm = (np.clip(audio, -1, 1) * 32767).astype("<i2").tobytes()
+            dest = out / c["file"]
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(AUDIO["sample_rate"]), "-ac", "1", "-i", "-",
+                            "-codec:a", "libmp3lame", "-b:a", AUDIO["bitrate"], str(dest)], input=pcm, check=True)
+            manifest[c["file"]] = {"hash": c["hash"], "voice": c["voice"], "text": c["text"]}
+            print(f"ok {c['file']}", flush=True)
+        except Exception as e:  # noqa: BLE001 - reported per clip, never hidden
+            if c["kokoro_lang"] not in pipes:
+                pipes[c["kokoro_lang"]] = None  # pipeline failed to load: don't retry it for every clip
+            failed.append({"file": c["file"], "error": f"{type(e).__name__}: {e}"[:300]})
+            print(f"FAILED {c['file']}: {type(e).__name__}: {e}", flush=True)
+    out.mkdir(parents=True, exist_ok=True)
     (out / "manifest.json").write_text(json.dumps(manifest, indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
-    return manifest
+    (out / "failed.json").write_text(json.dumps(failed, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"rendered {len(manifest)}, failed {len(failed)}", flush=True)
+    return manifest, failed
 
 
 if __name__ == "__main__":
@@ -72,4 +89,6 @@ if __name__ == "__main__":
         sys.exit("usage: render_audio.py OUT_DIR")
     clips = plan(*load())
     print(f"{len(clips)} clips", flush=True)
-    render(clips, Path(sys.argv[1]))
+    _, failed = render(clips, Path(sys.argv[1]))
+    if len(failed) == len(clips):
+        sys.exit("every clip failed; nothing to publish")

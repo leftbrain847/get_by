@@ -1,35 +1,57 @@
 # Renders every phrase to MP3 with Kokoro and pushes the clips to the `audio` branch (never main).
-# Manual only (Actions tab -> render_audio -> Run workflow). Write access is temporary: after the first run lands,
-# a follow-up PR sets contents back to read, per J (2026-12-17).
+# Manual only (Actions tab -> render_audio -> Run workflow). Two jobs: `render` installs and runs everything with a
+# read-only token; `publish` holds the only write token and runs no installs. Write access is temporary: after the
+# first run lands, a follow-up PR sets publish's contents back to read, per J (2026-12-17).
 name: render_audio
 on: workflow_dispatch
 permissions: {}
 
 jobs:
   render:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
+    runs-on: ubuntu-24.04   # kokoro/misaki 0.9.4 need Python < 3.13; 24.04 ships 3.12
+    timeout-minutes: 90
     permissions:
-      contents: write   # push to the audio branch only; see header
+      contents: read
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           persist-credentials: false
       - name: Install Kokoro (CPU)
         run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y espeak-ng ffmpeg
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
           python3 -m venv .venv
-          .venv/bin/pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          .venv/bin/pip install -q kokoro==0.9.4 "misaki[ja,zh]==0.9.4" soundfile
+          # one resolve with the CPU index, so nothing can swap in a CUDA torch
+          .venv/bin/pip install -q --extra-index-url https://download.pytorch.org/whl/cpu \
+            "torch==2.6.0+cpu" kokoro==0.9.4 "misaki[ja,zh]==0.9.4" soundfile
+          # Japanese G2P (fugashi) needs the UniDic dictionary, which the unidic package does not ship
+          .venv/bin/python -m unidic download
       - name: Render
         run: .venv/bin/python scripts/render_audio.py "$RUNNER_TEMP/audio"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: audio
+          path: ${{ runner.temp }}/audio
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write   # push to the audio branch only; see header
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: audio
+          path: audio
       - name: Push clips to the audio branch
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           SRC: ${{ github.sha }}
         run: |
-          cd "$RUNNER_TEMP/audio"
+          cd audio
           git init -q -b audio
           git config user.name "github-actions[bot]"
           git config user.email "41898341+github-actions[bot]@users.noreply.github.com"

@@ -11,6 +11,7 @@ def test_plan_covers_every_phrase_and_female_form():
     langs, phrases, files = ra.load()
     clips = ra.plan(langs, phrases, files)
     kokoro = [l for l in langs["languages"] if l.get("kokoro_voice")]
+    assert len(kokoro) == len(langs["languages"]) == 7
     female = sum(1 for l in kokoro for e in files[l["code"]]["phrases"].values() if e.get("tf"))
     assert len(clips) == len(kokoro) * len(phrases["phrases"]) + female
     assert len({c["file"] for c in clips}) == len(clips)
@@ -22,3 +23,27 @@ def test_hash_changes_with_text_or_voice():
     assert h == ra.clip_hash("Hola", "ef_dora", 1.0)
     assert h != ra.clip_hash("Hola!", "ef_dora", 1.0)
     assert h != ra.clip_hash("Hola", "em_alex", 1.0)
+
+
+def test_failures_are_listed_not_hidden(tmp_path, monkeypatch):
+    # Fake kokoro/numpy: Japanese pipeline fails to load, Spanish yields no audio. Neither may crash the run;
+    # both must be listed in failed.json, and the Japanese pipeline is not retried per clip.
+    import json, sys, types
+    loads = []
+
+    class KPipeline:
+        def __init__(self, lang_code):
+            loads.append(lang_code)
+            if lang_code == "j":
+                raise OSError("no dictionary")
+        def __call__(self, text, voice, speed):
+            return iter(())
+
+    monkeypatch.setitem(sys.modules, "kokoro", types.SimpleNamespace(KPipeline=KPipeline))
+    monkeypatch.setitem(sys.modules, "numpy", types.SimpleNamespace())
+    clips = [c for c in ra.plan(*ra.load()) if c["lang"] in ("ja", "es")][:3] + [c for c in ra.plan(*ra.load()) if c["lang"] == "ja"][:3]
+    manifest, failed = ra.render(clips, tmp_path)
+    assert manifest == {}
+    assert len(failed) == len(clips)
+    assert loads.count("j") == 1
+    assert json.loads((tmp_path / "failed.json").read_text()) == failed

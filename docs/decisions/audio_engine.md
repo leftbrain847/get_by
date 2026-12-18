@@ -10,3 +10,4 @@ J picks per language in UAT by listening to both.
 - Device speech gives no voices inside claude.ai's sandboxed viewer (J's iPhone, app and Safari), so pre-rendered audio is required, not optional.
 - `.github/workflows/render_audio.yml` is manual only and pushes clips to the `audio` branch, never `main`.
 - J chose: write access for one run, then a follow-up PR sets `contents: read`. Re-rendering later means a reviewed PR that grants write again.
+- After review: two jobs. `render` (read-only token) does every install and render; `publish` (write token) only downloads the artifact and pushes. A failing clip or language is skipped and listed in `failed.json`, never hidden.
