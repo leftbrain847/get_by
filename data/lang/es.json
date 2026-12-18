@@ -1,0 +1,315 @@
+{
+  "lang": "es",
+  "phrases": {
+    "hello": {
+      "t": "Hola"
+    },
+    "goodbye": {
+      "t": "Adiós"
+    },
+    "please": {
+      "t": "Por favor"
+    },
+    "thank_you": {
+      "t": "Gracias"
+    },
+    "thank_you_very_much": {
+      "t": "Muchas gracias"
+    },
+    "youre_welcome": {
+      "t": "De nada"
+    },
+    "yes": {
+      "t": "Sí"
+    },
+    "no": {
+      "t": "No"
+    },
+    "excuse_me": {
+      "t": "Disculpe",
+      "n": "Con permiso when squeezing past someone"
+    },
+    "sorry": {
+      "t": "Perdón"
+    },
+    "good_morning": {
+      "t": "Buenos días"
+    },
+    "good_evening": {
+      "t": "Buenas noches",
+      "n": "Buenas tardes before about 7 pm"
+    },
+    "dont_understand": {
+      "t": "No entiendo"
+    },
+    "understand": {
+      "t": "Entiendo"
+    },
+    "speak_english": {
+      "t": "¿Habla inglés?"
+    },
+    "speak_little": {
+      "t": "Solo hablo un poco de español"
+    },
+    "repeat": {
+      "t": "¿Puede repetirlo?"
+    },
+    "slower": {
+      "t": "Más despacio, por favor"
+    },
+    "what_mean": {
+      "t": "¿Qué significa esto?"
+    },
+    "how_say": {
+      "t": "¿Cómo se dice esto?"
+    },
+    "write_down": {
+      "t": "¿Me lo puede escribir?"
+    },
+    "dont_know": {
+      "t": "No sé"
+    },
+    "one_moment": {
+      "t": "Un momento, por favor"
+    },
+    "show_me": {
+      "t": "¿Me lo puede mostrar?"
+    },
+    "where_bathroom": {
+      "t": "¿Dónde está el baño?"
+    },
+    "where_station": {
+      "t": "¿Dónde está la estación de tren?"
+    },
+    "where_bus": {
+      "t": "¿Dónde está la parada de autobús?",
+      "n": "Bus word varies: autobús, bus, camión (Mexico)"
+    },
+    "how_get_here": {
+      "t": "¿Cómo llego aquí?"
+    },
+    "take_me_here": {
+      "t": "Lléveme a esta dirección, por favor"
+    },
+    "stop_here": {
+      "t": "Pare aquí, por favor"
+    },
+    "is_it_far": {
+      "t": "¿Está lejos?"
+    },
+    "left": {
+      "t": "A la izquierda"
+    },
+    "right": {
+      "t": "A la derecha"
+    },
+    "straight": {
+      "t": "Todo recto",
+      "n": "Derecho is more common in Latin America"
+    },
+    "one_ticket": {
+      "t": "Un boleto, por favor",
+      "n": "Un billete in Spain"
+    },
+    "right_train": {
+      "t": "¿Es este el tren correcto?"
+    },
+    "what_time_leave": {
+      "t": "¿A qué hora sale?"
+    },
+    "im_lost": {
+      "t": "Estoy perdido",
+      "tf": "Estoy perdida"
+    },
+    "table_two": {
+      "t": "Una mesa para dos, por favor"
+    },
+    "menu": {
+      "t": "La carta, por favor",
+      "n": "El menú also works"
+    },
+    "recommend": {
+      "t": "¿Qué me recomienda?"
+    },
+    "ill_have_this": {
+      "t": "Quiero esto"
+    },
+    "water": {
+      "t": "Agua, por favor"
+    },
+    "coffee": {
+      "t": "Un café, por favor"
+    },
+    "beer": {
+      "t": "Una cerveza, por favor"
+    },
+    "no_ice": {
+      "t": "Sin hielo, por favor"
+    },
+    "not_spicy": {
+      "t": "Que no pique, por favor"
+    },
+    "vegetarian": {
+      "t": "Soy vegetariano",
+      "tf": "Soy vegetariana"
+    },
+    "allergic_nuts": {
+      "t": "Soy alérgico a los frutos secos",
+      "tf": "Soy alérgica a los frutos secos",
+      "n": "Nueces is common in Latin America"
+    },
+    "delicious": {
+      "t": "Está delicioso"
+    },
+    "check": {
+      "t": "La cuenta, por favor"
+    },
+    "to_go": {
+      "t": "Para llevar, por favor"
+    },
+    "how_much": {
+      "t": "¿Cuánto cuesta?"
+    },
+    "too_expensive": {
+      "t": "Es demasiado caro"
+    },
+    "discount": {
+      "t": "¿Me puede hacer un descuento?"
+    },
+    "just_looking": {
+      "t": "Solo estoy mirando"
+    },
+    "ill_take_it": {
+      "t": "Me lo llevo"
+    },
+    "pay_card": {
+      "t": "¿Puedo pagar con tarjeta?"
+    },
+    "cash_only": {
+      "t": "¿Solo efectivo?"
+    },
+    "receipt": {
+      "t": "¿Me da un recibo?"
+    },
+    "where_atm": {
+      "t": "¿Dónde hay un cajero?"
+    },
+    "have_change": {
+      "t": "¿Tiene cambio?"
+    },
+    "bag": {
+      "t": "Una bolsa, por favor"
+    },
+    "open_now": {
+      "t": "¿Está abierto?"
+    },
+    "have_reservation": {
+      "t": "Tengo una reserva"
+    },
+    "have_room": {
+      "t": "¿Tiene una habitación?"
+    },
+    "two_nights": {
+      "t": "Para dos noches"
+    },
+    "checkout_time": {
+      "t": "¿A qué hora es la salida?"
+    },
+    "wifi_password": {
+      "t": "¿Cuál es la contraseña del wifi?"
+    },
+    "breakfast_included": {
+      "t": "¿El desayuno está incluido?"
+    },
+    "leave_bag": {
+      "t": "¿Puedo dejar mi maleta aquí?"
+    },
+    "ac_broken": {
+      "t": "El aire acondicionado no funciona"
+    },
+    "call_taxi": {
+      "t": "¿Me puede llamar un taxi?"
+    },
+    "key": {
+      "t": "La llave, por favor"
+    },
+    "how_are_you": {
+      "t": "¿Cómo está?"
+    },
+    "im_fine": {
+      "t": "Bien, gracias"
+    },
+    "whats_your_name": {
+      "t": "¿Cómo se llama?"
+    },
+    "nice_meet": {
+      "t": "Mucho gusto"
+    },
+    "where_from": {
+      "t": "¿De dónde es?"
+    },
+    "from_us": {
+      "t": "Soy de Estados Unidos"
+    },
+    "first_time": {
+      "t": "Es mi primera vez aquí"
+    },
+    "beautiful": {
+      "t": "Es muy bonito aquí"
+    },
+    "can_photo": {
+      "t": "¿Puedo tomar una foto?"
+    },
+    "cheers": {
+      "t": "¡Salud!"
+    },
+    "see_you": {
+      "t": "Hasta luego"
+    },
+    "nice_day": {
+      "t": "Que tenga un buen día"
+    },
+    "help": {
+      "t": "¡Ayuda!"
+    },
+    "can_you_help": {
+      "t": "¿Me puede ayudar?"
+    },
+    "emergency": {
+      "t": "Es una emergencia"
+    },
+    "call_police": {
+      "t": "¡Llame a la policía!"
+    },
+    "call_ambulance": {
+      "t": "¡Llame a una ambulancia!"
+    },
+    "need_doctor": {
+      "t": "Necesito un médico"
+    },
+    "where_hospital": {
+      "t": "¿Dónde está el hospital?"
+    },
+    "where_pharmacy": {
+      "t": "¿Dónde hay una farmacia?"
+    },
+    "feel_sick": {
+      "t": "Me siento mal"
+    },
+    "lost_passport": {
+      "t": "Perdí mi pasaporte"
+    },
+    "stolen_wallet": {
+      "t": "Me robaron la cartera"
+    },
+    "fire": {
+      "t": "¡Fuego!"
+    },
+    "leave_alone": {
+      "t": "¡Déjeme en paz!"
+    },
+    "where_embassy": {
+      "t": "¿Dónde está la embajada?"
+    }
+  }
+}
