@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Render every phrase to MP3 with Kokoro. Runs on GitHub Actions (render_audio workflow).
+"""Render every phrase to MP3 with Kokoro (PyTorch). Also the shared plan/load/settings for render_local.py and
+render_piper.py. There is no render workflow any more (removed 2026-12-18): renders run in a workspace and build.mjs
+keeps every clip in the living version.
 
     python scripts/render_audio.py OUT_DIR
 
