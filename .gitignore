@@ -28,3 +28,4 @@ Thumbs.db
 
 # Build output (scripts/build.mjs)
 out/
+audio_clips/

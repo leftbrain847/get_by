@@ -69,7 +69,7 @@ main{padding:14px 0 40px}
 <p class="blurb" id="blurb"></p>
 <p class="voice" id="voice"></p>
 <div class="cards" id="cards"></div>
-<p class="foot">Translations are machine-written and not yet checked by native speakers. Audio is your phone's own voice for now.</p>
+<p class="foot">Translations are machine-written and not yet checked by native speakers. Audio is recorded with Kokoro where available, otherwise your phone's own voice.</p>
 </div></main>
 
 <style>
@@ -98,6 +98,25 @@ const loadVoices=()=>{try{voices=speechSynthesis.getVoices()}catch{voices=[]}};
 if('speechSynthesis' in window){loadVoices();speechSynthesis.addEventListener?.('voiceschanged',()=>{loadVoices();renderVoice()})}
 const pickVoice=l=>{const b=l.bcp47.toLowerCase(),p=b.split('-')[0];return voices.find(v=>v.lang.toLowerCase().replace('_','-')===b)||voices.find(v=>v.lang.toLowerCase().startsWith(p))};
 function setVoiceMsg(html){$('voice').innerHTML=html}
+const clips={};
+function clipUrl(key){
+  const b=D.audio?.[st.lang]?.[key];if(!b)return null;
+  const k=st.lang+'/'+key;if(clips[k])return clips[k];
+  const bin=atob(b),u8=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u8[i]=bin.charCodeAt(i);
+  return clips[k]=URL.createObjectURL(new Blob([u8],{type:'audio/mpeg'}));
+}
+const player=new Audio();player.preservesPitch=true;
+// Engine per language: "auto" plays the rendered clip when there is one, else the device voice; "device" always uses the device.
+function play(id,slow){
+  const e=D.lang[st.lang].phrases[id]||{},key=id+(st.fem&&e.tf?'_f':''),url=(L().engine||cfg.engine)!=='device'&&clipUrl(key);
+  if(url){
+    try{if('speechSynthesis' in window)speechSynthesis.cancel()}catch{}
+    player.src=url;player.playbackRate=slow?cfg.slow_clip_rate:1;
+    player.play().then(()=>{if(failShown){failShown=false;renderVoice()}}).catch(err=>fail(`<b>No sound: audio was blocked (${esc(err.name||'error')}).</b> Check the ring/silent switch.`));
+    return;
+  }
+  speak(entry(id).t,slow?cfg.slow_rate:cfg.normal_rate);
+}
 let seq=0,failShown=false;
 function fail(html){failShown=true;setVoiceMsg(html)}
 function speak(text,rate){
@@ -119,10 +138,11 @@ const entry=id=>{const e=D.lang[st.lang].phrases[id]||{};const f=st.fem&&e.tf;re
 function renderLangs(){$('langs').innerHTML=D.languages.languages.map(l=>`<button data-l="${esc(l.code)}" aria-pressed="${l.code===st.lang}">${esc(l.native)}${l.native!==l.name?` <small>${esc(l.name.split(' ')[0])}</small>`:''}</button>`).join('');document.documentElement.lang=st.lang}
 function renderCats(){$('cats').innerHTML=D.phrases.categories.map(c=>`<button role="tab" data-c="${esc(c.id)}" aria-pressed="${!st.q&&c.id===st.cat}">${esc(c.name)}</button>`).join('')}
 function renderVoice(){
-  const l=L();
-  if(!('speechSynthesis' in window)){$('voice').innerHTML='<b>This browser has no speech voice.</b> Text still works.';return}
+  const l=L(),n=Object.keys(D.audio?.[l.code]||{}).length;
+  if(n&&(l.engine||cfg.engine)!=='device'){$('voice').textContent=`Voice: Kokoro ${l.kokoro_voice}, recorded`;return}
+  if(!('speechSynthesis' in window)){$('voice').innerHTML='<b>No recordings yet and this browser has no speech voice.</b> Text still works.';return}
   const v=pickVoice(l);
-  $('voice').innerHTML=v?`Voice: ${esc(v.name)}`:(voices.length?`<b>No ${esc(l.name)} voice on this device.</b> Add one in your phone's speech settings.`:'Loading voices…');
+  $('voice').innerHTML=v?`Voice: ${esc(v.name)} (this device)`:(voices.length?`<b>No ${esc(l.name)} voice on this device.</b> Add one in your phone's speech settings.`:'Loading voices…');
 }
 function renderCards(){
   const q=st.q.trim().toLowerCase(),c=D.phrases.categories.find(x=>x.id===st.cat);
@@ -138,8 +158,8 @@ const setSp=f=>{st.fem=f;store.set('fem',f?'1':'0');$('spm').setAttribute('aria-
 $('spm').addEventListener('click',()=>setSp(false));$('spf').addEventListener('click',()=>setSp(true));
 $('cards').addEventListener('click',e=>{
   const p=e.target.closest('[data-p]'),s=e.target.closest('[data-s]'),b=e.target.closest('[data-b]');
-  if(p)speak(entry(p.dataset.p).t,cfg.normal_rate);
-  if(s)speak(entry(s.dataset.s).t,cfg.slow_rate);
+  if(p)play(p.dataset.p,false);
+  if(s)play(s.dataset.s,true);
   if(b){const id=b.dataset.b,x=entry(id),ph=D.phrases.phrases.find(q=>q.id===id);$('bt').textContent=x.t;$('bt').lang=st.lang;$('br').textContent=x.r||'';$('be').textContent=ph.en;$('big').classList.add('on');$('bx').focus()}
 });
 const close=()=>$('big').classList.remove('on');
