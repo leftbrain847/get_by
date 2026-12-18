@@ -1,85 +1,62 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Get By</title>
-<meta name="claude:search" content="Get By is a phone-first travel phrase app with core phrases in Spanish, French, Italian, Portuguese, Hindi, Japanese and Mandarin. Tap a card to hear it, slow it down, or show it big to a local. Like a pocket phrasebook with audio.">
+<meta name="claude:search" content="Get By is a phone-first travel phrase app: pick where you are (taxi, restaurant, hotel, shop, emergency), tap a phrase to hear it recorded, slow it down, or show it big to a local. Dark, minimal design. Like a pocket phrasebook with audio in eight languages.">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbf7f0,#14110d);--card:light-dark(#fff,#211c16);--ink:light-dark(#1d1710,#f3ece2);--mute:light-dark(#6e6253,#a99a87);--line:light-dark(#ebe2d5,#352d24);--sun:#f2a516;--sea:#0e6b74;--hot:#e0462b}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0b0b0c;--card:#1b1b1f;--ink:#f4f4f5;--mute:#8b8b93;--line:#222226;--acc:#a3e635}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,system-ui,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Hiragino Sans","PingFang SC",sans-serif;overflow-x:clip}
-button{font:inherit;color:inherit;cursor:pointer}
-button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,system-ui,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Hiragino Sans","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.wrap{max-width:760px;margin:auto;padding:0 16px}
+.wrap{max-width:720px;margin:auto;padding:0 20px}[hidden]{display:none!important}
+.lb{font:600 13px -apple-system,system-ui;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);min-height:44px;display:inline-flex;align-items:center;gap:4px}
+.lb.pill{text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:0 14px}
+h1{font-size:36px;line-height:1.05;letter-spacing:-.03em;margin:2px 0 16px}
 </style></head><body>
 <style>
-header{background:var(--sea);color:#fff;padding:20px 0 14px;position:relative;overflow:hidden}
-header h1{margin:0;font-size:40px;line-height:1.05;letter-spacing:-.02em}
-header p{margin:4px 0 14px;opacity:.88}
-header svg{position:absolute;right:6px;top:8px;width:96px;pointer-events:none}
-header p{max-width:calc(100% - 96px)}
-.langs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x mandatory}
-.langs button{flex:none;scroll-snap-align:start;border:2px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600}
-.langs button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#1d1710}
+#home{padding-top:12px}.pin{display:block;width:100%;text-align:left;background:var(--card);border-radius:18px;padding:14px 18px;margin-bottom:12px}.pin small{color:var(--mute);font-size:13px}.pin div{font-size:21px;font-weight:600;margin-top:2px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-bottom:28px}.tile{border-radius:20px;min-height:118px;padding:14px;color:#111;display:flex;flex-direction:column;justify-content:flex-end;text-align:left}.tile b{font-size:19px;line-height:1.1}.tile small{opacity:.7;font-size:13px}
 </style>
-<header><div class="wrap">
-<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="130" cy="60" r="46" fill="#f2a516"/><rect x="58" y="70" width="48" height="34" rx="10" fill="#fff"/><path d="M70 104l-4 14 16-14z" fill="#fff"/><circle cx="72" cy="87" r="4" fill="#0e6b74"/><circle cx="82" cy="87" r="4" fill="#0e6b74"/><circle cx="92" cy="87" r="4" fill="#0e6b74"/></svg>
-<h1>Get By</h1>
-<p>The phrases you actually need, in the language you're about to land in.</p>
-<nav class="langs" id="langs" aria-label="Language"></nav>
-</div></header>
+<section id="home"><div class="wrap">
+<button class="lb" data-open-langs><span class="ln"></span> ⌄</button>
+<h1>Where are you?</h1>
+<button class="pin" id="pin"><small>Most used · tap to hear</small><div id="pint"></div></button>
+<div class="tiles" id="tiles"></div>
+</div></section>
 
 <style>
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
-.cats{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory}
-.cats button{flex:none;scroll-snap-align:start;border:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px;font-size:15px}
-.cats button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.row{display:flex;gap:8px;margin-top:8px;align-items:center}
-.row input{flex:1;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
-.sp[hidden]{display:none}.sp{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;flex:none}
-.sp button{border:0;background:var(--card);padding:0 10px;min-height:44px;font-size:14px}
-.sp button[aria-pressed=true]{background:var(--sea);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:10px}.back{min-height:44px;font-weight:600;font-size:15px}
+#list h1{margin:10px 0 2px}.hint{color:var(--mute);font-size:14px;margin:0 0 10px}
+.tabs{display:flex;gap:20px;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:5}.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;white-space:nowrap;color:var(--mute);font-weight:500;font-size:15px;min-height:44px;border-bottom:2px solid transparent}.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--acc)}
+.search{margin:12px 0 0}.search input{width:100%;font-size:16px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+.voice{font-size:13px;color:var(--mute);margin:10px 0 0}.voice b{color:#f87171;font-weight:600}
+.card{padding:18px 0;border-bottom:1px solid var(--line);position:relative}.card .en{font-size:13.5px;color:var(--mute)}.card .t{font-size:24px;line-height:1.2;font-weight:600;letter-spacing:-.01em;margin-top:3px}
+.card .r{font-size:15px;color:var(--mute);font-style:italic;margin-top:3px}.card .n{font-size:13px;color:var(--mute);margin-top:6px}
+.acts{display:flex;gap:8px;align-items:center;margin-top:12px}.play{width:44px;height:44px;border-radius:50%;background:var(--acc);color:#0b0b0c;font-size:14px}
+.chip{border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 14px;color:var(--mute);font-size:14px;font-weight:500}
+.card.on::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:40%;background:var(--acc)}
+.empty,.blurb{color:var(--mute);font-size:14px}.blurb{margin:12px 0 0}
 </style>
-<div class="bar"><div class="wrap">
-<div class="cats" id="cats" role="tablist" aria-label="Category"></div>
-<div class="row"><input id="q" type="search" placeholder="Find a phrase in English" aria-label="Find a phrase"></div>
-</div></div>
+<section id="list" hidden><div class="wrap">
+<div class="top"><button class="back" id="back">‹ Situations</button><button class="lb pill" data-open-langs><span class="ln"></span> ⌄</button></div>
+<h1 id="ctitle"></h1><p class="hint">Tap ▶ to hear it · Show to hand it over</p>
+<nav class="tabs" id="cats" role="tablist" aria-label="Category"></nav>
+<div class="search"><input id="q" type="search" placeholder="Find a phrase in English" aria-label="Find a phrase"></div>
+<p class="blurb" id="blurb"></p><p class="voice" id="voice"></p>
+<div id="cards"></div>
+<p class="empty" style="padding:20px 0 40px">Translations are machine-written and not yet checked by native speakers.</p>
+</div></section>
 
 <style>
-main{padding:14px 0 40px}
-.blurb{color:var(--mute);margin:0 0 10px;font-size:15px}
-.voice{font-size:14px;color:var(--mute);margin:0 0 12px}
-.voice b{color:var(--hot)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:6px}
-.card .en{font-size:14px;color:var(--mute)}
-.card .t{font-size:24px;line-height:1.25;font-weight:650}
-.card .r{font-size:15px;color:var(--sea);font-style:italic}
-:root[data-theme=dark] .card .r{color:#5ec7cf}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .card .r{color:#5ec7cf}}
-.card .n{font-size:13px;color:var(--mute)}
-.acts{display:flex;gap:6px;margin-top:4px}
-.acts button{border:0;border-radius:10px;min-height:44px;padding:0 14px;font-weight:600}
-.play{background:var(--sun);color:#1d1710;flex:1}
-.slow,.show{background:transparent;border:1px solid var(--line)!important}
-.empty{color:var(--mute);padding:20px 0}
-.foot{color:var(--mute);font-size:13px;margin-top:24px}
+#sheet{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.55);display:flex;align-items:flex-end}#sheet .p{width:100%;max-width:720px;margin:auto auto 0;background:#151518;border-radius:22px 22px 0 0;padding:10px 20px 28px}
+#sheet h2{font-size:15px;color:var(--mute);font-weight:600;margin:10px 0 4px}#langs button{display:flex;justify-content:space-between;width:100%;min-height:52px;border-bottom:1px solid var(--line);font-size:18px;align-items:center}#langs button small{color:var(--mute);font-size:14px}#langs button[aria-pressed=true]{color:var(--acc)}
+#big{position:fixed;inset:0;z-index:40;background:#000;color:#fff;display:none;flex-direction:column;justify-content:center;align-items:center;padding:24px;text-align:center}#big.on{display:flex}
+#big .t{font-size:clamp(40px,11vw,88px);line-height:1.1;font-weight:700;line-break:strict;word-break:keep-all;overflow-wrap:anywhere}#big .r{font-size:22px;margin-top:16px;font-style:italic;color:#bbb}#big .en{font-size:16px;margin-top:8px;color:#888}
+#big button{margin-top:28px;border:1px solid #444;border-radius:999px;min-height:44px;padding:0 22px;font-weight:600}
 </style>
-<main><div class="wrap">
-<p class="blurb" id="blurb"></p>
-<p class="voice" id="voice"></p>
-<div class="cards" id="cards"></div>
-<p class="foot">Translations are machine-written and not yet checked by native speakers. Audio is recorded with Kokoro where available, otherwise your phone's own voice.</p>
-</div></main>
-
-<style>
-#big{position:fixed;inset:0;z-index:20;background:var(--sun);color:#1d1710;display:none;flex-direction:column;justify-content:center;align-items:center;padding:24px;text-align:center}
-#big.on{display:flex}
-#big .t{font-size:clamp(40px,11vw,88px);line-height:1.1;font-weight:700;line-break:strict;word-break:keep-all;overflow-wrap:anywhere}
-#big .r{font-size:22px;margin-top:16px;font-style:italic}
-#big .en{font-size:16px;margin-top:8px;opacity:.75}
-#big button{margin-top:28px;border:2px solid #1d1710;background:transparent;border-radius:12px;min-height:44px;padding:0 20px;font-weight:700}
-</style>
+<div id="sheet" hidden><div class="p" role="dialog" aria-label="Choose a language"><h2>Language</h2><nav id="langs"></nav></div></div>
 <div id="big" role="dialog" aria-modal="true" aria-label="Phrase shown large"><div class="t" id="bt"></div><div class="r" id="br"></div><div class="en" id="be"></div><button id="bx">Close</button></div>
 
 <script id="data" type="application/json">/*__DATA__*/</script>
@@ -140,7 +117,11 @@ function speak(text,rate){
   }catch(e){fail('<b>No sound: speech failed.</b> Open the page in Safari or Chrome.')}
 }
 const entry=id=>{const e=D.lang[st.lang].phrases[id]||{};const f=st.fem&&e.tf;return{t:f?e.tf:e.t,r:f&&e.rf?e.rf:e.r,n:e.n}};
-function renderLangs(){$('langs').innerHTML=D.languages.languages.map(l=>`<button data-l="${esc(l.code)}" aria-pressed="${l.code===st.lang}">${esc(l.native)}${l.native!==l.name?` <small>${esc(l.name.split(' ')[0])}</small>`:''}</button>`).join('');document.documentElement.lang=st.lang}
+function renderLangs(){$('langs').innerHTML=D.languages.languages.map(l=>`<button data-l="${esc(l.code)}" aria-pressed="${l.code===st.lang}">${esc(l.native)}<small>${esc(l.name)}</small></button>`).join('');document.documentElement.lang=st.lang;document.querySelectorAll('.ln').forEach(x=>x.textContent=L().native)}
+function renderHome(){
+  const pid=D.phrases.sets?.pinned,pin=D.phrases.phrases.find(p=>p.id===pid);$('pin').hidden=!pin;if(pin){$('pin').dataset.p=pin.id;$('pint').textContent=entry(pin.id).t}
+  $('tiles').innerHTML=D.phrases.categories.map(c=>{const n=D.phrases.phrases.filter(p=>p.cat===c.id).length,g=(c.tile||'#ddd,#bbb').split(',');return`<button class="tile" data-go="${esc(c.id)}" style="background:linear-gradient(135deg,${esc(g[0])},${esc(g[1])})"><b>${esc(c.name)}</b><small>${n} phrase${n===1?'':'s'}</small></button>`}).join('');
+}
 function renderCats(){$('cats').innerHTML=D.phrases.categories.map(c=>`<button role="tab" data-c="${esc(c.id)}" aria-pressed="${!st.q&&c.id===st.cat}">${esc(c.name)}</button>`).join('')}
 function renderVoice(){
   const l=L(),n=Object.keys(D.audio?.[l.code]||{}).length;
@@ -154,22 +135,28 @@ function renderVoice(){
 function renderCards(){
   const q=st.q.trim().toLowerCase(),c=D.phrases.categories.find(x=>x.id===st.cat);
   const list=D.phrases.phrases.filter(p=>q?p.en.toLowerCase().includes(q):p.cat===st.cat);
-  $('blurb').textContent=q?`${list.length} match${list.length===1?'':'es'}`:c.blurb;
-  $('cards').innerHTML=list.length?list.map(p=>{const e=entry(p.id);return`<article class="card" lang="${esc(st.lang)}"><div class="en" lang="en">${esc(p.en)}${p.ctx?` · ${esc(p.ctx)}`:''}</div><div class="t">${esc(e.t)}</div>${e.r?`<div class="r" lang="${esc(st.lang)}-Latn">${esc(e.r)}</div>`:''}${e.n?`<div class="n" lang="en">${esc(e.n)}</div>`:''}<div class="acts"><button class="play" data-p="${esc(p.id)}">▶ Hear it</button><button class="slow" data-s="${esc(p.id)}" aria-label="Hear it slowly">Slow</button><button class="show" data-b="${esc(p.id)}" aria-label="Show it large">Show</button></div></article>`}).join(''):'<p class="empty">Nothing matches. Try one word, like "where" or "water".</p>';
+  $('blurb').textContent=q?`${list.length} match${list.length===1?'':'es'}`:c.blurb;$('ctitle').textContent=q?'Search':c.name;
+  $('cards').innerHTML=list.length?list.map(p=>{const e=entry(p.id);return`<article class="card" data-id="${esc(p.id)}" lang="${esc(st.lang)}"><div class="en" lang="en">${esc(p.en)}${p.ctx?` · ${esc(p.ctx)}`:''}</div><div class="t">${esc(e.t)}</div>${e.r?`<div class="r" lang="${esc(st.lang)}-Latn">${esc(e.r)}</div>`:''}${e.n?`<div class="n" lang="en">${esc(e.n)}</div>`:''}<div class="acts"><button class="play" data-p="${esc(p.id)}" aria-label="Hear it">▶</button><button class="chip" data-s="${esc(p.id)}" aria-label="Hear it slowly">0.7×</button><button class="chip" data-b="${esc(p.id)}" aria-label="Show it large">Show</button></div></article>`}).join(''):'<p class="empty">Nothing matches. Try one word, like "where" or "water".</p>';
 }
-const all=()=>{renderLangs();renderCats();renderVoice();renderCards()};
-$('langs').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;st.lang=b.dataset.l;store.set('lang',st.lang);all()});
+const all=()=>{renderLangs();renderHome();renderCats();renderVoice();renderCards()};
+const view=v=>{$('home').hidden=v!=='home';$('list').hidden=v!=='list';scrollTo(0,0)};
+$('langs').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;st.lang=b.dataset.l;store.set('lang',st.lang);$('sheet').hidden=true;all()});
+document.querySelectorAll('[data-open-langs]').forEach(b=>b.addEventListener('click',()=>{$('sheet').hidden=false}));
+$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('sheet').hidden=true});
+$('tiles').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;st.cat=b.dataset.go;st.q='';$('q').value='';store.set('cat',st.cat);renderCats();renderCards();view('list')});
+$('pin').addEventListener('click',()=>play($('pin').dataset.p,false));
+$('back').addEventListener('click',()=>view('home'));
 $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;st.cat=b.dataset.c;st.q='';$('q').value='';store.set('cat',st.cat);renderCats();renderCards();b.scrollIntoView({inline:'center',block:'nearest'})});
 $('q').addEventListener('input',e=>{st.q=e.target.value;renderCats();renderCards()});
 $('cards').addEventListener('click',e=>{
   const p=e.target.closest('[data-p]'),s=e.target.closest('[data-s]'),b=e.target.closest('[data-b]');
-  if(p)play(p.dataset.p,false);
+  if(p){play(p.dataset.p,false);document.querySelectorAll('.card.on').forEach(x=>x.classList.remove('on'));p.closest('.card')?.classList.add('on')}
   if(s)play(s.dataset.s,true);
   if(b){const id=b.dataset.b,x=entry(id),ph=D.phrases.phrases.find(q=>q.id===id);$('bt').textContent=x.t;$('bt').lang=st.lang;$('br').textContent=x.r||'';$('be').textContent=ph.en;$('big').classList.add('on');$('bx').focus()}
 });
 const close=()=>$('big').classList.remove('on');
 $('bx').addEventListener('click',close);$('big').addEventListener('click',e=>{if(e.target.id==='big')close()});
-addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){close();$('sheet').hidden=true}});
 all();
 }
 </script>
