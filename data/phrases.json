@@ -1,15 +1,55 @@
 {
   "$sets": "Named phrase subsets. The build shows only the set named by sets.active (null = all phrases).",
-  "sets": {"active": null, "mvp": ["hello", "please", "thank_you", "yes", "no", "excuse_me", "sorry", "dont_understand", "speak_english", "slower", "where_bathroom", "take_me_here", "how_much", "pay_card", "water", "check", "vegetarian", "allergic_nuts", "help", "need_doctor"]},
+  "sets": {"pinned": "where_bathroom", "active": null, "mvp": ["hello", "please", "thank_you", "yes", "no", "excuse_me", "sorry", "dont_understand", "speak_english", "slower", "where_bathroom", "take_me_here", "how_much", "pay_card", "water", "check", "vegetarian", "allergic_nuts", "help", "need_doctor"]},
   "categories": [
-    {"id": "basics", "name": "Basics", "blurb": "The ten words you use every hour"},
-    {"id": "understanding", "name": "When you're lost for words", "blurb": "Buy time, slow them down, get it written"},
-    {"id": "getting_around", "name": "Getting around", "blurb": "Stations, taxis, directions"},
-    {"id": "food", "name": "Food and drink", "blurb": "Order, ask, pay"},
-    {"id": "shopping", "name": "Shopping and money", "blurb": "Prices, cards, change"},
-    {"id": "lodging", "name": "Where you're staying", "blurb": "Check in, wifi, checkout"},
-    {"id": "people", "name": "Small talk", "blurb": "Be friendly in thirty seconds"},
-    {"id": "emergency", "name": "Emergencies", "blurb": "Help, police, doctor"}
+      {
+          "id": "basics",
+          "name": "Basics",
+          "blurb": "The ten words you use every hour",
+          "tile": "#fdfbfb,#ebedee"
+      },
+      {
+          "id": "understanding",
+          "name": "When you're lost for words",
+          "blurb": "Buy time, slow them down, get it written",
+          "tile": "#e0c3fc,#8ec5fc"
+      },
+      {
+          "id": "getting_around",
+          "name": "Getting around",
+          "blurb": "Stations, taxis, directions",
+          "tile": "#f6d365,#fda085"
+      },
+      {
+          "id": "food",
+          "name": "Food and drink",
+          "blurb": "Order, ask, pay",
+          "tile": "#a1c4fd,#c2e9fb"
+      },
+      {
+          "id": "shopping",
+          "name": "Shopping and money",
+          "blurb": "Prices, cards, change",
+          "tile": "#fbc2eb,#a6c1ee"
+      },
+      {
+          "id": "lodging",
+          "name": "Where you're staying",
+          "blurb": "Check in, wifi, checkout",
+          "tile": "#d4fc79,#96e6a1"
+      },
+      {
+          "id": "people",
+          "name": "Small talk",
+          "blurb": "Be friendly in thirty seconds",
+          "tile": "#ffecd2,#fcb69f"
+      },
+      {
+          "id": "emergency",
+          "name": "Emergencies",
+          "blurb": "Help, police, doctor",
+          "tile": "#ff9a9e,#fecfef"
+      }
   ],
   "phrases": [
     {"id": "hello", "cat": "basics", "en": "Hello"},
