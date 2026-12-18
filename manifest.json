@@ -1,0 +1,3622 @@
+{
+ "es/ac_broken.mp3": {
+  "hash": "1003ae966f54cc1c",
+  "text": "El aire acondicionado no funciona",
+  "voice": "ef_dora"
+ },
+ "es/allergic_nuts.mp3": {
+  "hash": "b5556892d187ae72",
+  "text": "Soy alérgico a los frutos secos y a los cacahuetes",
+  "voice": "ef_dora"
+ },
+ "es/allergic_nuts_f.mp3": {
+  "hash": "c1cddd666bda38da",
+  "text": "Soy alérgica a los frutos secos y a los cacahuetes",
+  "voice": "ef_dora"
+ },
+ "es/bag.mp3": {
+  "hash": "04cebd041322fd27",
+  "text": "Una bolsa, por favor",
+  "voice": "ef_dora"
+ },
+ "es/beautiful.mp3": {
+  "hash": "204ce48c0fd6423c",
+  "text": "Es muy bonito aquí",
+  "voice": "ef_dora"
+ },
+ "es/beer.mp3": {
+  "hash": "df03328bf7ec2bce",
+  "text": "Una cerveza, por favor",
+  "voice": "ef_dora"
+ },
+ "es/breakfast_included.mp3": {
+  "hash": "69df7a2e34c70c5d",
+  "text": "¿El desayuno está incluido?",
+  "voice": "ef_dora"
+ },
+ "es/call_ambulance.mp3": {
+  "hash": "a28f271dd89cb7ea",
+  "text": "¡Llame a una ambulancia!",
+  "voice": "ef_dora"
+ },
+ "es/call_police.mp3": {
+  "hash": "505c7156df0a99af",
+  "text": "¡Llame a la policía!",
+  "voice": "ef_dora"
+ },
+ "es/call_taxi.mp3": {
+  "hash": "c8ebfb59f031bede",
+  "text": "¿Me puede llamar un taxi?",
+  "voice": "ef_dora"
+ },
+ "es/can_photo.mp3": {
+  "hash": "8f15088435a16c08",
+  "text": "¿Puedo hacer una foto?",
+  "voice": "ef_dora"
+ },
+ "es/can_you_help.mp3": {
+  "hash": "e38343cde21f02d9",
+  "text": "¿Me puede ayudar?",
+  "voice": "ef_dora"
+ },
+ "es/cash_only.mp3": {
+  "hash": "8fa71d055fed44dc",
+  "text": "¿Solo efectivo?",
+  "voice": "ef_dora"
+ },
+ "es/check.mp3": {
+  "hash": "f0cd761280d13fe1",
+  "text": "La cuenta, por favor",
+  "voice": "ef_dora"
+ },
+ "es/checkout_time.mp3": {
+  "hash": "43919fda6ab27ef9",
+  "text": "¿A qué hora es la salida?",
+  "voice": "ef_dora"
+ },
+ "es/cheers.mp3": {
+  "hash": "e7699bb55fe9daf8",
+  "text": "¡Salud!",
+  "voice": "ef_dora"
+ },
+ "es/coffee.mp3": {
+  "hash": "9e240c281bfe2c33",
+  "text": "Un café, por favor",
+  "voice": "ef_dora"
+ },
+ "es/delicious.mp3": {
+  "hash": "bc3c0ad5f8353a47",
+  "text": "Está delicioso",
+  "voice": "ef_dora"
+ },
+ "es/discount.mp3": {
+  "hash": "603a146b9b0e47e1",
+  "text": "¿Me puede hacer un descuento?",
+  "voice": "ef_dora"
+ },
+ "es/dont_know.mp3": {
+  "hash": "cc57eb41cdb7b4c6",
+  "text": "No sé",
+  "voice": "ef_dora"
+ },
+ "es/dont_understand.mp3": {
+  "hash": "1034249897beb02b",
+  "text": "No entiendo",
+  "voice": "ef_dora"
+ },
+ "es/emergency.mp3": {
+  "hash": "41b423a7d566f470",
+  "text": "Es una emergencia",
+  "voice": "ef_dora"
+ },
+ "es/excuse_me.mp3": {
+  "hash": "021b81d8173e2b2a",
+  "text": "Disculpe",
+  "voice": "ef_dora"
+ },
+ "es/feel_sick.mp3": {
+  "hash": "e3bd05b89e8908fc",
+  "text": "Me siento mal",
+  "voice": "ef_dora"
+ },
+ "es/fire.mp3": {
+  "hash": "8e42d7122bdefa0f",
+  "text": "¡Incendio!",
+  "voice": "ef_dora"
+ },
+ "es/first_time.mp3": {
+  "hash": "51778cc379ea22c6",
+  "text": "Es mi primera vez aquí",
+  "voice": "ef_dora"
+ },
+ "es/from_us.mp3": {
+  "hash": "4c59b73f20a49e9d",
+  "text": "Soy de Estados Unidos",
+  "voice": "ef_dora"
+ },
+ "es/good_evening.mp3": {
+  "hash": "3facd13b064378f6",
+  "text": "Buenas noches",
+  "voice": "ef_dora"
+ },
+ "es/good_morning.mp3": {
+  "hash": "a39e386ec493bc14",
+  "text": "Buenos días",
+  "voice": "ef_dora"
+ },
+ "es/goodbye.mp3": {
+  "hash": "1db881cd3a764cba",
+  "text": "Adiós",
+  "voice": "ef_dora"
+ },
+ "es/have_change.mp3": {
+  "hash": "adacc0f3a426576f",
+  "text": "¿Tiene cambio?",
+  "voice": "ef_dora"
+ },
+ "es/have_reservation.mp3": {
+  "hash": "2d67cadc14505cea",
+  "text": "Tengo una reserva",
+  "voice": "ef_dora"
+ },
+ "es/have_room.mp3": {
+  "hash": "d924bf60cc92f8c8",
+  "text": "¿Tiene una habitación?",
+  "voice": "ef_dora"
+ },
+ "es/hello.mp3": {
+  "hash": "b949800aeabddb65",
+  "text": "Hola",
+  "voice": "ef_dora"
+ },
+ "es/help.mp3": {
+  "hash": "f665a5552424c5f7",
+  "text": "¡Socorro!",
+  "voice": "ef_dora"
+ },
+ "es/how_are_you.mp3": {
+  "hash": "71fd30f3eee0956b",
+  "text": "¿Cómo está?",
+  "voice": "ef_dora"
+ },
+ "es/how_get_here.mp3": {
+  "hash": "f789411032fc6220",
+  "text": "¿Cómo llego aquí?",
+  "voice": "ef_dora"
+ },
+ "es/how_much.mp3": {
+  "hash": "8280f8a07f597b3f",
+  "text": "¿Cuánto cuesta?",
+  "voice": "ef_dora"
+ },
+ "es/how_say.mp3": {
+  "hash": "3e6423eda78e5ef0",
+  "text": "¿Cómo se dice esto?",
+  "voice": "ef_dora"
+ },
+ "es/ill_have_this.mp3": {
+  "hash": "5d048e9b4b2ca7ed",
+  "text": "Quiero esto",
+  "voice": "ef_dora"
+ },
+ "es/ill_take_it.mp3": {
+  "hash": "ad32f0a7c6e024ff",
+  "text": "Me lo llevo",
+  "voice": "ef_dora"
+ },
+ "es/im_fine.mp3": {
+  "hash": "8521cfd2a5113444",
+  "text": "Bien, gracias",
+  "voice": "ef_dora"
+ },
+ "es/im_lost.mp3": {
+  "hash": "116bffe57fa49dd5",
+  "text": "Estoy perdido",
+  "voice": "ef_dora"
+ },
+ "es/im_lost_f.mp3": {
+  "hash": "2d2b0d082e117b2e",
+  "text": "Estoy perdida",
+  "voice": "ef_dora"
+ },
+ "es/is_it_far.mp3": {
+  "hash": "9a8bb4fed534429e",
+  "text": "¿Está lejos?",
+  "voice": "ef_dora"
+ },
+ "es/just_looking.mp3": {
+  "hash": "e9d29b1ba4e76d81",
+  "text": "Solo estoy mirando",
+  "voice": "ef_dora"
+ },
+ "es/key.mp3": {
+  "hash": "53f505cb4600a9ae",
+  "text": "La llave, por favor",
+  "voice": "ef_dora"
+ },
+ "es/leave_alone.mp3": {
+  "hash": "530f0b83edc74367",
+  "text": "¡Déjeme en paz!",
+  "voice": "ef_dora"
+ },
+ "es/leave_bag.mp3": {
+  "hash": "143faac1c4865e18",
+  "text": "¿Puedo dejar mi maleta aquí?",
+  "voice": "ef_dora"
+ },
+ "es/left.mp3": {
+  "hash": "4568396ea8ad8109",
+  "text": "A la izquierda",
+  "voice": "ef_dora"
+ },
+ "es/lost_passport.mp3": {
+  "hash": "00b4cf7f1e80511e",
+  "text": "Perdí mi pasaporte",
+  "voice": "ef_dora"
+ },
+ "es/menu.mp3": {
+  "hash": "853e05178ce9f921",
+  "text": "La carta, por favor",
+  "voice": "ef_dora"
+ },
+ "es/need_doctor.mp3": {
+  "hash": "b5ec31afecf88e22",
+  "text": "Necesito un médico",
+  "voice": "ef_dora"
+ },
+ "es/nice_day.mp3": {
+  "hash": "1031a4a83688e175",
+  "text": "Que tenga un buen día",
+  "voice": "ef_dora"
+ },
+ "es/nice_meet.mp3": {
+  "hash": "349dd0566e96b064",
+  "text": "Mucho gusto",
+  "voice": "ef_dora"
+ },
+ "es/no.mp3": {
+  "hash": "fa3dbc45c16b2812",
+  "text": "No",
+  "voice": "ef_dora"
+ },
+ "es/no_ice.mp3": {
+  "hash": "6c698e0069eb2c22",
+  "text": "Sin hielo, por favor",
+  "voice": "ef_dora"
+ },
+ "es/not_spicy.mp3": {
+  "hash": "8591859e260d96db",
+  "text": "Que no pique, por favor",
+  "voice": "ef_dora"
+ },
+ "es/one_moment.mp3": {
+  "hash": "eae63ab1f229bad8",
+  "text": "Un momento, por favor",
+  "voice": "ef_dora"
+ },
+ "es/one_ticket.mp3": {
+  "hash": "60251f365006d406",
+  "text": "Un boleto, por favor",
+  "voice": "ef_dora"
+ },
+ "es/open_now.mp3": {
+  "hash": "9929b888b577b2f7",
+  "text": "¿Está abierto?",
+  "voice": "ef_dora"
+ },
+ "es/pay_card.mp3": {
+  "hash": "48fc7c946347fb62",
+  "text": "¿Puedo pagar con tarjeta?",
+  "voice": "ef_dora"
+ },
+ "es/please.mp3": {
+  "hash": "2b4ad2ba8be3a8b6",
+  "text": "Por favor",
+  "voice": "ef_dora"
+ },
+ "es/receipt.mp3": {
+  "hash": "ac7d592e256dc098",
+  "text": "¿Me da un recibo?",
+  "voice": "ef_dora"
+ },
+ "es/recommend.mp3": {
+  "hash": "956a47c818a3b73e",
+  "text": "¿Qué me recomienda?",
+  "voice": "ef_dora"
+ },
+ "es/repeat.mp3": {
+  "hash": "192cada23c0c64c0",
+  "text": "¿Puede repetirlo?",
+  "voice": "ef_dora"
+ },
+ "es/right.mp3": {
+  "hash": "22610d294f1253b1",
+  "text": "A la derecha",
+  "voice": "ef_dora"
+ },
+ "es/right_train.mp3": {
+  "hash": "10423523684404ef",
+  "text": "¿Es este el tren correcto?",
+  "voice": "ef_dora"
+ },
+ "es/see_you.mp3": {
+  "hash": "7edd121592622f3d",
+  "text": "Hasta luego",
+  "voice": "ef_dora"
+ },
+ "es/show_me.mp3": {
+  "hash": "99079cdf96430a1a",
+  "text": "¿Me lo puede mostrar?",
+  "voice": "ef_dora"
+ },
+ "es/slower.mp3": {
+  "hash": "8b0dab1dee046513",
+  "text": "Más despacio, por favor",
+  "voice": "ef_dora"
+ },
+ "es/sorry.mp3": {
+  "hash": "32baf51f5e146a82",
+  "text": "Perdón",
+  "voice": "ef_dora"
+ },
+ "es/speak_english.mp3": {
+  "hash": "2a0049514cfe5d06",
+  "text": "¿Habla inglés?",
+  "voice": "ef_dora"
+ },
+ "es/speak_little.mp3": {
+  "hash": "581b5c98f81f52c8",
+  "text": "Solo hablo un poco de español",
+  "voice": "ef_dora"
+ },
+ "es/stolen_wallet.mp3": {
+  "hash": "1c48f0f61eefabac",
+  "text": "Me han robado la cartera",
+  "voice": "ef_dora"
+ },
+ "es/stop_here.mp3": {
+  "hash": "e2773d0aa3706051",
+  "text": "Pare aquí, por favor",
+  "voice": "ef_dora"
+ },
+ "es/straight.mp3": {
+  "hash": "b089e62bf8f35a1a",
+  "text": "Todo recto",
+  "voice": "ef_dora"
+ },
+ "es/table_two.mp3": {
+  "hash": "8230f5092c3a34d2",
+  "text": "Una mesa para dos, por favor",
+  "voice": "ef_dora"
+ },
+ "es/take_me_here.mp3": {
+  "hash": "c1db209b5cc15719",
+  "text": "Lléveme a esta dirección, por favor",
+  "voice": "ef_dora"
+ },
+ "es/thank_you.mp3": {
+  "hash": "abe7ab99b24133ee",
+  "text": "Gracias",
+  "voice": "ef_dora"
+ },
+ "es/thank_you_very_much.mp3": {
+  "hash": "8ee7295087698343",
+  "text": "Muchas gracias",
+  "voice": "ef_dora"
+ },
+ "es/to_go.mp3": {
+  "hash": "f88754cc7f1b5540",
+  "text": "Para llevar, por favor",
+  "voice": "ef_dora"
+ },
+ "es/too_expensive.mp3": {
+  "hash": "ea85fb76aeb27dd4",
+  "text": "Es demasiado caro",
+  "voice": "ef_dora"
+ },
+ "es/two_nights.mp3": {
+  "hash": "2bd7dbe1c513cc3a",
+  "text": "Para dos noches",
+  "voice": "ef_dora"
+ },
+ "es/understand.mp3": {
+  "hash": "fea60e5d6a0eecf4",
+  "text": "Entiendo",
+  "voice": "ef_dora"
+ },
+ "es/vegetarian.mp3": {
+  "hash": "4fe78c9b2ea70399",
+  "text": "Soy vegetariano",
+  "voice": "ef_dora"
+ },
+ "es/vegetarian_f.mp3": {
+  "hash": "f89c51f3d5ed627d",
+  "text": "Soy vegetariana",
+  "voice": "ef_dora"
+ },
+ "es/water.mp3": {
+  "hash": "e8a87675394aa8b7",
+  "text": "Agua, por favor",
+  "voice": "ef_dora"
+ },
+ "es/what_mean.mp3": {
+  "hash": "54a99414ae014378",
+  "text": "¿Qué significa esto?",
+  "voice": "ef_dora"
+ },
+ "es/what_time_leave.mp3": {
+  "hash": "da50ca028ee552b8",
+  "text": "¿A qué hora sale?",
+  "voice": "ef_dora"
+ },
+ "es/whats_your_name.mp3": {
+  "hash": "2bee321584092825",
+  "text": "¿Cómo se llama?",
+  "voice": "ef_dora"
+ },
+ "es/where_atm.mp3": {
+  "hash": "0eb4c25fecbdfa9a",
+  "text": "¿Dónde hay un cajero?",
+  "voice": "ef_dora"
+ },
+ "es/where_bathroom.mp3": {
+  "hash": "4598763633442aee",
+  "text": "¿Dónde está el baño?",
+  "voice": "ef_dora"
+ },
+ "es/where_bus.mp3": {
+  "hash": "07054038e486d964",
+  "text": "¿Dónde está la parada de autobús?",
+  "voice": "ef_dora"
+ },
+ "es/where_embassy.mp3": {
+  "hash": "8b4115124f77fe4b",
+  "text": "¿Dónde está la embajada?",
+  "voice": "ef_dora"
+ },
+ "es/where_from.mp3": {
+  "hash": "931e2d3de85194d7",
+  "text": "¿De dónde es?",
+  "voice": "ef_dora"
+ },
+ "es/where_hospital.mp3": {
+  "hash": "40e63f3431246b98",
+  "text": "¿Dónde está el hospital?",
+  "voice": "ef_dora"
+ },
+ "es/where_pharmacy.mp3": {
+  "hash": "e0bca62365ac101a",
+  "text": "¿Dónde hay una farmacia?",
+  "voice": "ef_dora"
+ },
+ "es/where_station.mp3": {
+  "hash": "bd6ad2521ed9a22e",
+  "text": "¿Dónde está la estación de tren?",
+  "voice": "ef_dora"
+ },
+ "es/wifi_password.mp3": {
+  "hash": "a1d60830f72fcb7a",
+  "text": "¿Cuál es la contraseña del wifi?",
+  "voice": "ef_dora"
+ },
+ "es/write_down.mp3": {
+  "hash": "bd93e24f9154d1bf",
+  "text": "¿Me lo puede escribir?",
+  "voice": "ef_dora"
+ },
+ "es/yes.mp3": {
+  "hash": "dbc19b91f202f26c",
+  "text": "Sí",
+  "voice": "ef_dora"
+ },
+ "es/youre_welcome.mp3": {
+  "hash": "449d52f34c335bce",
+  "text": "De nada",
+  "voice": "ef_dora"
+ },
+ "fr/ac_broken.mp3": {
+  "hash": "8115909d4856039d",
+  "text": "La climatisation ne marche pas",
+  "voice": "ff_siwis"
+ },
+ "fr/allergic_nuts.mp3": {
+  "hash": "ab62133615ef1e93",
+  "text": "Je suis allergique aux fruits à coque et aux arachides",
+  "voice": "ff_siwis"
+ },
+ "fr/bag.mp3": {
+  "hash": "6674893886d5ef8d",
+  "text": "Un sac, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/beautiful.mp3": {
+  "hash": "85551f103321e2bd",
+  "text": "C'est magnifique ici",
+  "voice": "ff_siwis"
+ },
+ "fr/beer.mp3": {
+  "hash": "ffe6a2a7aa88f69d",
+  "text": "Une bière, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/breakfast_included.mp3": {
+  "hash": "b394707bdd38a193",
+  "text": "Le petit-déjeuner est compris ?",
+  "voice": "ff_siwis"
+ },
+ "fr/call_ambulance.mp3": {
+  "hash": "7e5c6c361e1bd601",
+  "text": "Appelez une ambulance !",
+  "voice": "ff_siwis"
+ },
+ "fr/call_police.mp3": {
+  "hash": "235bade73f4746c8",
+  "text": "Appelez la police !",
+  "voice": "ff_siwis"
+ },
+ "fr/call_taxi.mp3": {
+  "hash": "892251d7888eb8a0",
+  "text": "Vous pouvez m'appeler un taxi ?",
+  "voice": "ff_siwis"
+ },
+ "fr/can_photo.mp3": {
+  "hash": "f26493026e5cb6c8",
+  "text": "Je peux prendre une photo ?",
+  "voice": "ff_siwis"
+ },
+ "fr/can_you_help.mp3": {
+  "hash": "1bf870c8418ec103",
+  "text": "Vous pouvez m'aider ?",
+  "voice": "ff_siwis"
+ },
+ "fr/cash_only.mp3": {
+  "hash": "8560a32976d65fc4",
+  "text": "Seulement en espèces ?",
+  "voice": "ff_siwis"
+ },
+ "fr/check.mp3": {
+  "hash": "cc8c9c62167e0d17",
+  "text": "L'addition, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/checkout_time.mp3": {
+  "hash": "7f3f5685bd5bcfe8",
+  "text": "Le départ est à quelle heure ?",
+  "voice": "ff_siwis"
+ },
+ "fr/cheers.mp3": {
+  "hash": "6068aa032d16af90",
+  "text": "Santé !",
+  "voice": "ff_siwis"
+ },
+ "fr/coffee.mp3": {
+  "hash": "b04c3a53b7254977",
+  "text": "Un café, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/delicious.mp3": {
+  "hash": "fe67a1e2c9902023",
+  "text": "C'est délicieux",
+  "voice": "ff_siwis"
+ },
+ "fr/discount.mp3": {
+  "hash": "33c9f13485f89b6f",
+  "text": "Vous pouvez baisser le prix ?",
+  "voice": "ff_siwis"
+ },
+ "fr/dont_know.mp3": {
+  "hash": "8bce3e2adc190f86",
+  "text": "Je ne sais pas",
+  "voice": "ff_siwis"
+ },
+ "fr/dont_understand.mp3": {
+  "hash": "ca93ccc1d9494185",
+  "text": "Je ne comprends pas",
+  "voice": "ff_siwis"
+ },
+ "fr/emergency.mp3": {
+  "hash": "071ea303f352bf2f",
+  "text": "C'est une urgence",
+  "voice": "ff_siwis"
+ },
+ "fr/excuse_me.mp3": {
+  "hash": "3325a03b7c8209d0",
+  "text": "Excusez-moi",
+  "voice": "ff_siwis"
+ },
+ "fr/feel_sick.mp3": {
+  "hash": "a6b94b7412c37fc9",
+  "text": "Je ne me sens pas bien",
+  "voice": "ff_siwis"
+ },
+ "fr/fire.mp3": {
+  "hash": "07fc000977e796ed",
+  "text": "Au feu !",
+  "voice": "ff_siwis"
+ },
+ "fr/first_time.mp3": {
+  "hash": "3521ba55ea1814b9",
+  "text": "C'est ma première fois ici",
+  "voice": "ff_siwis"
+ },
+ "fr/from_us.mp3": {
+  "hash": "d9143dabd7db366a",
+  "text": "Je viens des États-Unis",
+  "voice": "ff_siwis"
+ },
+ "fr/good_evening.mp3": {
+  "hash": "bf932f1739957ee9",
+  "text": "Bonsoir",
+  "voice": "ff_siwis"
+ },
+ "fr/good_morning.mp3": {
+  "hash": "ca15c207c9fd1920",
+  "text": "Bonjour",
+  "voice": "ff_siwis"
+ },
+ "fr/goodbye.mp3": {
+  "hash": "0bef39545ee57fd0",
+  "text": "Au revoir",
+  "voice": "ff_siwis"
+ },
+ "fr/have_change.mp3": {
+  "hash": "cb364d99da4921c1",
+  "text": "Vous avez de la monnaie ?",
+  "voice": "ff_siwis"
+ },
+ "fr/have_reservation.mp3": {
+  "hash": "4df60f87b865f9cb",
+  "text": "J'ai une réservation",
+  "voice": "ff_siwis"
+ },
+ "fr/have_room.mp3": {
+  "hash": "967df381a3333734",
+  "text": "Vous avez une chambre ?",
+  "voice": "ff_siwis"
+ },
+ "fr/hello.mp3": {
+  "hash": "ca15c207c9fd1920",
+  "text": "Bonjour",
+  "voice": "ff_siwis"
+ },
+ "fr/help.mp3": {
+  "hash": "1d85505ddb586c9a",
+  "text": "Au secours !",
+  "voice": "ff_siwis"
+ },
+ "fr/how_are_you.mp3": {
+  "hash": "d492d8779d3bbf7b",
+  "text": "Comment allez-vous ?",
+  "voice": "ff_siwis"
+ },
+ "fr/how_get_here.mp3": {
+  "hash": "ddaa5f4be337d000",
+  "text": "Comment aller ici ?",
+  "voice": "ff_siwis"
+ },
+ "fr/how_much.mp3": {
+  "hash": "5f4df8b24d7cee68",
+  "text": "C'est combien ?",
+  "voice": "ff_siwis"
+ },
+ "fr/how_say.mp3": {
+  "hash": "a0949dda8f553a97",
+  "text": "Comment on dit ça ?",
+  "voice": "ff_siwis"
+ },
+ "fr/ill_have_this.mp3": {
+  "hash": "8b14a4399673d67c",
+  "text": "Je vais prendre ça",
+  "voice": "ff_siwis"
+ },
+ "fr/ill_take_it.mp3": {
+  "hash": "d66c28b7af6c7ed6",
+  "text": "Je le prends",
+  "voice": "ff_siwis"
+ },
+ "fr/im_fine.mp3": {
+  "hash": "89d06fcd705d6262",
+  "text": "Je vais bien, merci",
+  "voice": "ff_siwis"
+ },
+ "fr/im_lost.mp3": {
+  "hash": "82cf118537ec9dbe",
+  "text": "Je suis perdu",
+  "voice": "ff_siwis"
+ },
+ "fr/im_lost_f.mp3": {
+  "hash": "12d83977fea4d974",
+  "text": "Je suis perdue",
+  "voice": "ff_siwis"
+ },
+ "fr/is_it_far.mp3": {
+  "hash": "2eb5ec2a46dd0bc9",
+  "text": "C'est loin ?",
+  "voice": "ff_siwis"
+ },
+ "fr/just_looking.mp3": {
+  "hash": "fd3aed856894ea3a",
+  "text": "Je regarde seulement",
+  "voice": "ff_siwis"
+ },
+ "fr/key.mp3": {
+  "hash": "235f661d9ee43107",
+  "text": "La clé, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/leave_alone.mp3": {
+  "hash": "e172a271992af257",
+  "text": "Laissez-moi tranquille !",
+  "voice": "ff_siwis"
+ },
+ "fr/leave_bag.mp3": {
+  "hash": "c99333acbecee0e1",
+  "text": "Je peux laisser mon sac ici ?",
+  "voice": "ff_siwis"
+ },
+ "fr/left.mp3": {
+  "hash": "d018284e89a2620c",
+  "text": "À gauche",
+  "voice": "ff_siwis"
+ },
+ "fr/lost_passport.mp3": {
+  "hash": "1b00800a5217c9cd",
+  "text": "J'ai perdu mon passeport",
+  "voice": "ff_siwis"
+ },
+ "fr/menu.mp3": {
+  "hash": "53ee3aec10e7c7eb",
+  "text": "La carte, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/need_doctor.mp3": {
+  "hash": "07fc8e119376825c",
+  "text": "J'ai besoin d'un médecin",
+  "voice": "ff_siwis"
+ },
+ "fr/nice_day.mp3": {
+  "hash": "aaec7f4b871d168d",
+  "text": "Bonne journée",
+  "voice": "ff_siwis"
+ },
+ "fr/nice_meet.mp3": {
+  "hash": "fda8024e6fe5826a",
+  "text": "Enchanté",
+  "voice": "ff_siwis"
+ },
+ "fr/nice_meet_f.mp3": {
+  "hash": "95a3aeee7cdf057d",
+  "text": "Enchantée",
+  "voice": "ff_siwis"
+ },
+ "fr/no.mp3": {
+  "hash": "76c2d53d525f5c0c",
+  "text": "Non",
+  "voice": "ff_siwis"
+ },
+ "fr/no_ice.mp3": {
+  "hash": "8384311b4af9aa64",
+  "text": "Sans glaçons, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/not_spicy.mp3": {
+  "hash": "b013098332fd270d",
+  "text": "Pas épicé, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/one_moment.mp3": {
+  "hash": "fa5fae880272fb97",
+  "text": "Un instant, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/one_ticket.mp3": {
+  "hash": "ed4ed6cfb8f55235",
+  "text": "Un billet, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/open_now.mp3": {
+  "hash": "ccdbdc87268a5b23",
+  "text": "C'est ouvert ?",
+  "voice": "ff_siwis"
+ },
+ "fr/pay_card.mp3": {
+  "hash": "90c3cc33f4c25db0",
+  "text": "Je peux payer par carte ?",
+  "voice": "ff_siwis"
+ },
+ "fr/please.mp3": {
+  "hash": "62590fe854dc9334",
+  "text": "S'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/receipt.mp3": {
+  "hash": "5fae4ba0b7d76ead",
+  "text": "Je peux avoir un reçu ?",
+  "voice": "ff_siwis"
+ },
+ "fr/recommend.mp3": {
+  "hash": "f0d1c72dd02ab65a",
+  "text": "Qu'est-ce que vous me conseillez ?",
+  "voice": "ff_siwis"
+ },
+ "fr/repeat.mp3": {
+  "hash": "a181ca1ea141e462",
+  "text": "Vous pouvez répéter ?",
+  "voice": "ff_siwis"
+ },
+ "fr/right.mp3": {
+  "hash": "9a80b5363c696b35",
+  "text": "À droite",
+  "voice": "ff_siwis"
+ },
+ "fr/right_train.mp3": {
+  "hash": "fdb4ecaac0db87a7",
+  "text": "C'est bien le bon train ?",
+  "voice": "ff_siwis"
+ },
+ "fr/see_you.mp3": {
+  "hash": "b607699d4f6ba639",
+  "text": "À plus tard",
+  "voice": "ff_siwis"
+ },
+ "fr/show_me.mp3": {
+  "hash": "9c6ade12d1e1bf01",
+  "text": "Vous pouvez me montrer ?",
+  "voice": "ff_siwis"
+ },
+ "fr/slower.mp3": {
+  "hash": "46f43c4000f11ffc",
+  "text": "Plus lentement, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/sorry.mp3": {
+  "hash": "72694f4625cc6760",
+  "text": "Pardon",
+  "voice": "ff_siwis"
+ },
+ "fr/speak_english.mp3": {
+  "hash": "4083249a1f27b15f",
+  "text": "Vous parlez anglais ?",
+  "voice": "ff_siwis"
+ },
+ "fr/speak_little.mp3": {
+  "hash": "a9c43d8702f3bbac",
+  "text": "Je parle seulement un peu français",
+  "voice": "ff_siwis"
+ },
+ "fr/stolen_wallet.mp3": {
+  "hash": "ae60dc91912dbb7f",
+  "text": "On m'a volé mon portefeuille",
+  "voice": "ff_siwis"
+ },
+ "fr/stop_here.mp3": {
+  "hash": "ea15947ab1e16266",
+  "text": "Arrêtez-vous ici, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/straight.mp3": {
+  "hash": "7040ca22673d87aa",
+  "text": "Tout droit",
+  "voice": "ff_siwis"
+ },
+ "fr/table_two.mp3": {
+  "hash": "221d86b65fcac7eb",
+  "text": "Une table pour deux, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/take_me_here.mp3": {
+  "hash": "bdf0bb6574756167",
+  "text": "Emmenez-moi à cette adresse, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/thank_you.mp3": {
+  "hash": "6d5dc9cfd946138e",
+  "text": "Merci",
+  "voice": "ff_siwis"
+ },
+ "fr/thank_you_very_much.mp3": {
+  "hash": "e4912206306dd71c",
+  "text": "Merci beaucoup",
+  "voice": "ff_siwis"
+ },
+ "fr/to_go.mp3": {
+  "hash": "a9c8e06350e591ec",
+  "text": "À emporter, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/too_expensive.mp3": {
+  "hash": "a336cc94673e7d5c",
+  "text": "C'est trop cher",
+  "voice": "ff_siwis"
+ },
+ "fr/two_nights.mp3": {
+  "hash": "1a8d55503a07eb81",
+  "text": "Pour deux nuits",
+  "voice": "ff_siwis"
+ },
+ "fr/understand.mp3": {
+  "hash": "f207e4af8db0f733",
+  "text": "Je comprends",
+  "voice": "ff_siwis"
+ },
+ "fr/vegetarian.mp3": {
+  "hash": "517e44a12016f94c",
+  "text": "Je suis végétarien",
+  "voice": "ff_siwis"
+ },
+ "fr/vegetarian_f.mp3": {
+  "hash": "8d09e6d714cb8995",
+  "text": "Je suis végétarienne",
+  "voice": "ff_siwis"
+ },
+ "fr/water.mp3": {
+  "hash": "f84579a86e9f90cb",
+  "text": "De l'eau, s'il vous plaît",
+  "voice": "ff_siwis"
+ },
+ "fr/what_mean.mp3": {
+  "hash": "c38dc23a26372c31",
+  "text": "Qu'est-ce que ça veut dire ?",
+  "voice": "ff_siwis"
+ },
+ "fr/what_time_leave.mp3": {
+  "hash": "b8fadacd67b4103c",
+  "text": "Il part à quelle heure ?",
+  "voice": "ff_siwis"
+ },
+ "fr/whats_your_name.mp3": {
+  "hash": "e652c454bcfd7489",
+  "text": "Comment vous appelez-vous ?",
+  "voice": "ff_siwis"
+ },
+ "fr/where_atm.mp3": {
+  "hash": "a66f0e5490bffdfd",
+  "text": "Où est un distributeur ?",
+  "voice": "ff_siwis"
+ },
+ "fr/where_bathroom.mp3": {
+  "hash": "ac2521a9cf277a81",
+  "text": "Où sont les toilettes ?",
+  "voice": "ff_siwis"
+ },
+ "fr/where_bus.mp3": {
+  "hash": "ad406c71afbdb627",
+  "text": "Où est l'arrêt de bus ?",
+  "voice": "ff_siwis"
+ },
+ "fr/where_embassy.mp3": {
+  "hash": "5fb9d71fa13b2cc1",
+  "text": "Où est l'ambassade ?",
+  "voice": "ff_siwis"
+ },
+ "fr/where_from.mp3": {
+  "hash": "8d247977161a56ae",
+  "text": "Vous venez d'où ?",
+  "voice": "ff_siwis"
+ },
+ "fr/where_hospital.mp3": {
+  "hash": "40fe82974f4f30af",
+  "text": "Où est l'hôpital ?",
+  "voice": "ff_siwis"
+ },
+ "fr/where_pharmacy.mp3": {
+  "hash": "2e5e9d4aa9fdcd61",
+  "text": "Où est la pharmacie la plus proche ?",
+  "voice": "ff_siwis"
+ },
+ "fr/where_station.mp3": {
+  "hash": "734c65c94f7767c3",
+  "text": "Où est la gare ?",
+  "voice": "ff_siwis"
+ },
+ "fr/wifi_password.mp3": {
+  "hash": "3290b525b31ad017",
+  "text": "Quel est le mot de passe du wifi ?",
+  "voice": "ff_siwis"
+ },
+ "fr/write_down.mp3": {
+  "hash": "9deb143d8c3d34f2",
+  "text": "Vous pouvez l'écrire ?",
+  "voice": "ff_siwis"
+ },
+ "fr/yes.mp3": {
+  "hash": "8d746e8551a1f8b8",
+  "text": "Oui",
+  "voice": "ff_siwis"
+ },
+ "fr/youre_welcome.mp3": {
+  "hash": "0d2869f78251624c",
+  "text": "De rien",
+  "voice": "ff_siwis"
+ },
+ "hi/ac_broken.mp3": {
+  "hash": "0e745e8ac4879a22",
+  "text": "एसी काम नहीं कर रहा",
+  "voice": "hf_alpha"
+ },
+ "hi/allergic_nuts.mp3": {
+  "hash": "0ccc275b97bfacdc",
+  "text": "मुझे मूंगफली और मेवों से एलर्जी है",
+  "voice": "hf_alpha"
+ },
+ "hi/bag.mp3": {
+  "hash": "702194092a1e7d5b",
+  "text": "एक थैली दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/beautiful.mp3": {
+  "hash": "6fa28ce8ca903934",
+  "text": "यहाँ बहुत सुंदर है",
+  "voice": "hf_alpha"
+ },
+ "hi/beer.mp3": {
+  "hash": "214ed7a70e910699",
+  "text": "एक बीयर दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/breakfast_included.mp3": {
+  "hash": "5309ab327749dc6a",
+  "text": "क्या नाश्ता शामिल है?",
+  "voice": "hf_alpha"
+ },
+ "hi/call_ambulance.mp3": {
+  "hash": "0cf7864e35a28852",
+  "text": "एम्बुलेंस बुलाइए!",
+  "voice": "hf_alpha"
+ },
+ "hi/call_police.mp3": {
+  "hash": "e8e16302f74ae1a6",
+  "text": "पुलिस को बुलाइए!",
+  "voice": "hf_alpha"
+ },
+ "hi/call_taxi.mp3": {
+  "hash": "ea56e4dcf4979ad4",
+  "text": "क्या आप मेरे लिए टैक्सी बुला सकते हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/can_photo.mp3": {
+  "hash": "ad82609379457bc6",
+  "text": "क्या मैं फ़ोटो ले सकता हूँ?",
+  "voice": "hf_alpha"
+ },
+ "hi/can_photo_f.mp3": {
+  "hash": "7e9687e666d04733",
+  "text": "क्या मैं फ़ोटो ले सकती हूँ?",
+  "voice": "hf_alpha"
+ },
+ "hi/can_you_help.mp3": {
+  "hash": "76c25e0dbabaf150",
+  "text": "क्या आप मेरी मदद कर सकते हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/cash_only.mp3": {
+  "hash": "3e1a6296044e64f9",
+  "text": "सिर्फ़ कैश?",
+  "voice": "hf_alpha"
+ },
+ "hi/check.mp3": {
+  "hash": "2b60fbfca970d675",
+  "text": "बिल दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/checkout_time.mp3": {
+  "hash": "8b12d8d12cd5c30f",
+  "text": "चेकआउट कितने बजे है?",
+  "voice": "hf_alpha"
+ },
+ "hi/cheers.mp3": {
+  "hash": "648d8c6801afa234",
+  "text": "चीयर्स!",
+  "voice": "hf_alpha"
+ },
+ "hi/coffee.mp3": {
+  "hash": "387ec877c22ba335",
+  "text": "एक कॉफ़ी दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/delicious.mp3": {
+  "hash": "631024a0399b87cc",
+  "text": "बहुत स्वादिष्ट है",
+  "voice": "hf_alpha"
+ },
+ "hi/discount.mp3": {
+  "hash": "8844b45e56fb9a4d",
+  "text": "थोड़ा कम कर दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/dont_know.mp3": {
+  "hash": "6fd4e410ed7f5819",
+  "text": "मुझे नहीं पता",
+  "voice": "hf_alpha"
+ },
+ "hi/dont_understand.mp3": {
+  "hash": "4380a35cbf12794a",
+  "text": "मुझे समझ नहीं आया",
+  "voice": "hf_alpha"
+ },
+ "hi/emergency.mp3": {
+  "hash": "04c30908130b1eb9",
+  "text": "यह इमरजेंसी है",
+  "voice": "hf_alpha"
+ },
+ "hi/excuse_me.mp3": {
+  "hash": "41fb980f162ea50f",
+  "text": "सुनिए",
+  "voice": "hf_alpha"
+ },
+ "hi/feel_sick.mp3": {
+  "hash": "0ad66d938927d9f8",
+  "text": "मेरी तबीयत ठीक नहीं है",
+  "voice": "hf_alpha"
+ },
+ "hi/fire.mp3": {
+  "hash": "631eecdf5a9b2e48",
+  "text": "आग!",
+  "voice": "hf_alpha"
+ },
+ "hi/first_time.mp3": {
+  "hash": "5e3bd876ccc1719b",
+  "text": "मैं यहाँ पहली बार आया हूँ",
+  "voice": "hf_alpha"
+ },
+ "hi/first_time_f.mp3": {
+  "hash": "ec9e835e928d0ef2",
+  "text": "मैं यहाँ पहली बार आई हूँ",
+  "voice": "hf_alpha"
+ },
+ "hi/from_us.mp3": {
+  "hash": "5923c57b65acf006",
+  "text": "मैं अमेरिका से हूँ",
+  "voice": "hf_alpha"
+ },
+ "hi/good_evening.mp3": {
+  "hash": "90ea3e20de39ef61",
+  "text": "शुभ संध्या",
+  "voice": "hf_alpha"
+ },
+ "hi/good_morning.mp3": {
+  "hash": "648baf1c71b1ae91",
+  "text": "सुप्रभात",
+  "voice": "hf_alpha"
+ },
+ "hi/goodbye.mp3": {
+  "hash": "bf493090cb4f5e77",
+  "text": "नमस्ते, फिर मिलेंगे",
+  "voice": "hf_alpha"
+ },
+ "hi/have_change.mp3": {
+  "hash": "dce0ee39c1a510f1",
+  "text": "क्या आपके पास छुट्टे हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/have_reservation.mp3": {
+  "hash": "71a67fc0febf1051",
+  "text": "मेरी बुकिंग है",
+  "voice": "hf_alpha"
+ },
+ "hi/have_room.mp3": {
+  "hash": "8d2ddff26a31fda7",
+  "text": "क्या कोई कमरा खाली है?",
+  "voice": "hf_alpha"
+ },
+ "hi/hello.mp3": {
+  "hash": "565a05e1b310306a",
+  "text": "नमस्ते",
+  "voice": "hf_alpha"
+ },
+ "hi/help.mp3": {
+  "hash": "42c2718844300a38",
+  "text": "बचाओ!",
+  "voice": "hf_alpha"
+ },
+ "hi/how_are_you.mp3": {
+  "hash": "ac1275c31b9fda4b",
+  "text": "आप कैसे हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/how_get_here.mp3": {
+  "hash": "60e1085755bd1561",
+  "text": "यहाँ कैसे पहुँचूँ?",
+  "voice": "hf_alpha"
+ },
+ "hi/how_much.mp3": {
+  "hash": "c4a9c2487077d311",
+  "text": "यह कितने का है?",
+  "voice": "hf_alpha"
+ },
+ "hi/how_say.mp3": {
+  "hash": "da5f6f13a0d4da23",
+  "text": "इसे क्या कहते हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/ill_have_this.mp3": {
+  "hash": "c8d28c8c313e3278",
+  "text": "मुझे यह चाहिए",
+  "voice": "hf_alpha"
+ },
+ "hi/ill_take_it.mp3": {
+  "hash": "2bc3f71826788239",
+  "text": "मैं यह ले लूँगा",
+  "voice": "hf_alpha"
+ },
+ "hi/ill_take_it_f.mp3": {
+  "hash": "cda6a64066407e1a",
+  "text": "मैं यह ले लूँगी",
+  "voice": "hf_alpha"
+ },
+ "hi/im_fine.mp3": {
+  "hash": "8457c656d279b34d",
+  "text": "मैं ठीक हूँ, धन्यवाद",
+  "voice": "hf_alpha"
+ },
+ "hi/im_lost.mp3": {
+  "hash": "66c5cece326321cf",
+  "text": "मैं रास्ता भूल गया हूँ",
+  "voice": "hf_alpha"
+ },
+ "hi/im_lost_f.mp3": {
+  "hash": "2254a71c8348990c",
+  "text": "मैं रास्ता भूल गई हूँ",
+  "voice": "hf_alpha"
+ },
+ "hi/is_it_far.mp3": {
+  "hash": "d1297988821dabdb",
+  "text": "क्या यह दूर है?",
+  "voice": "hf_alpha"
+ },
+ "hi/just_looking.mp3": {
+  "hash": "a95a27cc9953a08d",
+  "text": "मैं बस देख रहा हूँ",
+  "voice": "hf_alpha"
+ },
+ "hi/just_looking_f.mp3": {
+  "hash": "bdbd5481abe4cbb6",
+  "text": "मैं बस देख रही हूँ",
+  "voice": "hf_alpha"
+ },
+ "hi/key.mp3": {
+  "hash": "25b1e0d1e0bbc67f",
+  "text": "चाबी दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/leave_alone.mp3": {
+  "hash": "088654314191d069",
+  "text": "मुझे अकेला छोड़ दो!",
+  "voice": "hf_alpha"
+ },
+ "hi/leave_alone_f.mp3": {
+  "hash": "d9c544420147a0f0",
+  "text": "मुझे अकेली छोड़ दो!",
+  "voice": "hf_alpha"
+ },
+ "hi/leave_bag.mp3": {
+  "hash": "2ac7cef746df501b",
+  "text": "क्या मैं अपना बैग यहाँ छोड़ सकता हूँ?",
+  "voice": "hf_alpha"
+ },
+ "hi/leave_bag_f.mp3": {
+  "hash": "26bd39c06e0ea182",
+  "text": "क्या मैं अपना बैग यहाँ छोड़ सकती हूँ?",
+  "voice": "hf_alpha"
+ },
+ "hi/left.mp3": {
+  "hash": "6b5ec0262785defe",
+  "text": "बाएँ",
+  "voice": "hf_alpha"
+ },
+ "hi/lost_passport.mp3": {
+  "hash": "dc18e659350a8767",
+  "text": "मेरा पासपोर्ट खो गया है",
+  "voice": "hf_alpha"
+ },
+ "hi/menu.mp3": {
+  "hash": "bace72ed03df4401",
+  "text": "मेन्यू दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/need_doctor.mp3": {
+  "hash": "4c368256f9736b7c",
+  "text": "मुझे डॉक्टर चाहिए",
+  "voice": "hf_alpha"
+ },
+ "hi/nice_day.mp3": {
+  "hash": "efc3d6b7349aecb3",
+  "text": "आपका दिन शुभ हो",
+  "voice": "hf_alpha"
+ },
+ "hi/nice_meet.mp3": {
+  "hash": "810d1d9431c3fdcb",
+  "text": "आपसे मिलकर ख़ुशी हुई",
+  "voice": "hf_alpha"
+ },
+ "hi/no.mp3": {
+  "hash": "010cecb905c018f1",
+  "text": "नहीं",
+  "voice": "hf_alpha"
+ },
+ "hi/no_ice.mp3": {
+  "hash": "a8307b3718473cec",
+  "text": "बर्फ़ नहीं, कृपया",
+  "voice": "hf_alpha"
+ },
+ "hi/not_spicy.mp3": {
+  "hash": "6be2e891701f3a9f",
+  "text": "कम मिर्च, कृपया",
+  "voice": "hf_alpha"
+ },
+ "hi/one_moment.mp3": {
+  "hash": "de513545f44ac495",
+  "text": "एक मिनट, कृपया",
+  "voice": "hf_alpha"
+ },
+ "hi/one_ticket.mp3": {
+  "hash": "2afb6e1bf6e381e4",
+  "text": "एक टिकट, कृपया",
+  "voice": "hf_alpha"
+ },
+ "hi/open_now.mp3": {
+  "hash": "dca1ca7265692d9b",
+  "text": "क्या दुकान खुली है?",
+  "voice": "hf_alpha"
+ },
+ "hi/pay_card.mp3": {
+  "hash": "460ff2548205a9a6",
+  "text": "क्या मैं कार्ड से पे कर सकता हूँ?",
+  "voice": "hf_alpha"
+ },
+ "hi/pay_card_f.mp3": {
+  "hash": "93d88fd7292ff4cd",
+  "text": "क्या मैं कार्ड से पे कर सकती हूँ?",
+  "voice": "hf_alpha"
+ },
+ "hi/please.mp3": {
+  "hash": "7350f976cff25a23",
+  "text": "कृपया",
+  "voice": "hf_alpha"
+ },
+ "hi/receipt.mp3": {
+  "hash": "e0e1d4d70b1961b5",
+  "text": "रसीद दे दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/recommend.mp3": {
+  "hash": "344e590d2592a406",
+  "text": "आप क्या सुझाएँगे?",
+  "voice": "hf_alpha"
+ },
+ "hi/repeat.mp3": {
+  "hash": "deb2a198e9bfe926",
+  "text": "क्या आप फिर से बोल सकते हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/right.mp3": {
+  "hash": "2d9cce870eaefcd5",
+  "text": "दाएँ",
+  "voice": "hf_alpha"
+ },
+ "hi/right_train.mp3": {
+  "hash": "84b53da531df81f8",
+  "text": "क्या यह सही ट्रेन है?",
+  "voice": "hf_alpha"
+ },
+ "hi/see_you.mp3": {
+  "hash": "11ae9baee75a7cab",
+  "text": "फिर मिलेंगे",
+  "voice": "hf_alpha"
+ },
+ "hi/show_me.mp3": {
+  "hash": "33ed781004a7414d",
+  "text": "क्या आप मुझे दिखा सकते हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/slower.mp3": {
+  "hash": "f344dc69a67f3f98",
+  "text": "कृपया धीरे बोलिए",
+  "voice": "hf_alpha"
+ },
+ "hi/sorry.mp3": {
+  "hash": "6c01f3fc1e607876",
+  "text": "माफ़ कीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/speak_english.mp3": {
+  "hash": "4592630a00394a10",
+  "text": "क्या आप अंग्रेज़ी बोलते हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/speak_little.mp3": {
+  "hash": "fe8a85cebf284642",
+  "text": "मुझे बस थोड़ी हिंदी आती है",
+  "voice": "hf_alpha"
+ },
+ "hi/stolen_wallet.mp3": {
+  "hash": "187c970e84baf6ef",
+  "text": "मेरा बटुआ चोरी हो गया है",
+  "voice": "hf_alpha"
+ },
+ "hi/stop_here.mp3": {
+  "hash": "6025b6a2d6673f6a",
+  "text": "यहीं रोकिए",
+  "voice": "hf_alpha"
+ },
+ "hi/straight.mp3": {
+  "hash": "15e298b87b28646f",
+  "text": "सीधे",
+  "voice": "hf_alpha"
+ },
+ "hi/table_two.mp3": {
+  "hash": "b916f6dc21d2491d",
+  "text": "दो लोगों के लिए टेबल, कृपया",
+  "voice": "hf_alpha"
+ },
+ "hi/take_me_here.mp3": {
+  "hash": "4430f30eb9533b77",
+  "text": "मुझे इस पते पर ले चलिए",
+  "voice": "hf_alpha"
+ },
+ "hi/thank_you.mp3": {
+  "hash": "c1312717d4cc5a69",
+  "text": "धन्यवाद",
+  "voice": "hf_alpha"
+ },
+ "hi/thank_you_very_much.mp3": {
+  "hash": "7d509a2f2058c6c6",
+  "text": "बहुत-बहुत धन्यवाद",
+  "voice": "hf_alpha"
+ },
+ "hi/to_go.mp3": {
+  "hash": "cfb777a9e309d3eb",
+  "text": "पैक कर दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/too_expensive.mp3": {
+  "hash": "c941ab45ab844b2f",
+  "text": "यह बहुत महँगा है",
+  "voice": "hf_alpha"
+ },
+ "hi/two_nights.mp3": {
+  "hash": "22cd07fa6f9da735",
+  "text": "दो रातों के लिए",
+  "voice": "hf_alpha"
+ },
+ "hi/understand.mp3": {
+  "hash": "0fd5b5ff95d6a3de",
+  "text": "मैं समझ गया",
+  "voice": "hf_alpha"
+ },
+ "hi/understand_f.mp3": {
+  "hash": "d86386793efda612",
+  "text": "मैं समझ गई",
+  "voice": "hf_alpha"
+ },
+ "hi/vegetarian.mp3": {
+  "hash": "ecfe4ff7ea05496b",
+  "text": "मैं शाकाहारी हूँ",
+  "voice": "hf_alpha"
+ },
+ "hi/water.mp3": {
+  "hash": "98a0f5462587c522",
+  "text": "पानी दीजिए",
+  "voice": "hf_alpha"
+ },
+ "hi/what_mean.mp3": {
+  "hash": "64eeb760b245eea0",
+  "text": "इसका मतलब क्या है?",
+  "voice": "hf_alpha"
+ },
+ "hi/what_time_leave.mp3": {
+  "hash": "bef208b5dbe88121",
+  "text": "यह कितने बजे निकलेगी?",
+  "voice": "hf_alpha"
+ },
+ "hi/whats_your_name.mp3": {
+  "hash": "3f4e5297201b20ca",
+  "text": "आपका नाम क्या है?",
+  "voice": "hf_alpha"
+ },
+ "hi/where_atm.mp3": {
+  "hash": "854db97ead6194a3",
+  "text": "एटीएम कहाँ है?",
+  "voice": "hf_alpha"
+ },
+ "hi/where_bathroom.mp3": {
+  "hash": "b877e40bae6ac39a",
+  "text": "बाथरूम कहाँ है?",
+  "voice": "hf_alpha"
+ },
+ "hi/where_bus.mp3": {
+  "hash": "b302c4113bb5ae4e",
+  "text": "बस स्टॉप कहाँ है?",
+  "voice": "hf_alpha"
+ },
+ "hi/where_embassy.mp3": {
+  "hash": "a24b9c61b2df6c9f",
+  "text": "दूतावास कहाँ है?",
+  "voice": "hf_alpha"
+ },
+ "hi/where_from.mp3": {
+  "hash": "58641dd9fd8defcc",
+  "text": "आप कहाँ से हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/where_hospital.mp3": {
+  "hash": "d96d9119ea3f8b6b",
+  "text": "अस्पताल कहाँ है?",
+  "voice": "hf_alpha"
+ },
+ "hi/where_pharmacy.mp3": {
+  "hash": "9ba51f2db6b63d44",
+  "text": "दवाई की दुकान कहाँ है?",
+  "voice": "hf_alpha"
+ },
+ "hi/where_station.mp3": {
+  "hash": "1e943573c86b0375",
+  "text": "रेलवे स्टेशन कहाँ है?",
+  "voice": "hf_alpha"
+ },
+ "hi/wifi_password.mp3": {
+  "hash": "60a1a2f96cd74461",
+  "text": "वाई-फ़ाई का पासवर्ड क्या है?",
+  "voice": "hf_alpha"
+ },
+ "hi/write_down.mp3": {
+  "hash": "de69927788545c61",
+  "text": "क्या आप इसे लिख सकते हैं?",
+  "voice": "hf_alpha"
+ },
+ "hi/yes.mp3": {
+  "hash": "910adb0afa100878",
+  "text": "हाँ जी",
+  "voice": "hf_alpha"
+ },
+ "hi/youre_welcome.mp3": {
+  "hash": "71087bc627ef7f06",
+  "text": "कोई बात नहीं",
+  "voice": "hf_alpha"
+ },
+ "it/ac_broken.mp3": {
+  "hash": "2e336741217265e9",
+  "text": "L'aria condizionata non funziona",
+  "voice": "if_sara"
+ },
+ "it/allergic_nuts.mp3": {
+  "hash": "feddae30069d9d28",
+  "text": "Sono allergico alla frutta a guscio e alle arachidi",
+  "voice": "if_sara"
+ },
+ "it/allergic_nuts_f.mp3": {
+  "hash": "800a3b089f0146e8",
+  "text": "Sono allergica alla frutta a guscio e alle arachidi",
+  "voice": "if_sara"
+ },
+ "it/bag.mp3": {
+  "hash": "0067c6a13bcf482f",
+  "text": "Una busta, per favore",
+  "voice": "if_sara"
+ },
+ "it/beautiful.mp3": {
+  "hash": "e91edb9781b0a472",
+  "text": "È bellissimo qui",
+  "voice": "if_sara"
+ },
+ "it/beer.mp3": {
+  "hash": "ff87936f5bde3f22",
+  "text": "Una birra, per favore",
+  "voice": "if_sara"
+ },
+ "it/breakfast_included.mp3": {
+  "hash": "bf8ca27882bf84c4",
+  "text": "La colazione è inclusa?",
+  "voice": "if_sara"
+ },
+ "it/call_ambulance.mp3": {
+  "hash": "e083bc2a7e37628b",
+  "text": "Chiami un'ambulanza!",
+  "voice": "if_sara"
+ },
+ "it/call_police.mp3": {
+  "hash": "28417368fec6ccdc",
+  "text": "Chiami la polizia!",
+  "voice": "if_sara"
+ },
+ "it/call_taxi.mp3": {
+  "hash": "db05fb56cad3b762",
+  "text": "Mi può chiamare un taxi?",
+  "voice": "if_sara"
+ },
+ "it/can_photo.mp3": {
+  "hash": "6a14133086ac2959",
+  "text": "Posso fare una foto?",
+  "voice": "if_sara"
+ },
+ "it/can_you_help.mp3": {
+  "hash": "1dac6b3406a9f393",
+  "text": "Mi può aiutare?",
+  "voice": "if_sara"
+ },
+ "it/cash_only.mp3": {
+  "hash": "32b42c525c9e99cf",
+  "text": "Solo contanti?",
+  "voice": "if_sara"
+ },
+ "it/check.mp3": {
+  "hash": "4f4dab34a292f353",
+  "text": "Il conto, per favore",
+  "voice": "if_sara"
+ },
+ "it/checkout_time.mp3": {
+  "hash": "82fbca9ff7a2b45b",
+  "text": "A che ora è il check-out?",
+  "voice": "if_sara"
+ },
+ "it/cheers.mp3": {
+  "hash": "70c9b3c4be9faef0",
+  "text": "Salute!",
+  "voice": "if_sara"
+ },
+ "it/coffee.mp3": {
+  "hash": "d1d23fa70a937776",
+  "text": "Un caffè, per favore",
+  "voice": "if_sara"
+ },
+ "it/delicious.mp3": {
+  "hash": "15dd44ee2be85427",
+  "text": "È buonissimo",
+  "voice": "if_sara"
+ },
+ "it/discount.mp3": {
+  "hash": "eb96cc37b28d48d0",
+  "text": "Mi può fare uno sconto?",
+  "voice": "if_sara"
+ },
+ "it/dont_know.mp3": {
+  "hash": "f6391de6a82d3f7c",
+  "text": "Non lo so",
+  "voice": "if_sara"
+ },
+ "it/dont_understand.mp3": {
+  "hash": "90889d1ee50f4d90",
+  "text": "Non capisco",
+  "voice": "if_sara"
+ },
+ "it/emergency.mp3": {
+  "hash": "3e1db119211708b8",
+  "text": "È un'emergenza",
+  "voice": "if_sara"
+ },
+ "it/excuse_me.mp3": {
+  "hash": "a9faaac4cd1453ea",
+  "text": "Mi scusi",
+  "voice": "if_sara"
+ },
+ "it/feel_sick.mp3": {
+  "hash": "d0d0063bf4251231",
+  "text": "Non mi sento bene",
+  "voice": "if_sara"
+ },
+ "it/fire.mp3": {
+  "hash": "a930418d0232ee9a",
+  "text": "Al fuoco!",
+  "voice": "if_sara"
+ },
+ "it/first_time.mp3": {
+  "hash": "870572688e7f721a",
+  "text": "È la mia prima volta qui",
+  "voice": "if_sara"
+ },
+ "it/from_us.mp3": {
+  "hash": "796e90d5ba48da47",
+  "text": "Vengo dagli Stati Uniti",
+  "voice": "if_sara"
+ },
+ "it/good_evening.mp3": {
+  "hash": "c6004d6a64dd2f82",
+  "text": "Buonasera",
+  "voice": "if_sara"
+ },
+ "it/good_morning.mp3": {
+  "hash": "116987f35d09cf0d",
+  "text": "Buongiorno",
+  "voice": "if_sara"
+ },
+ "it/goodbye.mp3": {
+  "hash": "2dbaf515e1294fb4",
+  "text": "Arrivederci",
+  "voice": "if_sara"
+ },
+ "it/have_change.mp3": {
+  "hash": "960dcc28056c4d0d",
+  "text": "Ha da cambiare?",
+  "voice": "if_sara"
+ },
+ "it/have_reservation.mp3": {
+  "hash": "026c452748ab834e",
+  "text": "Ho una prenotazione",
+  "voice": "if_sara"
+ },
+ "it/have_room.mp3": {
+  "hash": "c603517c774b240a",
+  "text": "Avete una camera?",
+  "voice": "if_sara"
+ },
+ "it/hello.mp3": {
+  "hash": "116987f35d09cf0d",
+  "text": "Buongiorno",
+  "voice": "if_sara"
+ },
+ "it/help.mp3": {
+  "hash": "a583bf8d737cfa40",
+  "text": "Aiuto!",
+  "voice": "if_sara"
+ },
+ "it/how_are_you.mp3": {
+  "hash": "790c14242b721bc8",
+  "text": "Come sta?",
+  "voice": "if_sara"
+ },
+ "it/how_get_here.mp3": {
+  "hash": "b6cf71a5d1ad59f1",
+  "text": "Come arrivo qui?",
+  "voice": "if_sara"
+ },
+ "it/how_much.mp3": {
+  "hash": "0a9077e96f4c92e1",
+  "text": "Quanto costa?",
+  "voice": "if_sara"
+ },
+ "it/how_say.mp3": {
+  "hash": "bee1b06dec4f8902",
+  "text": "Come si dice questo?",
+  "voice": "if_sara"
+ },
+ "it/ill_have_this.mp3": {
+  "hash": "418430f72470bd66",
+  "text": "Prendo questo",
+  "voice": "if_sara"
+ },
+ "it/ill_take_it.mp3": {
+  "hash": "837aae2daeb6cfbc",
+  "text": "Lo prendo",
+  "voice": "if_sara"
+ },
+ "it/im_fine.mp3": {
+  "hash": "adbffdcb27f45c60",
+  "text": "Sto bene, grazie",
+  "voice": "if_sara"
+ },
+ "it/im_lost.mp3": {
+  "hash": "abb3ca5fb68caa46",
+  "text": "Mi sono perso",
+  "voice": "if_sara"
+ },
+ "it/im_lost_f.mp3": {
+  "hash": "a29c4ce9013c1cb7",
+  "text": "Mi sono persa",
+  "voice": "if_sara"
+ },
+ "it/is_it_far.mp3": {
+  "hash": "02627117f4628978",
+  "text": "È lontano?",
+  "voice": "if_sara"
+ },
+ "it/just_looking.mp3": {
+  "hash": "62da78c9b40c9c95",
+  "text": "Sto solo guardando",
+  "voice": "if_sara"
+ },
+ "it/key.mp3": {
+  "hash": "a73ccfd204e1279a",
+  "text": "La chiave, per favore",
+  "voice": "if_sara"
+ },
+ "it/leave_alone.mp3": {
+  "hash": "7c591259c6be2852",
+  "text": "Mi lasci in pace!",
+  "voice": "if_sara"
+ },
+ "it/leave_bag.mp3": {
+  "hash": "eba21ccdd8876a61",
+  "text": "Posso lasciare la borsa qui?",
+  "voice": "if_sara"
+ },
+ "it/left.mp3": {
+  "hash": "4c6f5488b5c8b677",
+  "text": "A sinistra",
+  "voice": "if_sara"
+ },
+ "it/lost_passport.mp3": {
+  "hash": "5f451eab94d30f97",
+  "text": "Ho perso il passaporto",
+  "voice": "if_sara"
+ },
+ "it/menu.mp3": {
+  "hash": "bd9142a86d6f3fbb",
+  "text": "Il menù, per favore",
+  "voice": "if_sara"
+ },
+ "it/need_doctor.mp3": {
+  "hash": "f7f40518b9ea7205",
+  "text": "Ho bisogno di un medico",
+  "voice": "if_sara"
+ },
+ "it/nice_day.mp3": {
+  "hash": "f8dd71533a2dd72f",
+  "text": "Buona giornata",
+  "voice": "if_sara"
+ },
+ "it/nice_meet.mp3": {
+  "hash": "069adddb75db187a",
+  "text": "Piacere",
+  "voice": "if_sara"
+ },
+ "it/no.mp3": {
+  "hash": "04c21d7f5e704e72",
+  "text": "No",
+  "voice": "if_sara"
+ },
+ "it/no_ice.mp3": {
+  "hash": "3778757e2f8e737d",
+  "text": "Senza ghiaccio, per favore",
+  "voice": "if_sara"
+ },
+ "it/not_spicy.mp3": {
+  "hash": "bd55ec50a48e6135",
+  "text": "Non piccante, per favore",
+  "voice": "if_sara"
+ },
+ "it/one_moment.mp3": {
+  "hash": "124ad3407158d55b",
+  "text": "Un momento, per favore",
+  "voice": "if_sara"
+ },
+ "it/one_ticket.mp3": {
+  "hash": "7cef6fc8444b371a",
+  "text": "Un biglietto, per favore",
+  "voice": "if_sara"
+ },
+ "it/open_now.mp3": {
+  "hash": "9d4d17f25cfb78bd",
+  "text": "È aperto?",
+  "voice": "if_sara"
+ },
+ "it/pay_card.mp3": {
+  "hash": "30c5a1e6b5b27849",
+  "text": "Posso pagare con la carta?",
+  "voice": "if_sara"
+ },
+ "it/please.mp3": {
+  "hash": "3829bbc2b946c8f4",
+  "text": "Per favore",
+  "voice": "if_sara"
+ },
+ "it/receipt.mp3": {
+  "hash": "01f331c18541d63c",
+  "text": "Mi può dare lo scontrino?",
+  "voice": "if_sara"
+ },
+ "it/recommend.mp3": {
+  "hash": "332567eeed035765",
+  "text": "Che cosa mi consiglia?",
+  "voice": "if_sara"
+ },
+ "it/repeat.mp3": {
+  "hash": "39a3b695feba36e8",
+  "text": "Può ripetere?",
+  "voice": "if_sara"
+ },
+ "it/right.mp3": {
+  "hash": "9e594b4871c9f54b",
+  "text": "A destra",
+  "voice": "if_sara"
+ },
+ "it/right_train.mp3": {
+  "hash": "412bba423ced4389",
+  "text": "È questo il treno giusto?",
+  "voice": "if_sara"
+ },
+ "it/see_you.mp3": {
+  "hash": "5fa211fda9b8fea7",
+  "text": "A dopo",
+  "voice": "if_sara"
+ },
+ "it/show_me.mp3": {
+  "hash": "3d22a04c329d6e7f",
+  "text": "Me lo può mostrare?",
+  "voice": "if_sara"
+ },
+ "it/slower.mp3": {
+  "hash": "5ad3b36e950c8561",
+  "text": "Più lentamente, per favore",
+  "voice": "if_sara"
+ },
+ "it/sorry.mp3": {
+  "hash": "30c8629400a2c665",
+  "text": "Scusi",
+  "voice": "if_sara"
+ },
+ "it/speak_english.mp3": {
+  "hash": "bb089bc4f6c9252e",
+  "text": "Parla inglese?",
+  "voice": "if_sara"
+ },
+ "it/speak_little.mp3": {
+  "hash": "e95190527a69d13b",
+  "text": "Parlo solo un po' di italiano",
+  "voice": "if_sara"
+ },
+ "it/stolen_wallet.mp3": {
+  "hash": "eca3de21e66bbfc0",
+  "text": "Mi hanno rubato il portafoglio",
+  "voice": "if_sara"
+ },
+ "it/stop_here.mp3": {
+  "hash": "1864a160136674dc",
+  "text": "Si fermi qui, per favore",
+  "voice": "if_sara"
+ },
+ "it/straight.mp3": {
+  "hash": "ae4d13682843432f",
+  "text": "Sempre dritto",
+  "voice": "if_sara"
+ },
+ "it/table_two.mp3": {
+  "hash": "79255d96ee1d5647",
+  "text": "Un tavolo per due, per favore",
+  "voice": "if_sara"
+ },
+ "it/take_me_here.mp3": {
+  "hash": "de537a4a4cf977da",
+  "text": "Mi porti a questo indirizzo, per favore",
+  "voice": "if_sara"
+ },
+ "it/thank_you.mp3": {
+  "hash": "77b0162e69a4d2a5",
+  "text": "Grazie",
+  "voice": "if_sara"
+ },
+ "it/thank_you_very_much.mp3": {
+  "hash": "897e5963fbe921fc",
+  "text": "Grazie mille",
+  "voice": "if_sara"
+ },
+ "it/to_go.mp3": {
+  "hash": "9e9e170683915e76",
+  "text": "Da portare via, per favore",
+  "voice": "if_sara"
+ },
+ "it/too_expensive.mp3": {
+  "hash": "8e945ddc56f1162a",
+  "text": "È troppo caro",
+  "voice": "if_sara"
+ },
+ "it/two_nights.mp3": {
+  "hash": "a54dfb34982c6166",
+  "text": "Per due notti",
+  "voice": "if_sara"
+ },
+ "it/understand.mp3": {
+  "hash": "dc22cffc59061f7c",
+  "text": "Capisco",
+  "voice": "if_sara"
+ },
+ "it/vegetarian.mp3": {
+  "hash": "99c65023c6c90905",
+  "text": "Sono vegetariano",
+  "voice": "if_sara"
+ },
+ "it/vegetarian_f.mp3": {
+  "hash": "13bdb0d61bbe56b4",
+  "text": "Sono vegetariana",
+  "voice": "if_sara"
+ },
+ "it/water.mp3": {
+  "hash": "461f1a6c323085b5",
+  "text": "Dell'acqua, per favore",
+  "voice": "if_sara"
+ },
+ "it/what_mean.mp3": {
+  "hash": "c2142fc154bcd71b",
+  "text": "Che cosa significa?",
+  "voice": "if_sara"
+ },
+ "it/what_time_leave.mp3": {
+  "hash": "d45951b7e6e1a12c",
+  "text": "A che ora parte?",
+  "voice": "if_sara"
+ },
+ "it/whats_your_name.mp3": {
+  "hash": "72345c573f99c1a8",
+  "text": "Come si chiama?",
+  "voice": "if_sara"
+ },
+ "it/where_atm.mp3": {
+  "hash": "800321e186711b6a",
+  "text": "Dov'è un bancomat?",
+  "voice": "if_sara"
+ },
+ "it/where_bathroom.mp3": {
+  "hash": "b2f9934f180c3324",
+  "text": "Dov'è il bagno?",
+  "voice": "if_sara"
+ },
+ "it/where_bus.mp3": {
+  "hash": "def516f12664f055",
+  "text": "Dov'è la fermata dell'autobus?",
+  "voice": "if_sara"
+ },
+ "it/where_embassy.mp3": {
+  "hash": "ba1c56ea069b45c8",
+  "text": "Dov'è l'ambasciata?",
+  "voice": "if_sara"
+ },
+ "it/where_from.mp3": {
+  "hash": "0ce8850414f783be",
+  "text": "Di dov'è?",
+  "voice": "if_sara"
+ },
+ "it/where_hospital.mp3": {
+  "hash": "5e56c4479dd81e92",
+  "text": "Dov'è l'ospedale?",
+  "voice": "if_sara"
+ },
+ "it/where_pharmacy.mp3": {
+  "hash": "ad212a110c9ef46f",
+  "text": "Dov'è la farmacia più vicina?",
+  "voice": "if_sara"
+ },
+ "it/where_station.mp3": {
+  "hash": "f5988b73bb3f23ee",
+  "text": "Dov'è la stazione?",
+  "voice": "if_sara"
+ },
+ "it/wifi_password.mp3": {
+  "hash": "17c896b5a8aff763",
+  "text": "Qual è la password del wifi?",
+  "voice": "if_sara"
+ },
+ "it/write_down.mp3": {
+  "hash": "510a4f03b51c47c0",
+  "text": "Me lo può scrivere?",
+  "voice": "if_sara"
+ },
+ "it/yes.mp3": {
+  "hash": "9ca9bf79a748c3fd",
+  "text": "Sì",
+  "voice": "if_sara"
+ },
+ "it/youre_welcome.mp3": {
+  "hash": "6df4bc57b08803bb",
+  "text": "Prego",
+  "voice": "if_sara"
+ },
+ "ja/ac_broken.mp3": {
+  "hash": "279cdcbe7e737aa1",
+  "text": "エアコンが動きません",
+  "voice": "jf_alpha"
+ },
+ "ja/allergic_nuts.mp3": {
+  "hash": "050a485a0db63758",
+  "text": "ナッツとピーナッツのアレルギーがあります",
+  "voice": "jf_alpha"
+ },
+ "ja/bag.mp3": {
+  "hash": "08ef83142a918a8f",
+  "text": "袋をお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/beautiful.mp3": {
+  "hash": "10febd4b0b3bc0db",
+  "text": "ここはきれいですね",
+  "voice": "jf_alpha"
+ },
+ "ja/beer.mp3": {
+  "hash": "5875fe8b2ef2e185",
+  "text": "ビールを一つお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/breakfast_included.mp3": {
+  "hash": "ef407e04f686aa04",
+  "text": "朝食は付いていますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/call_ambulance.mp3": {
+  "hash": "642b21d62df2f2e3",
+  "text": "救急車を呼んでください！",
+  "voice": "jf_alpha"
+ },
+ "ja/call_police.mp3": {
+  "hash": "116344f2f2e23270",
+  "text": "警察を呼んでください！",
+  "voice": "jf_alpha"
+ },
+ "ja/call_taxi.mp3": {
+  "hash": "c2fe24042b3e1cb4",
+  "text": "タクシーを呼んでもらえますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/can_photo.mp3": {
+  "hash": "6ec4f4791cc5af4c",
+  "text": "写真を撮ってもいいですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/can_you_help.mp3": {
+  "hash": "b5efbb28e0454510",
+  "text": "助けてもらえますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/cash_only.mp3": {
+  "hash": "92bae1a0828f2788",
+  "text": "現金だけですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/check.mp3": {
+  "hash": "933032a51c80a951",
+  "text": "お会計をお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/checkout_time.mp3": {
+  "hash": "13569ea8445664b6",
+  "text": "チェックアウトは何時ですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/cheers.mp3": {
+  "hash": "b60ec00d8402c568",
+  "text": "乾杯！",
+  "voice": "jf_alpha"
+ },
+ "ja/coffee.mp3": {
+  "hash": "fba1abdd43facc87",
+  "text": "コーヒーを一つお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/delicious.mp3": {
+  "hash": "e9f467f93bed46f7",
+  "text": "おいしいです",
+  "voice": "jf_alpha"
+ },
+ "ja/discount.mp3": {
+  "hash": "673581376306bf55",
+  "text": "安くしてもらえますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/dont_know.mp3": {
+  "hash": "9753327ec56236d6",
+  "text": "わかりません",
+  "voice": "jf_alpha"
+ },
+ "ja/dont_understand.mp3": {
+  "hash": "9753327ec56236d6",
+  "text": "わかりません",
+  "voice": "jf_alpha"
+ },
+ "ja/emergency.mp3": {
+  "hash": "e0de99e95f8a1583",
+  "text": "緊急です",
+  "voice": "jf_alpha"
+ },
+ "ja/excuse_me.mp3": {
+  "hash": "727bbef211c63071",
+  "text": "すみません",
+  "voice": "jf_alpha"
+ },
+ "ja/feel_sick.mp3": {
+  "hash": "d10d920638f5edca",
+  "text": "気分が悪いです",
+  "voice": "jf_alpha"
+ },
+ "ja/fire.mp3": {
+  "hash": "8578b7828f14a11d",
+  "text": "火事だ！",
+  "voice": "jf_alpha"
+ },
+ "ja/first_time.mp3": {
+  "hash": "c416d487b5de5912",
+  "text": "ここは初めてです",
+  "voice": "jf_alpha"
+ },
+ "ja/from_us.mp3": {
+  "hash": "60f661b44a70b759",
+  "text": "アメリカから来ました",
+  "voice": "jf_alpha"
+ },
+ "ja/good_evening.mp3": {
+  "hash": "f861dede7c2d3ecd",
+  "text": "こんばんは",
+  "voice": "jf_alpha"
+ },
+ "ja/good_morning.mp3": {
+  "hash": "ca5b6586fbf54068",
+  "text": "おはようございます",
+  "voice": "jf_alpha"
+ },
+ "ja/goodbye.mp3": {
+  "hash": "90d995ab5d3fedd1",
+  "text": "さようなら",
+  "voice": "jf_alpha"
+ },
+ "ja/have_change.mp3": {
+  "hash": "9e60faf6a17afdac",
+  "text": "お釣りはありますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/have_reservation.mp3": {
+  "hash": "be1635af478bce47",
+  "text": "予約しています",
+  "voice": "jf_alpha"
+ },
+ "ja/have_room.mp3": {
+  "hash": "83ffb949da42d49d",
+  "text": "部屋は空いていますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/hello.mp3": {
+  "hash": "4003a88d43278c6e",
+  "text": "こんにちは",
+  "voice": "jf_alpha"
+ },
+ "ja/help.mp3": {
+  "hash": "d35d0cc40335e253",
+  "text": "助けて！",
+  "voice": "jf_alpha"
+ },
+ "ja/how_are_you.mp3": {
+  "hash": "7e530c35e4882961",
+  "text": "お元気ですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/how_get_here.mp3": {
+  "hash": "240b48ee2a81e089",
+  "text": "ここへはどうやって行きますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/how_much.mp3": {
+  "hash": "8c0d44a356845b7d",
+  "text": "いくらですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/how_say.mp3": {
+  "hash": "827480366df232d5",
+  "text": "これは何と言いますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/ill_have_this.mp3": {
+  "hash": "77e6f2a69a1a3482",
+  "text": "これをお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/ill_take_it.mp3": {
+  "hash": "97a90346f3321931",
+  "text": "これにします",
+  "voice": "jf_alpha"
+ },
+ "ja/im_fine.mp3": {
+  "hash": "9d2891888c09ca66",
+  "text": "元気です、ありがとうございます",
+  "voice": "jf_alpha"
+ },
+ "ja/im_lost.mp3": {
+  "hash": "37fc88146c04ea43",
+  "text": "道に迷いました",
+  "voice": "jf_alpha"
+ },
+ "ja/is_it_far.mp3": {
+  "hash": "6b2cdf5a59bcc8ff",
+  "text": "遠いですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/just_looking.mp3": {
+  "hash": "16e5a134fc70b953",
+  "text": "見ているだけです",
+  "voice": "jf_alpha"
+ },
+ "ja/key.mp3": {
+  "hash": "e766ee70cf86fcec",
+  "text": "鍵をお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/leave_alone.mp3": {
+  "hash": "5b616e88571daadf",
+  "text": "やめてください！",
+  "voice": "jf_alpha"
+ },
+ "ja/leave_bag.mp3": {
+  "hash": "eb5289bba590f013",
+  "text": "荷物を預けてもいいですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/left.mp3": {
+  "hash": "e818578b5373b9da",
+  "text": "左",
+  "voice": "jf_alpha"
+ },
+ "ja/lost_passport.mp3": {
+  "hash": "51758256e6bd708e",
+  "text": "パスポートをなくしました",
+  "voice": "jf_alpha"
+ },
+ "ja/menu.mp3": {
+  "hash": "bed1f2e2ef70e0e1",
+  "text": "メニューをお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/need_doctor.mp3": {
+  "hash": "cae5e07881c499aa",
+  "text": "医者が必要です",
+  "voice": "jf_alpha"
+ },
+ "ja/nice_day.mp3": {
+  "hash": "35381ab624263574",
+  "text": "良い一日を",
+  "voice": "jf_alpha"
+ },
+ "ja/nice_meet.mp3": {
+  "hash": "e11d2c3013a147fe",
+  "text": "はじめまして",
+  "voice": "jf_alpha"
+ },
+ "ja/no.mp3": {
+  "hash": "6a0089940678c045",
+  "text": "いいえ",
+  "voice": "jf_alpha"
+ },
+ "ja/no_ice.mp3": {
+  "hash": "d819136ad1a0a385",
+  "text": "氷なしでお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/not_spicy.mp3": {
+  "hash": "293f7b77a689ffff",
+  "text": "辛くしないでください",
+  "voice": "jf_alpha"
+ },
+ "ja/one_moment.mp3": {
+  "hash": "6ab2a7ee4296bc88",
+  "text": "ちょっと待ってください",
+  "voice": "jf_alpha"
+ },
+ "ja/one_ticket.mp3": {
+  "hash": "d5dfd1d8728fae7d",
+  "text": "切符を一枚お願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/open_now.mp3": {
+  "hash": "c45e08b2c10a0b35",
+  "text": "今、開いていますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/pay_card.mp3": {
+  "hash": "c092860c0f294778",
+  "text": "カードで払えますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/please.mp3": {
+  "hash": "8b6f22295cd6ccf6",
+  "text": "お願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/receipt.mp3": {
+  "hash": "c4fcc9c4dcdcc677",
+  "text": "レシートをもらえますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/recommend.mp3": {
+  "hash": "91fc3c44d07ef8c6",
+  "text": "おすすめは何ですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/repeat.mp3": {
+  "hash": "f8ae85a5988a4ded",
+  "text": "もう一度言ってください",
+  "voice": "jf_alpha"
+ },
+ "ja/right.mp3": {
+  "hash": "d34718e635d13327",
+  "text": "右",
+  "voice": "jf_alpha"
+ },
+ "ja/right_train.mp3": {
+  "hash": "e9a8c5801752d866",
+  "text": "この電車で合っていますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/see_you.mp3": {
+  "hash": "3e810cad8679389d",
+  "text": "また後で",
+  "voice": "jf_alpha"
+ },
+ "ja/show_me.mp3": {
+  "hash": "4bbf98f07513c43f",
+  "text": "見せてもらえますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/slower.mp3": {
+  "hash": "28c70de2f226ebfc",
+  "text": "もっとゆっくりお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/sorry.mp3": {
+  "hash": "6d7744dc031fd813",
+  "text": "申し訳ありません",
+  "voice": "jf_alpha"
+ },
+ "ja/speak_english.mp3": {
+  "hash": "19b1cdae8dfb997a",
+  "text": "英語を話せますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/speak_little.mp3": {
+  "hash": "9f46d576966bcf87",
+  "text": "日本語は少しだけ話せます",
+  "voice": "jf_alpha"
+ },
+ "ja/stolen_wallet.mp3": {
+  "hash": "36413baa7b346d23",
+  "text": "財布を盗まれました",
+  "voice": "jf_alpha"
+ },
+ "ja/stop_here.mp3": {
+  "hash": "b210a0feefb0bad2",
+  "text": "ここで止めてください",
+  "voice": "jf_alpha"
+ },
+ "ja/straight.mp3": {
+  "hash": "f1c732b3c8445aee",
+  "text": "まっすぐ",
+  "voice": "jf_alpha"
+ },
+ "ja/table_two.mp3": {
+  "hash": "5fd3a009ba66b416",
+  "text": "二人です",
+  "voice": "jf_alpha"
+ },
+ "ja/take_me_here.mp3": {
+  "hash": "c4a2a21f8ed78f45",
+  "text": "ここまでお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/thank_you.mp3": {
+  "hash": "f42c02a0103a3ee3",
+  "text": "ありがとうございます",
+  "voice": "jf_alpha"
+ },
+ "ja/thank_you_very_much.mp3": {
+  "hash": "7fcfb9afc9d2931b",
+  "text": "どうもありがとうございます",
+  "voice": "jf_alpha"
+ },
+ "ja/to_go.mp3": {
+  "hash": "d9834b3bca54e548",
+  "text": "持ち帰りでお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/too_expensive.mp3": {
+  "hash": "8bfc4325fedf73aa",
+  "text": "高すぎます",
+  "voice": "jf_alpha"
+ },
+ "ja/two_nights.mp3": {
+  "hash": "941a273dc446301b",
+  "text": "二泊です",
+  "voice": "jf_alpha"
+ },
+ "ja/understand.mp3": {
+  "hash": "2302fbb3ec9c39d5",
+  "text": "わかりました",
+  "voice": "jf_alpha"
+ },
+ "ja/vegetarian.mp3": {
+  "hash": "6ab7a0aa15a04e6c",
+  "text": "私はベジタリアンです",
+  "voice": "jf_alpha"
+ },
+ "ja/water.mp3": {
+  "hash": "29cfa0c06233c463",
+  "text": "お水をお願いします",
+  "voice": "jf_alpha"
+ },
+ "ja/what_mean.mp3": {
+  "hash": "109a4bbed43be6da",
+  "text": "これはどういう意味ですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/what_time_leave.mp3": {
+  "hash": "4ee06326b256c196",
+  "text": "何時に出発しますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/whats_your_name.mp3": {
+  "hash": "582216a1fd56dba9",
+  "text": "お名前は何ですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/where_atm.mp3": {
+  "hash": "11724d35369b5756",
+  "text": "ATMはどこですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/where_bathroom.mp3": {
+  "hash": "50b15c29ef7e31c4",
+  "text": "トイレはどこですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/where_bus.mp3": {
+  "hash": "3a41e325b7f738db",
+  "text": "バス停はどこですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/where_embassy.mp3": {
+  "hash": "523d9cc4ffbbea69",
+  "text": "大使館はどこですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/where_from.mp3": {
+  "hash": "80497e921ebb707c",
+  "text": "どこから来ましたか？",
+  "voice": "jf_alpha"
+ },
+ "ja/where_hospital.mp3": {
+  "hash": "982eb2d8f036965b",
+  "text": "病院はどこですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/where_pharmacy.mp3": {
+  "hash": "90489dfbfb103ac7",
+  "text": "薬局はどこですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/where_station.mp3": {
+  "hash": "d939abab448b0dff",
+  "text": "駅はどこですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/wifi_password.mp3": {
+  "hash": "4451db453a663e0c",
+  "text": "Wi-Fiのパスワードは何ですか？",
+  "voice": "jf_alpha"
+ },
+ "ja/write_down.mp3": {
+  "hash": "db80eff6b2a92379",
+  "text": "書いてもらえますか？",
+  "voice": "jf_alpha"
+ },
+ "ja/yes.mp3": {
+  "hash": "ec8d4ee1dfcd26da",
+  "text": "はい",
+  "voice": "jf_alpha"
+ },
+ "ja/youre_welcome.mp3": {
+  "hash": "a7fff5fa4ef62fa0",
+  "text": "どういたしまして",
+  "voice": "jf_alpha"
+ },
+ "pt/ac_broken.mp3": {
+  "hash": "60157acaee23afb2",
+  "text": "O ar-condicionado não está funcionando",
+  "voice": "pf_dora"
+ },
+ "pt/allergic_nuts.mp3": {
+  "hash": "e435e23c215a8e47",
+  "text": "Sou alérgico a castanhas e amendoim",
+  "voice": "pf_dora"
+ },
+ "pt/allergic_nuts_f.mp3": {
+  "hash": "cf5c2ea6696304a2",
+  "text": "Sou alérgica a castanhas e amendoim",
+  "voice": "pf_dora"
+ },
+ "pt/bag.mp3": {
+  "hash": "53010365a2a09258",
+  "text": "Uma sacola, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/beautiful.mp3": {
+  "hash": "fdc9ea216e33cca0",
+  "text": "Aqui é muito bonito",
+  "voice": "pf_dora"
+ },
+ "pt/beer.mp3": {
+  "hash": "f92fc000a244b0e9",
+  "text": "Uma cerveja, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/breakfast_included.mp3": {
+  "hash": "e3de5ca636d7ffea",
+  "text": "O café da manhã está incluído?",
+  "voice": "pf_dora"
+ },
+ "pt/call_ambulance.mp3": {
+  "hash": "e657028795ece261",
+  "text": "Chame uma ambulância!",
+  "voice": "pf_dora"
+ },
+ "pt/call_police.mp3": {
+  "hash": "c4288ca17d5c8da3",
+  "text": "Chame a polícia!",
+  "voice": "pf_dora"
+ },
+ "pt/call_taxi.mp3": {
+  "hash": "eba0ba43a9e92a7b",
+  "text": "Pode chamar um táxi para mim?",
+  "voice": "pf_dora"
+ },
+ "pt/can_photo.mp3": {
+  "hash": "0036f365aa54e50d",
+  "text": "Posso tirar uma foto?",
+  "voice": "pf_dora"
+ },
+ "pt/can_you_help.mp3": {
+  "hash": "4dcb168ea55ab0b7",
+  "text": "Pode me ajudar?",
+  "voice": "pf_dora"
+ },
+ "pt/cash_only.mp3": {
+  "hash": "e8607944e90c405b",
+  "text": "Só dinheiro?",
+  "voice": "pf_dora"
+ },
+ "pt/check.mp3": {
+  "hash": "bd9cd3be367dbe3d",
+  "text": "A conta, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/checkout_time.mp3": {
+  "hash": "286d659531a9fb78",
+  "text": "Que horas é o check-out?",
+  "voice": "pf_dora"
+ },
+ "pt/cheers.mp3": {
+  "hash": "0726c6d83af39c27",
+  "text": "Saúde!",
+  "voice": "pf_dora"
+ },
+ "pt/coffee.mp3": {
+  "hash": "3a7579d89709b5ff",
+  "text": "Um café, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/delicious.mp3": {
+  "hash": "501db296911d367d",
+  "text": "Está delicioso",
+  "voice": "pf_dora"
+ },
+ "pt/discount.mp3": {
+  "hash": "c83ae1acaf36474b",
+  "text": "Pode fazer um desconto?",
+  "voice": "pf_dora"
+ },
+ "pt/dont_know.mp3": {
+  "hash": "7fc1eec8645879b8",
+  "text": "Não sei",
+  "voice": "pf_dora"
+ },
+ "pt/dont_understand.mp3": {
+  "hash": "e38711e6dba9feb5",
+  "text": "Não entendi",
+  "voice": "pf_dora"
+ },
+ "pt/emergency.mp3": {
+  "hash": "be649e2dbc603b29",
+  "text": "É uma emergência",
+  "voice": "pf_dora"
+ },
+ "pt/excuse_me.mp3": {
+  "hash": "f3ca955545a05ac8",
+  "text": "Com licença",
+  "voice": "pf_dora"
+ },
+ "pt/feel_sick.mp3": {
+  "hash": "4bd62199dc15a3bf",
+  "text": "Não estou me sentindo bem",
+  "voice": "pf_dora"
+ },
+ "pt/fire.mp3": {
+  "hash": "55f76a87d2801abf",
+  "text": "Fogo!",
+  "voice": "pf_dora"
+ },
+ "pt/first_time.mp3": {
+  "hash": "52476986c2981f9c",
+  "text": "É minha primeira vez aqui",
+  "voice": "pf_dora"
+ },
+ "pt/from_us.mp3": {
+  "hash": "64305b7511eaba0c",
+  "text": "Sou dos Estados Unidos",
+  "voice": "pf_dora"
+ },
+ "pt/good_evening.mp3": {
+  "hash": "56e3fbc788d11cd9",
+  "text": "Boa noite",
+  "voice": "pf_dora"
+ },
+ "pt/good_morning.mp3": {
+  "hash": "102185d581786503",
+  "text": "Bom dia",
+  "voice": "pf_dora"
+ },
+ "pt/goodbye.mp3": {
+  "hash": "215f7e3a0cf75a22",
+  "text": "Tchau",
+  "voice": "pf_dora"
+ },
+ "pt/have_change.mp3": {
+  "hash": "83480e39e185d97d",
+  "text": "Você tem troco?",
+  "voice": "pf_dora"
+ },
+ "pt/have_reservation.mp3": {
+  "hash": "21d6e9871d5a97f4",
+  "text": "Tenho uma reserva",
+  "voice": "pf_dora"
+ },
+ "pt/have_room.mp3": {
+  "hash": "c1583ad7122e81da",
+  "text": "Tem um quarto disponível?",
+  "voice": "pf_dora"
+ },
+ "pt/hello.mp3": {
+  "hash": "6e79d59c4d1992dc",
+  "text": "Olá",
+  "voice": "pf_dora"
+ },
+ "pt/help.mp3": {
+  "hash": "b35c21969046c9e5",
+  "text": "Socorro!",
+  "voice": "pf_dora"
+ },
+ "pt/how_are_you.mp3": {
+  "hash": "952f5b49d79111ce",
+  "text": "Tudo bem?",
+  "voice": "pf_dora"
+ },
+ "pt/how_get_here.mp3": {
+  "hash": "a123453dddfa654e",
+  "text": "Como eu chego aqui?",
+  "voice": "pf_dora"
+ },
+ "pt/how_much.mp3": {
+  "hash": "1e797e955bca1845",
+  "text": "Quanto custa?",
+  "voice": "pf_dora"
+ },
+ "pt/how_say.mp3": {
+  "hash": "c9980b74d36894f7",
+  "text": "Como se diz isso?",
+  "voice": "pf_dora"
+ },
+ "pt/ill_have_this.mp3": {
+  "hash": "2582ec53d59f7c29",
+  "text": "Vou querer isso",
+  "voice": "pf_dora"
+ },
+ "pt/ill_take_it.mp3": {
+  "hash": "63691c2cd011532e",
+  "text": "Vou levar",
+  "voice": "pf_dora"
+ },
+ "pt/im_fine.mp3": {
+  "hash": "e170d862e99e959c",
+  "text": "Tudo bem, obrigado",
+  "voice": "pf_dora"
+ },
+ "pt/im_fine_f.mp3": {
+  "hash": "5d692319c0e4c360",
+  "text": "Tudo bem, obrigada",
+  "voice": "pf_dora"
+ },
+ "pt/im_lost.mp3": {
+  "hash": "289a1af535151dc9",
+  "text": "Estou perdido",
+  "voice": "pf_dora"
+ },
+ "pt/im_lost_f.mp3": {
+  "hash": "766e7e745a6c2140",
+  "text": "Estou perdida",
+  "voice": "pf_dora"
+ },
+ "pt/is_it_far.mp3": {
+  "hash": "d71cd46547bdf230",
+  "text": "É longe?",
+  "voice": "pf_dora"
+ },
+ "pt/just_looking.mp3": {
+  "hash": "529435bb75882b20",
+  "text": "Só estou olhando",
+  "voice": "pf_dora"
+ },
+ "pt/key.mp3": {
+  "hash": "93a905c7d1512f8f",
+  "text": "A chave, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/leave_alone.mp3": {
+  "hash": "497846529f531fd2",
+  "text": "Me deixa em paz!",
+  "voice": "pf_dora"
+ },
+ "pt/leave_bag.mp3": {
+  "hash": "d983e2e16a9ddfbf",
+  "text": "Posso deixar minha mala aqui?",
+  "voice": "pf_dora"
+ },
+ "pt/left.mp3": {
+  "hash": "6b107c2c12c6e4e4",
+  "text": "À esquerda",
+  "voice": "pf_dora"
+ },
+ "pt/lost_passport.mp3": {
+  "hash": "6c160916574f4bd7",
+  "text": "Perdi meu passaporte",
+  "voice": "pf_dora"
+ },
+ "pt/menu.mp3": {
+  "hash": "a39074b898b72244",
+  "text": "O cardápio, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/need_doctor.mp3": {
+  "hash": "d7c19260cd652e0c",
+  "text": "Preciso de um médico",
+  "voice": "pf_dora"
+ },
+ "pt/nice_day.mp3": {
+  "hash": "318952813b093f7e",
+  "text": "Tenha um bom dia",
+  "voice": "pf_dora"
+ },
+ "pt/nice_meet.mp3": {
+  "hash": "d213451173305578",
+  "text": "Prazer em conhecer",
+  "voice": "pf_dora"
+ },
+ "pt/no.mp3": {
+  "hash": "eddb074620261c63",
+  "text": "Não",
+  "voice": "pf_dora"
+ },
+ "pt/no_ice.mp3": {
+  "hash": "1edd88b4c5a9cba2",
+  "text": "Sem gelo, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/not_spicy.mp3": {
+  "hash": "323c7b3e05025ca9",
+  "text": "Sem pimenta, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/one_moment.mp3": {
+  "hash": "7cc18b78dcc30656",
+  "text": "Um momento, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/one_ticket.mp3": {
+  "hash": "a904cb81cf0da34f",
+  "text": "Uma passagem, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/open_now.mp3": {
+  "hash": "e942708f5b4c77b2",
+  "text": "Está aberto?",
+  "voice": "pf_dora"
+ },
+ "pt/pay_card.mp3": {
+  "hash": "0e167ece8331053a",
+  "text": "Posso pagar com cartão?",
+  "voice": "pf_dora"
+ },
+ "pt/please.mp3": {
+  "hash": "67b306496edcd5a2",
+  "text": "Por favor",
+  "voice": "pf_dora"
+ },
+ "pt/receipt.mp3": {
+  "hash": "a718c6eb1f6a8397",
+  "text": "Pode me dar o recibo?",
+  "voice": "pf_dora"
+ },
+ "pt/recommend.mp3": {
+  "hash": "f4daffca92690868",
+  "text": "O que você recomenda?",
+  "voice": "pf_dora"
+ },
+ "pt/repeat.mp3": {
+  "hash": "63138e5b92115756",
+  "text": "Pode repetir?",
+  "voice": "pf_dora"
+ },
+ "pt/right.mp3": {
+  "hash": "2b40a549efdf1346",
+  "text": "À direita",
+  "voice": "pf_dora"
+ },
+ "pt/right_train.mp3": {
+  "hash": "b34f6f9ce6eebfab",
+  "text": "Este é o trem certo?",
+  "voice": "pf_dora"
+ },
+ "pt/see_you.mp3": {
+  "hash": "8cce831b54eb0bd8",
+  "text": "Até logo",
+  "voice": "pf_dora"
+ },
+ "pt/show_me.mp3": {
+  "hash": "73c25abe3e0c88d3",
+  "text": "Pode me mostrar?",
+  "voice": "pf_dora"
+ },
+ "pt/slower.mp3": {
+  "hash": "44baacc021cb08f1",
+  "text": "Mais devagar, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/sorry.mp3": {
+  "hash": "37bb96c34b8741db",
+  "text": "Desculpa",
+  "voice": "pf_dora"
+ },
+ "pt/speak_english.mp3": {
+  "hash": "d563378faaa0df9f",
+  "text": "Você fala inglês?",
+  "voice": "pf_dora"
+ },
+ "pt/speak_little.mp3": {
+  "hash": "5c28b85f22b3d779",
+  "text": "Só falo um pouco de português",
+  "voice": "pf_dora"
+ },
+ "pt/stolen_wallet.mp3": {
+  "hash": "ea51d566fa9f7b71",
+  "text": "Roubaram minha carteira",
+  "voice": "pf_dora"
+ },
+ "pt/stop_here.mp3": {
+  "hash": "9470423386ffb236",
+  "text": "Pode parar aqui, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/straight.mp3": {
+  "hash": "14c8ba64ee9ccdf5",
+  "text": "Em frente",
+  "voice": "pf_dora"
+ },
+ "pt/table_two.mp3": {
+  "hash": "d26010a5814f9d85",
+  "text": "Uma mesa para dois, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/take_me_here.mp3": {
+  "hash": "a24770761ca63d4f",
+  "text": "Me leva neste endereço, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/thank_you.mp3": {
+  "hash": "a28cbe0c70c0f242",
+  "text": "Obrigado",
+  "voice": "pf_dora"
+ },
+ "pt/thank_you_f.mp3": {
+  "hash": "afbceb387ed7744c",
+  "text": "Obrigada",
+  "voice": "pf_dora"
+ },
+ "pt/thank_you_very_much.mp3": {
+  "hash": "d0bc2be0e4fa4a74",
+  "text": "Muito obrigado",
+  "voice": "pf_dora"
+ },
+ "pt/thank_you_very_much_f.mp3": {
+  "hash": "fb61cfad587dd4c6",
+  "text": "Muito obrigada",
+  "voice": "pf_dora"
+ },
+ "pt/to_go.mp3": {
+  "hash": "92ee0e3ca1872c84",
+  "text": "Para viagem, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/too_expensive.mp3": {
+  "hash": "9058129eccdd1370",
+  "text": "Está muito caro",
+  "voice": "pf_dora"
+ },
+ "pt/two_nights.mp3": {
+  "hash": "b3c74099902513ae",
+  "text": "Para duas noites",
+  "voice": "pf_dora"
+ },
+ "pt/understand.mp3": {
+  "hash": "7e02f8159e69de99",
+  "text": "Entendi",
+  "voice": "pf_dora"
+ },
+ "pt/vegetarian.mp3": {
+  "hash": "74edea36388d790f",
+  "text": "Sou vegetariano",
+  "voice": "pf_dora"
+ },
+ "pt/vegetarian_f.mp3": {
+  "hash": "f18b0b6360a786c1",
+  "text": "Sou vegetariana",
+  "voice": "pf_dora"
+ },
+ "pt/water.mp3": {
+  "hash": "2c373c793c9c88d8",
+  "text": "Água, por favor",
+  "voice": "pf_dora"
+ },
+ "pt/what_mean.mp3": {
+  "hash": "10c24fcd9324d311",
+  "text": "O que isso significa?",
+  "voice": "pf_dora"
+ },
+ "pt/what_time_leave.mp3": {
+  "hash": "dd91a2825940953a",
+  "text": "A que horas sai?",
+  "voice": "pf_dora"
+ },
+ "pt/whats_your_name.mp3": {
+  "hash": "7ca47e2f2e33b1b2",
+  "text": "Qual é o seu nome?",
+  "voice": "pf_dora"
+ },
+ "pt/where_atm.mp3": {
+  "hash": "7e7becc04510262f",
+  "text": "Onde tem um caixa eletrônico?",
+  "voice": "pf_dora"
+ },
+ "pt/where_bathroom.mp3": {
+  "hash": "7718f714584ae11f",
+  "text": "Onde fica o banheiro?",
+  "voice": "pf_dora"
+ },
+ "pt/where_bus.mp3": {
+  "hash": "0bc7cde8ce40708f",
+  "text": "Onde fica o ponto de ônibus?",
+  "voice": "pf_dora"
+ },
+ "pt/where_embassy.mp3": {
+  "hash": "feaf6826d2e9a3cc",
+  "text": "Onde fica a embaixada?",
+  "voice": "pf_dora"
+ },
+ "pt/where_from.mp3": {
+  "hash": "43665bd6b9012f69",
+  "text": "De onde você é?",
+  "voice": "pf_dora"
+ },
+ "pt/where_hospital.mp3": {
+  "hash": "94295d5ce8671ed0",
+  "text": "Onde fica o hospital?",
+  "voice": "pf_dora"
+ },
+ "pt/where_pharmacy.mp3": {
+  "hash": "7212625ad29f34cb",
+  "text": "Onde tem uma farmácia?",
+  "voice": "pf_dora"
+ },
+ "pt/where_station.mp3": {
+  "hash": "0b4efdd04452a1bd",
+  "text": "Onde fica a estação de trem?",
+  "voice": "pf_dora"
+ },
+ "pt/wifi_password.mp3": {
+  "hash": "d869718d62358b36",
+  "text": "Qual é a senha do wi-fi?",
+  "voice": "pf_dora"
+ },
+ "pt/write_down.mp3": {
+  "hash": "f0560dd115b93d81",
+  "text": "Pode escrever para mim?",
+  "voice": "pf_dora"
+ },
+ "pt/yes.mp3": {
+  "hash": "fc8db97df3b7ccaf",
+  "text": "Sim",
+  "voice": "pf_dora"
+ },
+ "pt/youre_welcome.mp3": {
+  "hash": "8b7bd62fc360163f",
+  "text": "De nada",
+  "voice": "pf_dora"
+ },
+ "zh/ac_broken.mp3": {
+  "hash": "48cebc05d3dc8454",
+  "text": "空调坏了",
+  "voice": "zf_xiaobei"
+ },
+ "zh/allergic_nuts.mp3": {
+  "hash": "ca750a929b4ca2f5",
+  "text": "我对坚果和花生过敏",
+  "voice": "zf_xiaobei"
+ },
+ "zh/bag.mp3": {
+  "hash": "f0042d935c5a9e84",
+  "text": "请给我一个袋子",
+  "voice": "zf_xiaobei"
+ },
+ "zh/beautiful.mp3": {
+  "hash": "f518ba86b05050fa",
+  "text": "这里很漂亮",
+  "voice": "zf_xiaobei"
+ },
+ "zh/beer.mp3": {
+  "hash": "0029426385ec06eb",
+  "text": "请给我一瓶啤酒",
+  "voice": "zf_xiaobei"
+ },
+ "zh/breakfast_included.mp3": {
+  "hash": "d6d35121272f5b67",
+  "text": "包含早餐吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/call_ambulance.mp3": {
+  "hash": "3d66d7ef342cc24d",
+  "text": "快叫救护车！",
+  "voice": "zf_xiaobei"
+ },
+ "zh/call_police.mp3": {
+  "hash": "eb5e4cffd29d44c8",
+  "text": "快报警！",
+  "voice": "zf_xiaobei"
+ },
+ "zh/call_taxi.mp3": {
+  "hash": "530bcb62b7316c4d",
+  "text": "可以帮我叫一辆出租车吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/can_photo.mp3": {
+  "hash": "db89fef94e1f5ff4",
+  "text": "可以拍照吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/can_you_help.mp3": {
+  "hash": "f84d67553d69f283",
+  "text": "你能帮我吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/cash_only.mp3": {
+  "hash": "81b19650db525c33",
+  "text": "只收现金吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/check.mp3": {
+  "hash": "8e94d0c9b27fc62e",
+  "text": "买单",
+  "voice": "zf_xiaobei"
+ },
+ "zh/checkout_time.mp3": {
+  "hash": "9b88bbd23989b949",
+  "text": "几点退房？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/cheers.mp3": {
+  "hash": "b422334f96badb9c",
+  "text": "干杯！",
+  "voice": "zf_xiaobei"
+ },
+ "zh/coffee.mp3": {
+  "hash": "11f718570100664d",
+  "text": "请给我一杯咖啡",
+  "voice": "zf_xiaobei"
+ },
+ "zh/delicious.mp3": {
+  "hash": "e4a54f22591682ab",
+  "text": "很好吃",
+  "voice": "zf_xiaobei"
+ },
+ "zh/discount.mp3": {
+  "hash": "6121c76211f34870",
+  "text": "能便宜一点吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/dont_know.mp3": {
+  "hash": "c9db2463928fecd4",
+  "text": "我不知道",
+  "voice": "zf_xiaobei"
+ },
+ "zh/dont_understand.mp3": {
+  "hash": "506678e8145002d7",
+  "text": "我听不懂",
+  "voice": "zf_xiaobei"
+ },
+ "zh/emergency.mp3": {
+  "hash": "e62407f9f399b23b",
+  "text": "这是紧急情况",
+  "voice": "zf_xiaobei"
+ },
+ "zh/excuse_me.mp3": {
+  "hash": "de13f8330fbddff7",
+  "text": "不好意思",
+  "voice": "zf_xiaobei"
+ },
+ "zh/feel_sick.mp3": {
+  "hash": "1ac2201dd70046fc",
+  "text": "我不舒服",
+  "voice": "zf_xiaobei"
+ },
+ "zh/fire.mp3": {
+  "hash": "7ea2c2500f925d9d",
+  "text": "着火了！",
+  "voice": "zf_xiaobei"
+ },
+ "zh/first_time.mp3": {
+  "hash": "8b6cad647f0e03b0",
+  "text": "我第一次来这里",
+  "voice": "zf_xiaobei"
+ },
+ "zh/from_us.mp3": {
+  "hash": "3fa4f3e3e25c800a",
+  "text": "我是美国人",
+  "voice": "zf_xiaobei"
+ },
+ "zh/good_evening.mp3": {
+  "hash": "8da7406dffb2116e",
+  "text": "晚上好",
+  "voice": "zf_xiaobei"
+ },
+ "zh/good_morning.mp3": {
+  "hash": "f0164c9018c386e1",
+  "text": "早上好",
+  "voice": "zf_xiaobei"
+ },
+ "zh/goodbye.mp3": {
+  "hash": "b83e5093ef9a54da",
+  "text": "再见",
+  "voice": "zf_xiaobei"
+ },
+ "zh/have_change.mp3": {
+  "hash": "664127138a04836e",
+  "text": "你有零钱吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/have_reservation.mp3": {
+  "hash": "39e40a0449211944",
+  "text": "我有预订",
+  "voice": "zf_xiaobei"
+ },
+ "zh/have_room.mp3": {
+  "hash": "2c031e960bb8af84",
+  "text": "有空房间吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/hello.mp3": {
+  "hash": "d0e6a3715095d012",
+  "text": "你好",
+  "voice": "zf_xiaobei"
+ },
+ "zh/help.mp3": {
+  "hash": "d4448f929c5315ea",
+  "text": "救命！",
+  "voice": "zf_xiaobei"
+ },
+ "zh/how_are_you.mp3": {
+  "hash": "ceaf2c1c85e6b926",
+  "text": "你好吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/how_get_here.mp3": {
+  "hash": "d1c55ebd7082c97b",
+  "text": "这个地方怎么去？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/how_much.mp3": {
+  "hash": "01049ab67a56e0c5",
+  "text": "多少钱？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/how_say.mp3": {
+  "hash": "a9b7840f3507363d",
+  "text": "这个怎么说？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/ill_have_this.mp3": {
+  "hash": "3c302fb32806f6c1",
+  "text": "我要这个",
+  "voice": "zf_xiaobei"
+ },
+ "zh/ill_take_it.mp3": {
+  "hash": "3d1d47cc79bbc8be",
+  "text": "我要了",
+  "voice": "zf_xiaobei"
+ },
+ "zh/im_fine.mp3": {
+  "hash": "c3fe2200f898fec8",
+  "text": "我很好，谢谢",
+  "voice": "zf_xiaobei"
+ },
+ "zh/im_lost.mp3": {
+  "hash": "fcfc56c03ce9ee5a",
+  "text": "我迷路了",
+  "voice": "zf_xiaobei"
+ },
+ "zh/is_it_far.mp3": {
+  "hash": "8efec42f7371aa0b",
+  "text": "远吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/just_looking.mp3": {
+  "hash": "9fcbc27643b7b1d3",
+  "text": "我只是看看",
+  "voice": "zf_xiaobei"
+ },
+ "zh/key.mp3": {
+  "hash": "eb1c3791f29986b0",
+  "text": "请给我钥匙",
+  "voice": "zf_xiaobei"
+ },
+ "zh/leave_alone.mp3": {
+  "hash": "0d7fbc2850d880d3",
+  "text": "别烦我！",
+  "voice": "zf_xiaobei"
+ },
+ "zh/leave_bag.mp3": {
+  "hash": "cda528637ee6235e",
+  "text": "我可以把行李放在这里吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/left.mp3": {
+  "hash": "24c37548253de9d4",
+  "text": "左边",
+  "voice": "zf_xiaobei"
+ },
+ "zh/lost_passport.mp3": {
+  "hash": "27c128494ff65472",
+  "text": "我的护照丢了",
+  "voice": "zf_xiaobei"
+ },
+ "zh/menu.mp3": {
+  "hash": "53b9428ce035a3f9",
+  "text": "请给我菜单",
+  "voice": "zf_xiaobei"
+ },
+ "zh/need_doctor.mp3": {
+  "hash": "8d64ff2efdf7e3f7",
+  "text": "我需要看医生",
+  "voice": "zf_xiaobei"
+ },
+ "zh/nice_day.mp3": {
+  "hash": "8b08a35fea79527b",
+  "text": "祝你今天愉快",
+  "voice": "zf_xiaobei"
+ },
+ "zh/nice_meet.mp3": {
+  "hash": "cbb4cf5a4a239dda",
+  "text": "很高兴认识你",
+  "voice": "zf_xiaobei"
+ },
+ "zh/no.mp3": {
+  "hash": "d97bed5fa579d612",
+  "text": "不是",
+  "voice": "zf_xiaobei"
+ },
+ "zh/no_ice.mp3": {
+  "hash": "dd873a680cc7c3bf",
+  "text": "请不要加冰",
+  "voice": "zf_xiaobei"
+ },
+ "zh/not_spicy.mp3": {
+  "hash": "9f9fa3e8285c03f7",
+  "text": "请不要辣",
+  "voice": "zf_xiaobei"
+ },
+ "zh/one_moment.mp3": {
+  "hash": "12e30090ffffb3d8",
+  "text": "请等一下",
+  "voice": "zf_xiaobei"
+ },
+ "zh/one_ticket.mp3": {
+  "hash": "29980059a8d3e9a9",
+  "text": "请给我一张票",
+  "voice": "zf_xiaobei"
+ },
+ "zh/open_now.mp3": {
+  "hash": "371ba0e2f0e715a3",
+  "text": "现在营业吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/pay_card.mp3": {
+  "hash": "5c3d96528cfdaaf0",
+  "text": "可以刷卡吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/please.mp3": {
+  "hash": "0d6c7673fa21611a",
+  "text": "请",
+  "voice": "zf_xiaobei"
+ },
+ "zh/receipt.mp3": {
+  "hash": "a78c8ddd88053bd1",
+  "text": "可以给我小票吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/recommend.mp3": {
+  "hash": "5f48087db4c447e6",
+  "text": "你推荐什么？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/repeat.mp3": {
+  "hash": "227a91b8da4a32f4",
+  "text": "请再说一遍",
+  "voice": "zf_xiaobei"
+ },
+ "zh/right.mp3": {
+  "hash": "875e72a38b40dc5a",
+  "text": "右边",
+  "voice": "zf_xiaobei"
+ },
+ "zh/right_train.mp3": {
+  "hash": "1483e9e76198de32",
+  "text": "这是去那里的火车吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/see_you.mp3": {
+  "hash": "2b5011c4d3e51aaa",
+  "text": "回头见",
+  "voice": "zf_xiaobei"
+ },
+ "zh/show_me.mp3": {
+  "hash": "181cc1b10724d93f",
+  "text": "你能给我看看吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/slower.mp3": {
+  "hash": "08e6df50658afe3c",
+  "text": "请说慢一点",
+  "voice": "zf_xiaobei"
+ },
+ "zh/sorry.mp3": {
+  "hash": "5f5c37b4bb32a388",
+  "text": "对不起",
+  "voice": "zf_xiaobei"
+ },
+ "zh/speak_english.mp3": {
+  "hash": "1156bd391bc2f7c5",
+  "text": "你会说英语吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/speak_little.mp3": {
+  "hash": "3c5c80becc041cac",
+  "text": "我只会说一点中文",
+  "voice": "zf_xiaobei"
+ },
+ "zh/stolen_wallet.mp3": {
+  "hash": "f37fdfd2285974aa",
+  "text": "我的钱包被偷了",
+  "voice": "zf_xiaobei"
+ },
+ "zh/stop_here.mp3": {
+  "hash": "9e7b213c34a30edd",
+  "text": "请在这里停",
+  "voice": "zf_xiaobei"
+ },
+ "zh/straight.mp3": {
+  "hash": "3504674303a83e5b",
+  "text": "一直走",
+  "voice": "zf_xiaobei"
+ },
+ "zh/table_two.mp3": {
+  "hash": "c7f8fa72b0d13d44",
+  "text": "两位",
+  "voice": "zf_xiaobei"
+ },
+ "zh/take_me_here.mp3": {
+  "hash": "5b348b6069b6e72f",
+  "text": "请带我去这里",
+  "voice": "zf_xiaobei"
+ },
+ "zh/thank_you.mp3": {
+  "hash": "a58d56e7c3625611",
+  "text": "谢谢",
+  "voice": "zf_xiaobei"
+ },
+ "zh/thank_you_very_much.mp3": {
+  "hash": "d179d87eabf8bc06",
+  "text": "非常感谢",
+  "voice": "zf_xiaobei"
+ },
+ "zh/to_go.mp3": {
+  "hash": "4566391477cacd20",
+  "text": "打包",
+  "voice": "zf_xiaobei"
+ },
+ "zh/too_expensive.mp3": {
+  "hash": "ee3f709fd2ce411d",
+  "text": "太贵了",
+  "voice": "zf_xiaobei"
+ },
+ "zh/two_nights.mp3": {
+  "hash": "2053158cd57c8c71",
+  "text": "住两个晚上",
+  "voice": "zf_xiaobei"
+ },
+ "zh/understand.mp3": {
+  "hash": "993aa56ae98cd757",
+  "text": "我明白了",
+  "voice": "zf_xiaobei"
+ },
+ "zh/vegetarian.mp3": {
+  "hash": "d5ca4e7c2d58eeed",
+  "text": "我吃素",
+  "voice": "zf_xiaobei"
+ },
+ "zh/water.mp3": {
+  "hash": "38666f26cc3e6bb3",
+  "text": "请给我一杯水",
+  "voice": "zf_xiaobei"
+ },
+ "zh/what_mean.mp3": {
+  "hash": "56f5244b3adfecc1",
+  "text": "这是什么意思？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/what_time_leave.mp3": {
+  "hash": "13153598a9a8519b",
+  "text": "几点出发？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/whats_your_name.mp3": {
+  "hash": "df9e44a1daeba5b3",
+  "text": "你叫什么名字？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/where_atm.mp3": {
+  "hash": "d3bee38fcee04ad1",
+  "text": "取款机在哪里？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/where_bathroom.mp3": {
+  "hash": "b87f6de783843b5a",
+  "text": "洗手间在哪里？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/where_bus.mp3": {
+  "hash": "3f4a797cdb67ae1a",
+  "text": "公交车站在哪里？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/where_embassy.mp3": {
+  "hash": "946cd5d3577a4fc8",
+  "text": "大使馆在哪里？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/where_from.mp3": {
+  "hash": "52c9f6fe43d82638",
+  "text": "你是哪里人？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/where_hospital.mp3": {
+  "hash": "fbaab06cf5321191",
+  "text": "医院在哪里？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/where_pharmacy.mp3": {
+  "hash": "f41c38d7fe55a5fa",
+  "text": "药店在哪里？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/where_station.mp3": {
+  "hash": "f3f01be42eb5b2b1",
+  "text": "火车站在哪里？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/wifi_password.mp3": {
+  "hash": "d12a47a96627080a",
+  "text": "Wi-Fi密码是多少？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/write_down.mp3": {
+  "hash": "5846c78efcb04480",
+  "text": "你能写下来吗？",
+  "voice": "zf_xiaobei"
+ },
+ "zh/yes.mp3": {
+  "hash": "4a38a0a28a043195",
+  "text": "是",
+  "voice": "zf_xiaobei"
+ },
+ "zh/youre_welcome.mp3": {
+  "hash": "8d63d4cb248c842e",
+  "text": "不客气",
+  "voice": "zf_xiaobei"
+ }
+}
