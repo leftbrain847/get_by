@@ -51,13 +51,15 @@ def render(clips, out):
     """Render each clip. A clip (or a whole language whose pipeline won't load) that fails is skipped and listed in
     failed.json, so one bad language can't sink the rest; the run summary says exactly what is missing."""
     import numpy as np  # only on the runner
-    from kokoro import KPipeline
+    from kokoro import KModel, KPipeline
 
     pipes, manifest, failed = {}, {}, []
+    model = None  # one model shared by every language pipeline
     for c in clips:
         try:
             if c["kokoro_lang"] not in pipes:
-                pipes[c["kokoro_lang"]] = KPipeline(lang_code=c["kokoro_lang"])
+                model = model or KModel().eval()
+                pipes[c["kokoro_lang"]] = KPipeline(lang_code=c["kokoro_lang"], model=model)
             pipe = pipes[c["kokoro_lang"]]
             if pipe is None:
                 raise RuntimeError(f"pipeline for lang_code {c['kokoro_lang']} failed to load (see its first clip)")
@@ -89,6 +91,8 @@ if __name__ == "__main__":
         sys.exit("usage: render_audio.py OUT_DIR")
     clips = plan(*load())
     print(f"{len(clips)} clips", flush=True)
+    if not clips:
+        sys.exit("no clips planned: no language has a kokoro_voice")
     _, failed = render(clips, Path(sys.argv[1]))
     if len(failed) == len(clips):
         sys.exit("every clip failed; nothing to publish")

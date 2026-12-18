@@ -32,14 +32,18 @@ def test_failures_are_listed_not_hidden(tmp_path, monkeypatch):
     loads = []
 
     class KPipeline:
-        def __init__(self, lang_code):
+        def __init__(self, lang_code, model):
             loads.append(lang_code)
             if lang_code == "j":
                 raise OSError("no dictionary")
         def __call__(self, text, voice, speed):
             return iter(())
 
-    monkeypatch.setitem(sys.modules, "kokoro", types.SimpleNamespace(KPipeline=KPipeline))
+    class KModel:
+        def eval(self):
+            return self
+
+    monkeypatch.setitem(sys.modules, "kokoro", types.SimpleNamespace(KPipeline=KPipeline, KModel=KModel))
     monkeypatch.setitem(sys.modules, "numpy", types.SimpleNamespace())
     clips = [c for c in ra.plan(*ra.load()) if c["lang"] in ("ja", "es")][:3] + [c for c in ra.plan(*ra.load()) if c["lang"] == "ja"][:3]
     manifest, failed = ra.render(clips, tmp_path)
