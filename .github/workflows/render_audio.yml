@@ -1,0 +1,38 @@
+# Renders every phrase to MP3 with Kokoro and pushes the clips to the `audio` branch (never main).
+# Manual only (Actions tab -> render_audio -> Run workflow). Write access is temporary: after the first run lands,
+# a follow-up PR sets contents back to read, per J (2026-12-17).
+name: render_audio
+on: workflow_dispatch
+permissions: {}
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write   # push to the audio branch only; see header
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - name: Install Kokoro (CPU)
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y espeak-ng ffmpeg
+          python3 -m venv .venv
+          .venv/bin/pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          .venv/bin/pip install -q kokoro==0.9.4 "misaki[ja,zh]==0.9.4" soundfile
+      - name: Render
+        run: .venv/bin/python scripts/render_audio.py "$RUNNER_TEMP/audio"
+      - name: Push clips to the audio branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          SRC: ${{ github.sha }}
+        run: |
+          cd "$RUNNER_TEMP/audio"
+          git init -q -b audio
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Kokoro audio rendered from $SRC"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${REPO}.git" audio
