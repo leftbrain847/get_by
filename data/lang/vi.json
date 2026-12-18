@@ -90,7 +90,8 @@
       "t": "Trạm xe buýt ở đâu?"
     },
     "how_get_here": {
-      "t": "Làm sao để đến đây?"
+      "t": "Đi đến chỗ này thế nào?",
+      "n": "Point at the map or address"
     },
     "take_me_here": {
       "t": "Làm ơn chở tôi đến địa chỉ này",
@@ -131,7 +132,7 @@
       "t": "Cho tôi xem thực đơn"
     },
     "recommend": {
-      "t": "Bạn gợi ý món gì?"
+      "t": "Ở đây có món gì ngon?"
     },
     "ill_have_this": {
       "t": "Cho tôi món này"
@@ -306,7 +307,7 @@
       "t": "Tôi bị mất hộ chiếu"
     },
     "stolen_wallet": {
-      "t": "Tôi bị mất cắp ví"
+      "t": "Ví của tôi bị lấy cắp"
     },
     "fire": {
       "t": "Cháy!"
