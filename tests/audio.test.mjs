@@ -48,3 +48,17 @@ test('a symlinked clip is never embedded', () => {
   symlinkSync(secret, join(dir, 'es/hello.mp3'));
   assert.deepEqual(loadAudio(data, dir), {});
 });
+
+test('a Piper language embeds clips matching its piper_voice, not other voices', () => {
+  const vi = data.languages.languages.find((l) => l.code === 'vi');
+  const dir = mkdtempSync(join(tmpdir(), 'audio-'));
+  mkdirSync(join(dir, 'vi'));
+  const h = data.lang.vi.phrases.hello.t, y = data.lang.vi.phrases.yes.t;
+  writeFileSync(join(dir, 'vi/hello.mp3'), 'ok');
+  writeFileSync(join(dir, 'vi/yes.mp3'), 'wrong voice');
+  writeFileSync(join(dir, 'manifest.json'), JSON.stringify({
+    'vi/hello.mp3': { text: h, voice: vi.piper_voice },
+    'vi/yes.mp3': { text: y, voice: 'some_other_voice' },
+  }));
+  assert.deepEqual(Object.keys(loadAudio(data, dir).vi), ['hello']);
+});
