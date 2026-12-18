@@ -1,13 +1,82 @@
 {
   "$comment": "One entry per language. engine picks the audio source per language (device = phone's own voice via speechSynthesis; kokoro = pre-rendered files, once the render workflow lands). kokoro_* fields are read by the render workflow; voices chosen from the best-graded entries in Kokoro's VOICES.md.",
-  "defaults": {"engine": "device", "slow_rate": 0.6, "normal_rate": 0.95},
+  "defaults": {
+    "engine": "device",
+    "slow_rate": 0.6,
+    "normal_rate": 0.95,
+    "speech_timeout_ms": 1500,
+    "after_cancel_ms": 80
+  },
   "languages": [
-    {"code": "es", "name": "Spanish", "native": "Español", "bcp47": "es-ES", "needs_roman": false, "engine": "device", "kokoro_lang": "e", "kokoro_voice": "ef_dora"},
-    {"code": "fr", "name": "French", "native": "Français", "bcp47": "fr-FR", "needs_roman": false, "engine": "device", "kokoro_lang": "f", "kokoro_voice": "ff_siwis"},
-    {"code": "it", "name": "Italian", "native": "Italiano", "bcp47": "it-IT", "needs_roman": false, "engine": "device", "kokoro_lang": "i", "kokoro_voice": "if_sara"},
-    {"code": "pt", "name": "Portuguese (Brazil)", "native": "Português", "bcp47": "pt-BR", "needs_roman": false, "engine": "device", "kokoro_lang": "p", "kokoro_voice": "pf_dora"},
-    {"code": "hi", "name": "Hindi", "native": "हिन्दी", "bcp47": "hi-IN", "needs_roman": true, "engine": "device", "kokoro_lang": "h", "kokoro_voice": "hf_alpha"},
-    {"code": "ja", "name": "Japanese", "native": "日本語", "bcp47": "ja-JP", "needs_roman": true, "engine": "device", "kokoro_lang": "j", "kokoro_voice": "jf_alpha"},
-    {"code": "zh", "name": "Mandarin", "native": "中文", "bcp47": "zh-CN", "needs_roman": true, "engine": "device", "kokoro_lang": "z", "kokoro_voice": "zf_xiaobei"}
+    {
+      "code": "es",
+      "name": "Spanish",
+      "native": "Español",
+      "bcp47": "es-ES",
+      "needs_roman": false,
+      "engine": "device",
+      "kokoro_lang": "e",
+      "kokoro_voice": "ef_dora"
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "native": "Français",
+      "bcp47": "fr-FR",
+      "needs_roman": false,
+      "engine": "device",
+      "kokoro_lang": "f",
+      "kokoro_voice": "ff_siwis"
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "native": "Italiano",
+      "bcp47": "it-IT",
+      "needs_roman": false,
+      "engine": "device",
+      "kokoro_lang": "i",
+      "kokoro_voice": "if_sara"
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese (Brazil)",
+      "native": "Português",
+      "bcp47": "pt-BR",
+      "needs_roman": false,
+      "engine": "device",
+      "kokoro_lang": "p",
+      "kokoro_voice": "pf_dora"
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "native": "हिन्दी",
+      "bcp47": "hi-IN",
+      "needs_roman": true,
+      "engine": "device",
+      "kokoro_lang": "h",
+      "kokoro_voice": "hf_alpha"
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "native": "日本語",
+      "bcp47": "ja-JP",
+      "needs_roman": true,
+      "engine": "device",
+      "kokoro_lang": "j",
+      "kokoro_voice": "jf_alpha"
+    },
+    {
+      "code": "zh",
+      "name": "Mandarin",
+      "native": "中文",
+      "bcp47": "zh-CN",
+      "needs_roman": true,
+      "engine": "device",
+      "kokoro_lang": "z",
+      "kokoro_voice": "zf_xiaobei"
+    }
   ]
 }
