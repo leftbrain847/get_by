@@ -93,6 +93,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const store={get(k,d){try{return localStorage.getItem('get_by.'+k)??d}catch{return d}},set(k,v){try{localStorage.setItem('get_by.'+k,v)}catch{}}};
 const st={lang:store.get('lang',D.languages.languages[0].code),cat:store.get('cat',D.phrases.categories[0].id),fem:store.get('fem','0')==='1',q:''};
 if(!D.lang[st.lang])st.lang=D.languages.languages[0].code;
+if(!D.phrases.categories.some(c=>c.id===st.cat))st.cat=D.phrases.categories[0].id; // a saved tab may be hidden by the active set
 const L=()=>D.languages.languages.find(l=>l.code===st.lang);
 const cfg=D.languages.defaults;
 let voices=[];
