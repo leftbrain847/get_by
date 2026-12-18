@@ -1,6 +1,6 @@
 {
   "$sets": "Named phrase subsets. The build shows only the set named by sets.active (null = all phrases).",
-  "sets": {"active": "mvp", "mvp": ["hello", "please", "thank_you", "yes", "no", "excuse_me", "sorry", "dont_understand", "speak_english", "slower", "where_bathroom", "take_me_here", "how_much", "pay_card", "water", "check", "vegetarian", "allergic_nuts", "help", "need_doctor"]},
+  "sets": {"active": null, "mvp": ["hello", "please", "thank_you", "yes", "no", "excuse_me", "sorry", "dont_understand", "speak_english", "slower", "where_bathroom", "take_me_here", "how_much", "pay_card", "water", "check", "vegetarian", "allergic_nuts", "help", "need_doctor"]},
   "categories": [
     {"id": "basics", "name": "Basics", "blurb": "The ten words you use every hour"},
     {"id": "understanding", "name": "When you're lost for words", "blurb": "Buy time, slow them down, get it written"},
