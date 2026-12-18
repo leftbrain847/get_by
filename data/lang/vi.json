@@ -1,0 +1,321 @@
+{
+  "lang": "vi",
+  "phrases": {
+    "hello": {
+      "t": "Xin chào",
+      "n": "Add anh (man) or chị (woman): Chào anh / Chào chị"
+    },
+    "goodbye": {
+      "t": "Tạm biệt"
+    },
+    "please": {
+      "t": "Làm ơn",
+      "n": "Often softened instead with cho tôi... (give me...)"
+    },
+    "thank_you": {
+      "t": "Cảm ơn",
+      "n": "Add anh or chị: Cảm ơn anh / Cảm ơn chị"
+    },
+    "thank_you_very_much": {
+      "t": "Cảm ơn rất nhiều"
+    },
+    "youre_welcome": {
+      "t": "Không có gì"
+    },
+    "yes": {
+      "t": "Vâng",
+      "n": "Dạ is softer and very polite"
+    },
+    "no": {
+      "t": "Không"
+    },
+    "excuse_me": {
+      "t": "Xin lỗi",
+      "n": "Also means sorry; Anh ơi / Chị ơi calls someone over"
+    },
+    "sorry": {
+      "t": "Xin lỗi"
+    },
+    "good_morning": {
+      "t": "Chào buổi sáng",
+      "n": "Locals usually just say Xin chào"
+    },
+    "good_evening": {
+      "t": "Chào buổi tối"
+    },
+    "dont_understand": {
+      "t": "Tôi không hiểu"
+    },
+    "understand": {
+      "t": "Tôi hiểu rồi"
+    },
+    "speak_english": {
+      "t": "Bạn có nói tiếng Anh không?",
+      "n": "With adults, anh (man) or chị (woman) sounds warmer than bạn"
+    },
+    "speak_little": {
+      "t": "Tôi chỉ nói được một chút tiếng Việt"
+    },
+    "repeat": {
+      "t": "Bạn có thể nói lại không?"
+    },
+    "slower": {
+      "t": "Làm ơn nói chậm hơn"
+    },
+    "what_mean": {
+      "t": "Cái này nghĩa là gì?"
+    },
+    "how_say": {
+      "t": "Cái này nói thế nào?"
+    },
+    "write_down": {
+      "t": "Bạn có thể viết ra được không?"
+    },
+    "dont_know": {
+      "t": "Tôi không biết"
+    },
+    "one_moment": {
+      "t": "Xin chờ một chút"
+    },
+    "show_me": {
+      "t": "Bạn có thể chỉ cho tôi không?"
+    },
+    "where_bathroom": {
+      "t": "Nhà vệ sinh ở đâu?"
+    },
+    "where_station": {
+      "t": "Ga tàu ở đâu?"
+    },
+    "where_bus": {
+      "t": "Trạm xe buýt ở đâu?"
+    },
+    "how_get_here": {
+      "t": "Làm sao để đến đây?"
+    },
+    "take_me_here": {
+      "t": "Làm ơn chở tôi đến địa chỉ này",
+      "n": "Show the address on your phone"
+    },
+    "stop_here": {
+      "t": "Làm ơn dừng ở đây"
+    },
+    "is_it_far": {
+      "t": "Có xa không?"
+    },
+    "left": {
+      "t": "Bên trái"
+    },
+    "right": {
+      "t": "Bên phải"
+    },
+    "straight": {
+      "t": "Đi thẳng"
+    },
+    "one_ticket": {
+      "t": "Cho tôi một vé"
+    },
+    "right_train": {
+      "t": "Có phải tàu này không?",
+      "n": "Show your ticket while asking"
+    },
+    "what_time_leave": {
+      "t": "Mấy giờ thì khởi hành?"
+    },
+    "im_lost": {
+      "t": "Tôi bị lạc đường"
+    },
+    "table_two": {
+      "t": "Cho tôi bàn hai người"
+    },
+    "menu": {
+      "t": "Cho tôi xem thực đơn"
+    },
+    "recommend": {
+      "t": "Bạn gợi ý món gì?"
+    },
+    "ill_have_this": {
+      "t": "Cho tôi món này"
+    },
+    "water": {
+      "t": "Cho tôi nước"
+    },
+    "coffee": {
+      "t": "Cho tôi một ly cà phê",
+      "n": "Cà phê sữa đá = iced coffee with condensed milk"
+    },
+    "beer": {
+      "t": "Cho tôi một chai bia"
+    },
+    "no_ice": {
+      "t": "Không đá nhé"
+    },
+    "not_spicy": {
+      "t": "Không cay nhé"
+    },
+    "vegetarian": {
+      "t": "Tôi ăn chay",
+      "n": "Fish sauce (nước mắm) is common; ask không nước mắm"
+    },
+    "allergic_nuts": {
+      "t": "Tôi bị dị ứng với các loại hạt và đậu phộng",
+      "n": "Northern word for peanut: lạc"
+    },
+    "delicious": {
+      "t": "Ngon quá"
+    },
+    "check": {
+      "t": "Tính tiền",
+      "n": "Thanh toán is also common, more formal"
+    },
+    "to_go": {
+      "t": "Mang về"
+    },
+    "how_much": {
+      "t": "Bao nhiêu tiền?"
+    },
+    "too_expensive": {
+      "t": "Đắt quá"
+    },
+    "discount": {
+      "t": "Bớt cho tôi được không?"
+    },
+    "just_looking": {
+      "t": "Tôi chỉ xem thôi"
+    },
+    "ill_take_it": {
+      "t": "Tôi lấy cái này"
+    },
+    "pay_card": {
+      "t": "Tôi trả bằng thẻ được không?"
+    },
+    "cash_only": {
+      "t": "Chỉ nhận tiền mặt thôi à?"
+    },
+    "receipt": {
+      "t": "Cho tôi hóa đơn"
+    },
+    "where_atm": {
+      "t": "Ở đâu có ATM?"
+    },
+    "have_change": {
+      "t": "Bạn có tiền lẻ không?"
+    },
+    "bag": {
+      "t": "Cho tôi một cái túi"
+    },
+    "open_now": {
+      "t": "Còn mở cửa không?"
+    },
+    "have_reservation": {
+      "t": "Tôi đã đặt phòng"
+    },
+    "have_room": {
+      "t": "Còn phòng không?"
+    },
+    "two_nights": {
+      "t": "Hai đêm"
+    },
+    "checkout_time": {
+      "t": "Mấy giờ trả phòng?"
+    },
+    "wifi_password": {
+      "t": "Mật khẩu wifi là gì?"
+    },
+    "breakfast_included": {
+      "t": "Có bao gồm bữa sáng không?"
+    },
+    "leave_bag": {
+      "t": "Tôi gửi hành lý ở đây được không?"
+    },
+    "ac_broken": {
+      "t": "Máy lạnh bị hỏng rồi",
+      "n": "Điều hòa is the northern word"
+    },
+    "call_taxi": {
+      "t": "Gọi giúp tôi một chiếc taxi được không?"
+    },
+    "key": {
+      "t": "Cho tôi chìa khóa"
+    },
+    "how_are_you": {
+      "t": "Bạn khỏe không?"
+    },
+    "im_fine": {
+      "t": "Tôi khỏe, cảm ơn"
+    },
+    "whats_your_name": {
+      "t": "Bạn tên là gì?"
+    },
+    "nice_meet": {
+      "t": "Rất vui được gặp bạn"
+    },
+    "where_from": {
+      "t": "Bạn từ đâu đến?"
+    },
+    "from_us": {
+      "t": "Tôi đến từ Mỹ"
+    },
+    "first_time": {
+      "t": "Đây là lần đầu tiên tôi đến đây"
+    },
+    "beautiful": {
+      "t": "Ở đây đẹp quá"
+    },
+    "can_photo": {
+      "t": "Tôi chụp ảnh được không?"
+    },
+    "cheers": {
+      "t": "Một, hai, ba, dô!",
+      "n": "Also Cạn ly (bottoms up)"
+    },
+    "see_you": {
+      "t": "Hẹn gặp lại"
+    },
+    "nice_day": {
+      "t": "Chúc một ngày tốt lành"
+    },
+    "help": {
+      "t": "Cứu tôi với!",
+      "n": "Emergency: 113 police, 115 ambulance, 114 fire"
+    },
+    "can_you_help": {
+      "t": "Bạn giúp tôi được không?"
+    },
+    "emergency": {
+      "t": "Đây là trường hợp khẩn cấp"
+    },
+    "call_police": {
+      "t": "Gọi công an đi!"
+    },
+    "call_ambulance": {
+      "t": "Gọi xe cấp cứu đi!"
+    },
+    "need_doctor": {
+      "t": "Tôi cần bác sĩ"
+    },
+    "where_hospital": {
+      "t": "Bệnh viện ở đâu?"
+    },
+    "where_pharmacy": {
+      "t": "Hiệu thuốc gần nhất ở đâu?"
+    },
+    "feel_sick": {
+      "t": "Tôi thấy không khỏe"
+    },
+    "lost_passport": {
+      "t": "Tôi bị mất hộ chiếu"
+    },
+    "stolen_wallet": {
+      "t": "Tôi bị mất cắp ví"
+    },
+    "fire": {
+      "t": "Cháy!"
+    },
+    "leave_alone": {
+      "t": "Để tôi yên!"
+    },
+    "where_embassy": {
+      "t": "Đại sứ quán ở đâu?"
+    }
+  }
+}
