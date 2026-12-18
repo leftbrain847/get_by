@@ -1,5 +1,5 @@
 {
-  "$comment": "One entry per language. engine picks the audio source (auto = Kokoro clip when one exists, else the device voice; device = always the phone's own voice). kokoro_* fields are read by scripts/render_audio.py; voices chosen from the best-graded entries in Kokoro's VOICES.md.",
+  "$comment": "One entry per language. engine picks the audio source (auto = Kokoro clip when one exists, else the device voice; device = always the phone's own voice). kokoro_* fields are read by scripts/render_audio.py; voices chosen from the best-graded entries in Kokoro's VOICES.md. onnx_lang is the language code kokoro-onnx uses (scripts/render_local.py). Spanish and Portuguese use Santa (J's pick, 2026-12-17).",
   "defaults": {
     "engine": "auto",
     "slow_rate": 0.6,
@@ -17,7 +17,8 @@
       "needs_roman": false,
       "engine": "auto",
       "kokoro_lang": "e",
-      "kokoro_voice": "ef_dora"
+      "kokoro_voice": "em_santa",
+      "onnx_lang": "es"
     },
     {
       "code": "fr",
@@ -27,7 +28,8 @@
       "needs_roman": false,
       "engine": "auto",
       "kokoro_lang": "f",
-      "kokoro_voice": "ff_siwis"
+      "kokoro_voice": "ff_siwis",
+      "onnx_lang": "fr-fr"
     },
     {
       "code": "it",
@@ -37,7 +39,8 @@
       "needs_roman": false,
       "engine": "auto",
       "kokoro_lang": "i",
-      "kokoro_voice": "if_sara"
+      "kokoro_voice": "if_sara",
+      "onnx_lang": "it"
     },
     {
       "code": "pt",
@@ -47,7 +50,8 @@
       "needs_roman": false,
       "engine": "auto",
       "kokoro_lang": "p",
-      "kokoro_voice": "pf_dora"
+      "kokoro_voice": "pm_santa",
+      "onnx_lang": "pt-br"
     },
     {
       "code": "hi",
@@ -57,7 +61,8 @@
       "needs_roman": true,
       "engine": "auto",
       "kokoro_lang": "h",
-      "kokoro_voice": "hf_alpha"
+      "kokoro_voice": "hf_alpha",
+      "onnx_lang": "hi"
     },
     {
       "code": "ja",
@@ -67,7 +72,8 @@
       "needs_roman": true,
       "engine": "auto",
       "kokoro_lang": "j",
-      "kokoro_voice": "jf_alpha"
+      "kokoro_voice": "jf_alpha",
+      "onnx_lang": "ja"
     },
     {
       "code": "zh",
@@ -77,7 +83,8 @@
       "needs_roman": true,
       "engine": "auto",
       "kokoro_lang": "z",
-      "kokoro_voice": "zf_xiaobei"
+      "kokoro_voice": "zf_xiaobei",
+      "onnx_lang": "cmn"
     }
   ]
 }

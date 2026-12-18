@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Get By</title>
-<meta name="claude:search" content="Get By is a phone-first travel phrase app with 100 core phrases in Spanish, French, Italian, Portuguese, Hindi, Japanese and Mandarin. Tap a card to hear it, slow it down, or show it big to a local. Like a pocket phrasebook with audio.">
+<meta name="claude:search" content="Get By is a phone-first travel phrase app with core phrases in Spanish, French, Italian, Portuguese, Hindi, Japanese and Mandarin. Tap a card to hear it, slow it down, or show it big to a local. Like a pocket phrasebook with audio.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fbf7f0,#14110d);--card:light-dark(#fff,#211c16);--ink:light-dark(#1d1710,#f3ece2);--mute:light-dark(#6e6253,#a99a87);--line:light-dark(#ebe2d5,#352d24);--sun:#f2a516;--sea:#0e6b74;--hot:#e0462b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -86,11 +86,14 @@ main{padding:14px 0 40px}
 <script>
 {
 const D=JSON.parse(document.getElementById('data').textContent);
+// Show only the active phrase set (data/phrases.json sets.active); categories left empty are hidden.
+{const S=D.phrases.sets,a=S&&S.active&&S[S.active];if(a){D.phrases.phrases=D.phrases.phrases.filter(p=>a.includes(p.id));D.phrases.categories=D.phrases.categories.filter(c=>D.phrases.phrases.some(p=>p.cat===c.id))}}
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return localStorage.getItem('get_by.'+k)??d}catch{return d}},set(k,v){try{localStorage.setItem('get_by.'+k,v)}catch{}}};
 const st={lang:store.get('lang',D.languages.languages[0].code),cat:store.get('cat',D.phrases.categories[0].id),fem:store.get('fem','0')==='1',q:''};
 if(!D.lang[st.lang])st.lang=D.languages.languages[0].code;
+if(!D.phrases.categories.some(c=>c.id===st.cat))st.cat=D.phrases.categories[0].id; // a saved tab may be hidden by the active set
 const L=()=>D.languages.languages.find(l=>l.code===st.lang);
 const cfg=D.languages.defaults;
 let voices=[];
