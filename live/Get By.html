@@ -112,10 +112,12 @@ function play(id,slow){
   const e=D.lang[st.lang].phrases[id]||{},key=id+(st.fem&&e.tf?'_f':''),url=(L().engine||cfg.engine)!=='device'&&clipUrl(key);
   if(url){
     try{if('speechSynthesis' in window)speechSynthesis.cancel()}catch{}
-    player.src=url;player.playbackRate=slow?cfg.slow_clip_rate:1;
-    player.play().then(()=>{if(failShown){failShown=false;renderVoice()}}).catch(err=>fail(`<b>No sound: audio was blocked (${esc(err.name||'error')}).</b> Check the ring/silent switch.`));
+    player.src=url;player.defaultPlaybackRate=player.playbackRate=slow?cfg.slow_clip_rate:1;
+    player.play().then(()=>{if(failShown){failShown=false;renderVoice()}})
+      .catch(err=>{if(err.name==='AbortError')return;fail(`<b>No sound: audio was blocked (${esc(err.name||'error')}).</b> Check the ring/silent switch.`)});
     return;
   }
+  try{player.pause()}catch{}
   speak(entry(id).t,slow?cfg.slow_rate:cfg.normal_rate);
 }
 let seq=0,failShown=false;

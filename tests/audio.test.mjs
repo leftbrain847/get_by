@@ -1,7 +1,7 @@
 // Clip embedding: only clips rendered from a phrase's current text with its language's current voice get in.
 import { test } from 'node:test';
 import assert from 'node:assert';
-import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, symlinkSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { loadAudio, loadData, build } from '../scripts/build.mjs';
@@ -39,4 +39,12 @@ test('no manifest means no clips, and the page still builds', () => {
   const dir = mkdtempSync(join(tmpdir(), 'audio-'));
   assert.deepEqual(loadAudio(data, dir), {});
   assert.ok(build(data, {}).includes('"audio":{}'));
+});
+
+test('a symlinked clip is never embedded', () => {
+  const dir = fakeAudio([['es/hello.mp3', { text: t('hello').t, voice: es.kokoro_voice }, null]]);
+  const secret = join(dir, 'secret.txt');
+  writeFileSync(secret, 'do not publish');
+  symlinkSync(secret, join(dir, 'es/hello.mp3'));
+  assert.deepEqual(loadAudio(data, dir), {});
 });
