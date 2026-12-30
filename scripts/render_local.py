@@ -3,7 +3,9 @@
 GitHub release, not HuggingFace). Same plan, file names and manifest as render_audio.py, so build.mjs embeds them.
 
     pip install kokoro-onnx soundfile
-    python scripts/render_local.py OUT_DIR MODEL.onnx VOICES.bin [--set mvp]
+    python scripts/render_local.py OUT_DIR MODEL.onnx VOICES.bin [--set mvp] [--extras it]
+
+--extras CODE renders only that language's data/extra/<code>.json; build.mjs reuses every other clip from the living version.
 """
 import json
 import subprocess
@@ -11,7 +13,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from render_audio import AUDIO, load, plan  # noqa: E402
+from render_audio import AUDIO, load, load_extras, plan, plan_extras  # noqa: E402
 
 
 def main(argv):
@@ -20,8 +22,12 @@ def main(argv):
     only = None
     if "--set" in argv:
         only = set(phrases["sets"][argv[argv.index("--set") + 1]])
-    onnx = {l["code"]: l["onnx_lang"] for l in langs["languages"]}
-    clips = [c for c in plan(langs, phrases, files) if only is None or c["file"].split("/")[1].removesuffix(".mp3").removesuffix("_f") in only]
+    onnx = {l["code"]: l["onnx_lang"] for l in langs["languages"] if l.get("onnx_lang")}  # Piper languages have none
+    if "--extras" in argv:
+        code = argv[argv.index("--extras") + 1]
+        clips = plan_extras(langs, {code: load_extras(langs)[code]})
+    else:
+        clips = [c for c in plan(langs, phrases, files) + plan_extras(langs, load_extras(langs)) if only is None or c["file"].split("/")[1].removesuffix(".mp3").removesuffix("_f") in only]
     import numpy as np
     from kokoro_onnx import Kokoro
     k = Kokoro(model, voices)

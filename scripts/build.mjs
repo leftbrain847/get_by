@@ -20,7 +20,13 @@ export function loadData() {
   const languages = readJson(join(CONFIG.dataDir, 'languages.json'));
   const phrases = readJson(join(CONFIG.dataDir, 'phrases.json'));
   const lang = Object.fromEntries(languages.languages.map((l) => [l.code, readJson(join(CONFIG.dataDir, 'lang', `${l.code}.json`))]));
-  return { languages, phrases, lang };
+  // Optional per-language phrases beyond the core list: data/extra/<code>.json.
+  const extra = {};
+  for (const l of languages.languages) {
+    const f = join(CONFIG.dataDir, 'extra', `${l.code}.json`);
+    if (existsSync(join(ROOT, f))) extra[l.code] = readJson(f);
+  }
+  return { languages, phrases, lang, extra };
 }
 
 // Signature of what a clip says and in which voice: a clip is reused only while both are unchanged.
@@ -47,11 +53,12 @@ export function loadAudio(data, dir = join(ROOT, CONFIG.audioDir), live = readLi
   for (const l of data.languages.languages) {
     const voice = l.kokoro_voice || l.piper_voice;
     if (!voice) continue;
-    for (const p of data.phrases.phrases) {
-      const e = data.lang[l.code].phrases[p.id];
+    const entries = [...data.phrases.phrases.map((p) => [p.id, data.lang[l.code].phrases[p.id]]),
+      ...(data.extra?.[l.code]?.phrases ?? []).map((p) => [p.id, p])];
+    for (const [id, e] of entries) {
       for (const [suffix, text] of [['', e.t], ['_f', e.tf]]) {
         if (!text) continue;
-        const key = p.id + suffix, file = `${l.code}/${key}.mp3`, m = manifest[file], s = clipSig(voice, text);
+        const key = id + suffix, file = `${l.code}/${key}.mp3`, m = manifest[file], s = clipSig(voice, text);
         let b64 = null;
         if (m && m.text === text && m.voice === voice && isPlainFile(join(dir, file))) b64 = readFileSync(join(dir, file)).toString('base64');
         else if (live.audioSig?.[l.code]?.[key] === s && live.audio?.[l.code]?.[key]) b64 = live.audio[l.code][key];

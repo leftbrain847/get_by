@@ -1,7 +1,7 @@
 # Read nightly by leftbrain847/index. /new-project fills this in; edit any time.
 theme: "learning"             # one of the index's config.themes
 tags: [language, travel, audio]              # from the index's config.tags; new tags lowercase_with_underscores
-what: "Travel phrase app: 100 core phrases in 8 languages with recorded audio; pick where you are, tap to hear, show it big"              # one line on what this is
+what: "Travel phrase app: 100 core phrases in 8 languages, plus 1,000 more in Italian, with recorded audio; pick where you are, tap to hear, show it big"              # one line on what this is
 next: "Native-speaker check of translations; maybe fix 8 textbook Vietnamese phrases"              # the next step
 active: true         # true pulls this repo's tasks into J's queue
 public: true         # informational; each sprint day's snapshot decides publishing

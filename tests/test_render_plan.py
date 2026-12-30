@@ -52,3 +52,14 @@ def test_failures_are_listed_not_hidden(tmp_path, monkeypatch):
     assert len(failed) == len(clips)
     assert loads.count("j") == 1
     assert json.loads((tmp_path / "failed.json").read_text()) == failed
+
+
+def test_extras_plan_covers_every_italian_extra_and_female_form():
+    langs, _, _ = ra.load()
+    extras = ra.load_extras(langs)
+    clips = ra.plan_extras(langs, extras)
+    rows = extras["it"]["phrases"]
+    it = [c for c in clips if c["lang"] == "it"]
+    assert len(it) == len(rows) + sum(1 for p in rows if p.get("tf"))
+    assert len({c["file"] for c in clips}) == len(clips)
+    assert all(c["voice"] for c in clips)
