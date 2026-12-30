@@ -25,6 +25,10 @@ def main(argv):
     onnx = {l["code"]: l["onnx_lang"] for l in langs["languages"] if l.get("onnx_lang")}  # Piper languages have none
     if "--extras" in argv:
         code = argv[argv.index("--extras") + 1]
+        if only is not None:
+            sys.exit("--extras and --set can't be combined")
+        if code not in load_extras(langs) or code not in onnx:
+            sys.exit(f"no extras to render with Kokoro for {code!r}")
         clips = plan_extras(langs, {code: load_extras(langs)[code]})
     else:
         clips = [c for c in plan(langs, phrases, files) + plan_extras(langs, load_extras(langs)) if only is None or c["file"].split("/")[1].removesuffix(".mp3").removesuffix("_f") in only]
