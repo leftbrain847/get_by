@@ -37,6 +37,7 @@ h1{font-size:36px;line-height:1.05;letter-spacing:-.03em;margin:2px 0 16px}
 .acts{display:flex;gap:8px;align-items:center;margin-top:12px}.play{width:44px;height:44px;border-radius:50%;background:var(--acc);color:#0b0b0c;font-size:14px}
 .chip{border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 14px;color:var(--mute);font-size:14px;font-weight:500}
 .card.on::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:40%;background:var(--acc)}
+.sub{font-size:17px;margin:28px 0 0}
 .empty,.blurb{color:var(--mute);font-size:14px}.blurb{margin:12px 0 0}
 </style>
 <section id="list" hidden><div class="wrap">
@@ -65,12 +66,17 @@ h1{font-size:36px;line-height:1.05;letter-spacing:-.03em;margin:2px 0 16px}
 const D=JSON.parse(document.getElementById('data').textContent),cfg0=D.languages.defaults;
 // Show only the active phrase set (data/phrases.json sets.active); categories left empty are hidden.
 {const S=D.phrases.sets,a=S&&S.active&&S[S.active];if(a){D.phrases.phrases=D.phrases.phrases.filter(p=>a.includes(p.id));D.phrases.categories=D.phrases.categories.filter(c=>D.phrases.phrases.some(p=>p.cat===c.id))}}
+// Phrases only one language has (data/extra): shown with the core list while that language is picked. An active set hides them.
+const X=D.phrases.sets?.active?{}:(D.extra||{});
+for(const c in X)for(const p of X[c].phrases)D.lang[c].phrases[p.id]=p;
+const phrases=()=>[...D.phrases.phrases,...(X[st.lang]?.phrases||[])],cats=()=>[...D.phrases.categories,...(X[st.lang]?.categories||[])];
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return localStorage.getItem('get_by.'+k)??d}catch{return d}},set(k,v){try{localStorage.setItem('get_by.'+k,v)}catch{}}};
 const st={lang:store.get('lang',D.languages.languages[0].code),cat:store.get('cat',D.phrases.categories[0].id),fem:cfg0.speaker==='female',q:''};
 if(!D.lang[st.lang])st.lang=D.languages.languages[0].code;
-if(!D.phrases.categories.some(c=>c.id===st.cat))st.cat=D.phrases.categories[0].id; // a saved tab may be hidden by the active set
+const fixCat=()=>{if(!cats().some(c=>c.id===st.cat))st.cat=cats()[0].id}; // the picked tab may not exist in this language or active set
+fixCat();
 const L=()=>D.languages.languages.find(l=>l.code===st.lang);
 const cfg=D.languages.defaults;
 let voices=[];
@@ -120,9 +126,9 @@ const entry=id=>{const e=D.lang[st.lang].phrases[id]||{};const f=st.fem&&e.tf;re
 function renderLangs(){$('langs').innerHTML=D.languages.languages.map(l=>`<button data-l="${esc(l.code)}" aria-pressed="${l.code===st.lang}">${esc(l.native)}<small>${esc(l.name)}</small></button>`).join('');document.documentElement.lang=st.lang;document.querySelectorAll('.ln').forEach(x=>x.textContent=L().native)}
 function renderHome(){
   const pid=D.phrases.sets?.pinned,pin=D.phrases.phrases.find(p=>p.id===pid);$('pin').hidden=!pin;if(pin){$('pin').dataset.p=pin.id;$('pint').textContent=entry(pin.id).t}
-  $('tiles').innerHTML=D.phrases.categories.map(c=>{const n=D.phrases.phrases.filter(p=>p.cat===c.id).length,g=(c.tile||'#ddd,#bbb').split(',');return`<button class="tile" data-go="${esc(c.id)}" style="background:linear-gradient(135deg,${esc(g[0])},${esc(g[1])})"><b>${esc(c.name)}</b><small>${n} phrase${n===1?'':'s'}</small></button>`}).join('');
+  $('tiles').innerHTML=cats().map(c=>{const n=phrases().filter(p=>p.cat===c.id).length,g=(c.tile||'#ddd,#bbb').split(',');return`<button class="tile" data-go="${esc(c.id)}" style="background:linear-gradient(135deg,${esc(g[0])},${esc(g[1])})"><b>${esc(c.name)}</b><small>${n} phrase${n===1?'':'s'}</small></button>`}).join('');
 }
-function renderCats(){$('cats').innerHTML=D.phrases.categories.map(c=>`<button role="tab" data-c="${esc(c.id)}" aria-pressed="${!st.q&&c.id===st.cat}">${esc(c.name)}</button>`).join('')}
+function renderCats(){$('cats').innerHTML=cats().map(c=>`<button role="tab" data-c="${esc(c.id)}" aria-pressed="${!st.q&&c.id===st.cat}">${esc(c.name)}</button>`).join('')}
 function renderVoice(){
   const l=L(),n=Object.keys(D.audio?.[l.code]||{}).length;
   if(n&&(l.engine||cfg.engine)!=='device'){$('voice').textContent=`Voice: ${l.kokoro_voice?'Kokoro '+l.kokoro_voice:'Piper '+l.piper_voice}, recorded`;return}
@@ -133,17 +139,17 @@ function renderVoice(){
   $('voice').innerHTML=pre+(v?`Voice: ${esc(v.name)} (this device)`:(voices.length?`<b>No ${esc(l.name)} voice on this device.</b> Add one in your phone's speech settings.`:'Trying this device\'s voice…'));
 }
 function renderCards(){
-  const q=st.q.trim().toLowerCase(),c=D.phrases.categories.find(x=>x.id===st.cat);
-  const list=D.phrases.phrases.filter(p=>q?p.en.toLowerCase().includes(q):p.cat===st.cat);
+  const q=st.q.trim().toLowerCase(),c=cats().find(x=>x.id===st.cat);
+  const list=phrases().filter(p=>q?p.en.toLowerCase().includes(q):p.cat===st.cat);
   $('blurb').textContent=q?`${list.length} match${list.length===1?'':'es'}`:c.blurb;$('ctitle').textContent=q?'Search':c.name;
-  $('cards').innerHTML=list.length?list.map(p=>{const e=entry(p.id);return`<article class="card" data-id="${esc(p.id)}" lang="${esc(st.lang)}"><div class="en" lang="en">${esc(p.en)}${p.ctx?` · ${esc(p.ctx)}`:''}</div><div class="t">${esc(e.t)}</div>${e.r?`<div class="r" lang="${esc(st.lang)}-Latn">${esc(e.r)}</div>`:''}${e.n?`<div class="n" lang="en">${esc(e.n)}</div>`:''}<div class="acts"><button class="play" data-p="${esc(p.id)}" aria-label="Hear it">▶</button><button class="chip" data-s="${esc(p.id)}" aria-label="Hear it slowly">0.7×</button><button class="chip" data-b="${esc(p.id)}" aria-label="Show it large">Show</button></div></article>`}).join(''):'<p class="empty">Nothing matches. Try one word, like "where" or "water".</p>';
+  $('cards').innerHTML=list.length?list.map((p,i)=>{const e=entry(p.id),h=!q&&p.sub&&p.sub!==list[i-1]?.sub?`<h2 class="sub">${esc(p.sub)}</h2>`:'';return`${h}<article class="card" data-id="${esc(p.id)}" lang="${esc(st.lang)}"><div class="en" lang="en">${esc(p.en)}${p.ctx?` · ${esc(p.ctx)}`:''}</div><div class="t">${esc(e.t)}</div>${e.r?`<div class="r" lang="${esc(st.lang)}-Latn">${esc(e.r)}</div>`:''}${e.n?`<div class="n" lang="en">${esc(e.n)}</div>`:''}<div class="acts"><button class="play" data-p="${esc(p.id)}" aria-label="Hear it">▶</button><button class="chip" data-s="${esc(p.id)}" aria-label="Hear it slowly">0.7×</button><button class="chip" data-b="${esc(p.id)}" aria-label="Show it large">Show</button></div></article>`}).join(''):'<p class="empty">Nothing matches. Try one word, like "where" or "water".</p>';
 }
 const all=()=>{renderLangs();renderHome();renderCats();renderVoice();renderCards()};
 const view=v=>{$('home').hidden=v!=='home';$('list').hidden=v!=='list';scrollTo(0,0)};
-$('langs').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;st.lang=b.dataset.l;store.set('lang',st.lang);$('sheet').hidden=true;$('sheet').classList.remove('first');$('sheeth').textContent='Language';all()});
+$('langs').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;st.lang=b.dataset.l;store.set('lang',st.lang);fixCat();$('sheet').hidden=true;$('sheet').classList.remove('first');$('sheeth').textContent='Language';all()});
 document.querySelectorAll('[data-open-langs]').forEach(b=>b.addEventListener('click',()=>{$('sheet').hidden=false}));
 $('sheet').addEventListener('click',e=>{if(e.target.id==='sheet'&&!$('sheet').classList.contains('first'))$('sheet').hidden=true});
-$('tiles').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;st.cat=b.dataset.go;st.q='';$('q').value='';store.set('cat',st.cat);renderCats();renderCards();view('list')});
+$('tiles').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;st.cat=b.dataset.go;st.q='';$('q').value='';store.set('cat',st.cat);renderCats();renderCards();view('list');$('cats').querySelector('[aria-pressed=true]')?.scrollIntoView({inline:'center',block:'nearest'})});
 $('pin').addEventListener('click',()=>play($('pin').dataset.p,false));
 $('back').addEventListener('click',()=>view('home'));
 $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;st.cat=b.dataset.c;st.q='';$('q').value='';store.set('cat',st.cat);renderCats();renderCards();b.scrollIntoView({inline:'center',block:'nearest'})});
@@ -152,7 +158,7 @@ $('cards').addEventListener('click',e=>{
   const p=e.target.closest('[data-p]'),s=e.target.closest('[data-s]'),b=e.target.closest('[data-b]');
   if(p){play(p.dataset.p,false);document.querySelectorAll('.card.on').forEach(x=>x.classList.remove('on'));p.closest('.card')?.classList.add('on')}
   if(s)play(s.dataset.s,true);
-  if(b){const id=b.dataset.b,x=entry(id),ph=D.phrases.phrases.find(q=>q.id===id);$('bt').textContent=x.t;$('bt').lang=st.lang;$('br').textContent=x.r||'';$('be').textContent=ph.en;$('big').classList.add('on');$('bx').focus()}
+  if(b){const id=b.dataset.b,x=entry(id),ph=phrases().find(q=>q.id===id);$('bt').textContent=x.t;$('bt').lang=st.lang;$('br').textContent=x.r||'';$('be').textContent=ph.en;$('big').classList.add('on');$('bx').focus()}
 });
 const close=()=>$('big').classList.remove('on');
 $('bx').addEventListener('click',close);$('big').addEventListener('click',e=>{if(e.target.id==='big')close()});

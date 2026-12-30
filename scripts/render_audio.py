@@ -49,6 +49,22 @@ def plan(langs, phrases, files):
     return clips
 
 
+def load_extras(langs):
+    """Phrases only one language has (data/extra/<code>.json), keyed by language code."""
+    paths = {l["code"]: ROOT / f"data/extra/{l['code']}.json" for l in langs["languages"]}
+    return {code: json.loads(p.read_text(encoding="utf-8")) for code, p in paths.items() if p.exists()}
+
+
+def plan_extras(langs, extras):
+    """Clips for the extra phrases, in the same shape as plan()."""
+    clips = []
+    for l in langs["languages"]:
+        if l["code"] in extras:
+            rows = extras[l["code"]]["phrases"]
+            clips += plan({"languages": [l]}, {"phrases": rows}, {l["code"]: {"phrases": {p["id"]: p for p in rows}}})
+    return clips
+
+
 def render(clips, out):
     """Render each clip. A clip (or a whole language whose pipeline won't load) that fails is skipped and listed in
     failed.json, so one bad language can't sink the rest; the run summary says exactly what is missing."""
@@ -91,7 +107,8 @@ def render(clips, out):
 if __name__ == "__main__":
     if len(sys.argv) != 2:
         sys.exit("usage: render_audio.py OUT_DIR")
-    clips = plan(*load())
+    data = load()
+    clips = plan(*data) + plan_extras(data[0], load_extras(data[0]))
     print(f"{len(clips)} clips", flush=True)
     if not clips:
         sys.exit("no clips planned: no language has a kokoro_voice")
